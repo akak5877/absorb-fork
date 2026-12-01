@@ -12,6 +12,7 @@ class ThemePreset {
 /// The fixed color presets offered in Manual color mode. The dynamic
 /// (cover-driven) option is handled separately, so it is not in this list.
 const List<ThemePreset> kThemePresets = [
+  ThemePreset('absorb', 'Absorb', Color(0xFFE8873A)),
   ThemePreset('wavelength', 'Wavelength', Color(0xFF4DB6AC)),
   ThemePreset('soak', 'Soak', Color(0xFF2E6FB0)),
   ThemePreset('inkwell', 'Inkwell', Color(0xFF3D4A8C)),

@@ -707,7 +707,7 @@ class _SeriesBooksSheetState extends State<SeriesBooksSheet> {
                           Text(seriesName, style: tt.bodyMedium?.copyWith(fontWeight: FontWeight.w600, color: cs.onSurface)),
                           const SizedBox(height: 2),
                           Text(l.seriesBooksBookCount(numBooks),
-                            style: tt.labelSmall?.copyWith(color: cs.onSurfaceVariant.withValues(alpha: 0.5), fontSize: 11)),
+                            style: tt.labelSmall?.copyWith(color: cs.onSurfaceVariant.withValues(alpha: 0.5), fontSize: 12)),
                         ])),
                       ]),
                     ),
@@ -1023,7 +1023,7 @@ class _SeriesBooksSheetState extends State<SeriesBooksSheet> {
                   padding: EdgeInsets.all(book['id'] == nextId ? 2 : 1),
                   decoration: BoxDecoration(
                     color: book['id'] == nextId ? accent : Colors.black.withValues(alpha: 0.25),
-                    borderRadius: BorderRadius.circular(10),
+                    borderRadius: BorderRadius.circular(8),
                     boxShadow: [BoxShadow(color: Colors.black.withValues(alpha: 0.35), blurRadius: 8, offset: const Offset(0, 3))],
                   ),
                   child: ClipRRect(
@@ -1074,7 +1074,7 @@ class _SeriesBooksSheetState extends State<SeriesBooksSheet> {
       width: double.infinity,
       child: Material(
         color: accent,
-        borderRadius: BorderRadius.circular(14),
+        borderRadius: BorderRadius.circular(12),
         clipBehavior: Clip.antiAlias,
         child: InkWell(
           onTap: () => _playBook(book),
@@ -1190,7 +1190,7 @@ class _SeriesBooksSheetState extends State<SeriesBooksSheet> {
                   child: Row(mainAxisSize: MainAxisSize.min, children: [
                     Icon(p.icon, size: 16, color: color),
                     const SizedBox(width: 6),
-                    Text(p.label, style: TextStyle(fontSize: 12, fontWeight: FontWeight.w500, color: color)),
+                    Text(p.label, style: TextStyle(fontSize: 13, fontWeight: FontWeight.w500, color: color)),
                   ]),
                 ),
               ),
@@ -1584,7 +1584,7 @@ class _SeriesBooksSheetState extends State<SeriesBooksSheet> {
         child: Card(
           elevation: 0,
           color: cs.surfaceContainerHigh,
-          shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(14)),
+          shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12)),
           clipBehavior: Clip.antiAlias,
           child: InkWell(
             onTap: () {
@@ -1596,7 +1596,7 @@ class _SeriesBooksSheetState extends State<SeriesBooksSheet> {
                 }
               }
             },
-            borderRadius: BorderRadius.circular(14),
+            borderRadius: BorderRadius.circular(12),
             child: SizedBox(
               height: 112,
               child: Row(children: [
@@ -1619,8 +1619,8 @@ class _SeriesBooksSheetState extends State<SeriesBooksSheet> {
                       Positioned(top: 4, left: 4,
                         child: Container(
                           padding: const EdgeInsets.symmetric(horizontal: 5, vertical: 2),
-                          decoration: BoxDecoration(color: Colors.black.withValues(alpha: 0.7), borderRadius: BorderRadius.circular(6)),
-                          child: Text('#$sequence', style: const TextStyle(color: Colors.white, fontSize: 9, fontWeight: FontWeight.w600)),
+                          decoration: BoxDecoration(color: Colors.black.withValues(alpha: 0.7), borderRadius: BorderRadius.circular(8)),
+                          child: Text('#$sequence', style: const TextStyle(color: Colors.white, fontSize: 11, fontWeight: FontWeight.w600)),
                         ),
                       ),
                     if (isExplicit)
@@ -1628,15 +1628,15 @@ class _SeriesBooksSheetState extends State<SeriesBooksSheet> {
                         child: Container(
                           padding: const EdgeInsets.symmetric(horizontal: 4, vertical: 1),
                           decoration: BoxDecoration(color: Colors.red.withValues(alpha: 0.85), borderRadius: BorderRadius.circular(4)),
-                          child: Text(l.seriesBooksExplicitBadge, style: const TextStyle(color: Colors.white, fontSize: 9, fontWeight: FontWeight.w800)),
+                          child: Text(l.seriesBooksExplicitBadge, style: const TextStyle(color: Colors.white, fontSize: 11, fontWeight: FontWeight.w800)),
                         ),
                       ),
                     if (!isDownloaded && isDownloading)
                       Positioned(top: isExplicit ? 22 : 4, right: 4,
                         child: Container(
                           padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 2),
-                          decoration: BoxDecoration(color: Colors.black54, borderRadius: BorderRadius.circular(6)),
-                          child: Text('$downloadPct%', style: TextStyle(color: cs.primary, fontSize: 10, fontWeight: FontWeight.w700)),
+                          decoration: BoxDecoration(color: Colors.black54, borderRadius: BorderRadius.circular(8)),
+                          child: Text('$downloadPct%', style: TextStyle(color: cs.primary, fontSize: 11, fontWeight: FontWeight.w700)),
                         ),
                       ),
                     if (progress > 0 && !isFinished)

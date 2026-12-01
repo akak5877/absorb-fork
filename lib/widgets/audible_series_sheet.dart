@@ -188,7 +188,7 @@ class _AudibleSeriesSheetState extends State<AudibleSeriesSheet> {
                 color: cs.primary, size: 22),
             title: Text(l.audibleSeriesAddToUpcoming,
                 style: const TextStyle(
-                    fontSize: 14, fontWeight: FontWeight.w500)),
+                    fontSize: 15, fontWeight: FontWeight.w500)),
             dense: true,
             visualDensity: VisualDensity.compact,
             onTap: () {
@@ -202,7 +202,7 @@ class _AudibleSeriesSheetState extends State<AudibleSeriesSheet> {
                 color: cs.primary, size: 22),
             title: Text(l.rmabRequestCta,
                 style: const TextStyle(
-                    fontSize: 14, fontWeight: FontWeight.w500)),
+                    fontSize: 15, fontWeight: FontWeight.w500)),
             dense: true,
             visualDensity: VisualDensity.compact,
             onTap: () {
@@ -319,7 +319,7 @@ class _AudibleSeriesSheetState extends State<AudibleSeriesSheet> {
             const SizedBox(width: 4),
             Text(
               ApiService.audibleRegions[_region] ?? _region.toUpperCase(),
-              style: TextStyle(fontSize: 11, color: cs.onSurfaceVariant.withValues(alpha: 0.5)),
+              style: TextStyle(fontSize: 12, color: cs.onSurfaceVariant.withValues(alpha: 0.5)),
             ),
             const SizedBox(width: 2),
             Icon(Icons.arrow_drop_down_rounded, size: 14, color: cs.onSurfaceVariant.withValues(alpha: 0.5)),
@@ -389,12 +389,12 @@ class _AudibleSeriesSheetState extends State<AudibleSeriesSheet> {
         padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 6),
         decoration: BoxDecoration(
           color: selected ? cs.primary.withValues(alpha: 0.15) : cs.onSurface.withValues(alpha: 0.06),
-          borderRadius: BorderRadius.circular(20),
+          borderRadius: BorderRadius.circular(16),
           border: Border.all(color: selected ? cs.primary.withValues(alpha: 0.3) : cs.onSurface.withValues(alpha: 0.1)),
         ),
         child: Text(label, style: TextStyle(
           color: selected ? cs.primary : cs.onSurfaceVariant,
-          fontSize: 12, fontWeight: FontWeight.w600,
+          fontSize: 13, fontWeight: FontWeight.w600,
         )),
       ),
     );
@@ -425,7 +425,7 @@ class _AudibleSeriesSheetState extends State<AudibleSeriesSheet> {
             : owned
                 ? cs.surfaceContainerHigh.withValues(alpha: 0.5)
                 : cs.surfaceContainerHigh,
-        shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(14)),
+        shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12)),
         clipBehavior: Clip.antiAlias,
         child: ConstrainedBox(
           constraints: const BoxConstraints(minHeight: 100),
@@ -449,16 +449,16 @@ class _AudibleSeriesSheetState extends State<AudibleSeriesSheet> {
                     Positioned(top: 4, left: 4,
                       child: Container(
                         padding: const EdgeInsets.symmetric(horizontal: 5, vertical: 2),
-                        decoration: BoxDecoration(color: Colors.black.withValues(alpha: 0.7), borderRadius: BorderRadius.circular(6)),
-                        child: Text('#$sequence', style: const TextStyle(color: Colors.white, fontSize: 9, fontWeight: FontWeight.w600)),
+                        decoration: BoxDecoration(color: Colors.black.withValues(alpha: 0.7), borderRadius: BorderRadius.circular(8)),
+                        child: Text('#$sequence', style: const TextStyle(color: Colors.white, fontSize: 11, fontWeight: FontWeight.w600)),
                       ),
                     ),
                   if (upcoming)
                     Positioned(bottom: 4, left: 4,
                       child: Container(
                         padding: const EdgeInsets.symmetric(horizontal: 5, vertical: 2),
-                        decoration: BoxDecoration(color: cs.primary.withValues(alpha: 0.9), borderRadius: BorderRadius.circular(6)),
-                        child: Text(l.audibleSeriesUpcomingBadge, style: const TextStyle(color: Colors.white, fontSize: 8, fontWeight: FontWeight.w700)),
+                        decoration: BoxDecoration(color: cs.primary.withValues(alpha: 0.9), borderRadius: BorderRadius.circular(8)),
+                        child: Text(l.audibleSeriesUpcomingBadge, style: const TextStyle(color: Colors.white, fontSize: 11, fontWeight: FontWeight.w700)),
                       ),
                     ),
                   if (owned)
@@ -487,15 +487,15 @@ class _AudibleSeriesSheetState extends State<AudibleSeriesSheet> {
                         Padding(
                           padding: const EdgeInsets.only(top: 1),
                           child: Text(subtitle, maxLines: 1, overflow: TextOverflow.ellipsis,
-                            style: tt.bodySmall?.copyWith(color: cs.onSurfaceVariant.withValues(alpha: 0.7), fontSize: 11)),
+                            style: tt.bodySmall?.copyWith(color: cs.onSurfaceVariant.withValues(alpha: 0.7), fontSize: 12)),
                         ),
                       const SizedBox(height: 6),
                       if (authors.isNotEmpty)
                         Text(authors, maxLines: 1, overflow: TextOverflow.ellipsis,
-                          style: tt.bodySmall?.copyWith(color: cs.onSurfaceVariant, fontSize: 11)),
+                          style: tt.bodySmall?.copyWith(color: cs.onSurfaceVariant, fontSize: 12)),
                       if (narrators.isNotEmpty)
                         Text(l.narratedBy(narrators), maxLines: 1, overflow: TextOverflow.ellipsis,
-                          style: tt.bodySmall?.copyWith(color: cs.onSurfaceVariant.withValues(alpha: 0.6), fontSize: 10)),
+                          style: tt.bodySmall?.copyWith(color: cs.onSurfaceVariant.withValues(alpha: 0.6), fontSize: 11)),
                       const SizedBox(height: 4),
                       Row(children: [
                         if (releaseDate.isNotEmpty) ...[
@@ -503,13 +503,13 @@ class _AudibleSeriesSheetState extends State<AudibleSeriesSheet> {
                             size: 11, color: upcoming ? cs.primary : cs.onSurfaceVariant.withValues(alpha: 0.5)),
                           const SizedBox(width: 3),
                           Text(_formatDate(releaseDate),
-                            style: TextStyle(fontSize: 10, fontWeight: upcoming ? FontWeight.w600 : FontWeight.w400,
+                            style: TextStyle(fontSize: 11, fontWeight: upcoming ? FontWeight.w600 : FontWeight.w400,
                               color: upcoming ? cs.primary : cs.onSurfaceVariant.withValues(alpha: 0.5))),
                         ],
                         if (releaseDate.isNotEmpty && runtime.isNotEmpty)
                           Padding(
                             padding: const EdgeInsets.symmetric(horizontal: 6),
-                            child: Text('·', style: TextStyle(color: cs.onSurfaceVariant.withValues(alpha: 0.3), fontSize: 10)),
+                            child: Text('·', style: TextStyle(color: cs.onSurfaceVariant.withValues(alpha: 0.3), fontSize: 11)),
                           ),
                         if (isAbridged) ...[
                           Container(
@@ -518,18 +518,18 @@ class _AudibleSeriesSheetState extends State<AudibleSeriesSheet> {
                               color: cs.error.withValues(alpha: 0.15),
                               borderRadius: BorderRadius.circular(4),
                             ),
-                            child: Text(l.audibleSeriesAbridged, style: TextStyle(fontSize: 9, fontWeight: FontWeight.w600, color: cs.error)),
+                            child: Text(l.audibleSeriesAbridged, style: TextStyle(fontSize: 11, fontWeight: FontWeight.w600, color: cs.error)),
                           ),
                           if (releaseDate.isNotEmpty || runtime.isNotEmpty)
                             Padding(
                               padding: const EdgeInsets.symmetric(horizontal: 6),
-                              child: Text('·', style: TextStyle(color: cs.onSurfaceVariant.withValues(alpha: 0.3), fontSize: 10)),
+                              child: Text('·', style: TextStyle(color: cs.onSurfaceVariant.withValues(alpha: 0.3), fontSize: 11)),
                             ),
                         ],
                         if (runtime.isNotEmpty) ...[
                           Icon(Icons.schedule_rounded, size: 11, color: cs.onSurfaceVariant.withValues(alpha: 0.5)),
                           const SizedBox(width: 3),
-                          Text(runtime, style: TextStyle(fontSize: 10, color: cs.onSurfaceVariant.withValues(alpha: 0.5))),
+                          Text(runtime, style: TextStyle(fontSize: 11, color: cs.onSurfaceVariant.withValues(alpha: 0.5))),
                         ],
                       ]),
                     ],
@@ -587,7 +587,7 @@ Future<String?> showAudibleRegionPicker(BuildContext context, {required String c
                 child: Container(height: 40,
                   decoration: BoxDecoration(
                     color: e.key == currentRegion ? cs.primary.withValues(alpha: 0.15) : cs.onSurface.withValues(alpha: 0.06),
-                    borderRadius: BorderRadius.circular(14),
+                    borderRadius: BorderRadius.circular(12),
                     border: Border.all(color: e.key == currentRegion ? cs.primary.withValues(alpha: 0.3) : cs.onSurface.withValues(alpha: 0.1)),
                   ),
                   child: Center(child: Text(e.value, style: TextStyle(
@@ -645,7 +645,7 @@ void showAudibleBookMenu(BuildContext context, {
         if (asin.isNotEmpty)
           ListTile(
             leading: Icon(Icons.open_in_new_rounded, color: cs.primary, size: 22),
-            title: Text(l.audibleSeriesOpenOnAudible, style: const TextStyle(fontSize: 14, fontWeight: FontWeight.w500)),
+            title: Text(l.audibleSeriesOpenOnAudible, style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w500)),
             dense: true, visualDensity: VisualDensity.compact,
             onTap: () {
               Navigator.pop(ctx);
@@ -655,7 +655,7 @@ void showAudibleBookMenu(BuildContext context, {
         if (isFutureRelease)
           ListTile(
             leading: Icon(Icons.calendar_month_rounded, color: cs.primary, size: 22),
-            title: Text(l.audibleSeriesAddToCalendar, style: const TextStyle(fontSize: 14, fontWeight: FontWeight.w500)),
+            title: Text(l.audibleSeriesAddToCalendar, style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w500)),
             dense: true, visualDensity: VisualDensity.compact,
             onTap: () {
               Navigator.pop(ctx);

@@ -286,7 +286,7 @@ class _BackupSyncScreenState extends State<BackupSyncScreen> {
               Text(l.restoreBackupContent),
               if (details.isNotEmpty) ...[
                 const SizedBox(height: 12),
-                Text(details, style: TextStyle(color: cs.onSurfaceVariant, fontSize: 12)),
+                Text(details, style: TextStyle(color: cs.onSurfaceVariant, fontSize: 13)),
               ],
               if (hasAccounts || hasCustomHeaders) ...[
                 const SizedBox(height: 12),
@@ -368,7 +368,7 @@ class _BackupSyncScreenState extends State<BackupSyncScreen> {
       child: Row(mainAxisSize: MainAxisSize.min, children: [
         Icon(icon, size: 16, color: cs.primary),
         const SizedBox(width: 8),
-        Text(label, style: TextStyle(fontSize: 12, color: cs.primary)),
+        Text(label, style: TextStyle(fontSize: 13, color: cs.primary)),
       ]),
     );
   }
@@ -408,7 +408,7 @@ class _BackupSyncScreenState extends State<BackupSyncScreen> {
       padding: const EdgeInsets.all(14),
       decoration: BoxDecoration(
         color: bg,
-        borderRadius: BorderRadius.circular(14),
+        borderRadius: BorderRadius.circular(12),
       ),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
@@ -547,7 +547,7 @@ class _BackupSyncScreenState extends State<BackupSyncScreen> {
                     elevation: 0,
                     color: cs.surfaceContainerHigh,
                     shape: RoundedRectangleBorder(
-                        borderRadius: BorderRadius.circular(14)),
+                        borderRadius: BorderRadius.circular(12)),
                     child: ListTile(
                       leading: Icon(Icons.dns_rounded, color: cs.primary),
                       title: Text(l.syncSettingsConnection),
@@ -561,7 +561,7 @@ class _BackupSyncScreenState extends State<BackupSyncScreen> {
                       trailing: Icon(Icons.chevron_right_rounded,
                           color: cs.onSurfaceVariant),
                       shape: RoundedRectangleBorder(
-                          borderRadius: BorderRadius.circular(14)),
+                          borderRadius: BorderRadius.circular(12)),
                       onTap: () async {
                         await Navigator.push(
                           context,

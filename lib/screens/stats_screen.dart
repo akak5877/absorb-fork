@@ -217,21 +217,21 @@ class _StatsScreenState extends State<StatsScreen>
       padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 12),
       decoration: BoxDecoration(
         color: cs.primary.withValues(alpha: 0.08),
-        borderRadius: BorderRadius.circular(14),
+        borderRadius: BorderRadius.circular(12),
         border: Border.all(color: cs.primary.withValues(alpha: 0.18)),
       ),
       child: Row(children: [
         Expanded(
           child: InkWell(
             onTap: () => _showDaySessions(date),
-            borderRadius: BorderRadius.circular(10),
+            borderRadius: BorderRadius.circular(8),
             child: Row(
               children: [
                 Container(
                   padding: const EdgeInsets.all(8),
                   decoration: BoxDecoration(
                     color: cs.primary.withValues(alpha: 0.15),
-                    borderRadius: BorderRadius.circular(10),
+                    borderRadius: BorderRadius.circular(8),
                   ),
                   child: Icon(
                     Icons.calendar_today_rounded,
@@ -277,7 +277,7 @@ class _StatsScreenState extends State<StatsScreen>
             _selectedSection = null;
             _selectedDayKey = null;
           }),
-          borderRadius: BorderRadius.circular(20),
+          borderRadius: BorderRadius.circular(16),
           child: Padding(
             padding: const EdgeInsets.all(4),
             child: Icon(Icons.close_rounded,
@@ -741,7 +741,7 @@ class _StatsScreenState extends State<StatsScreen>
                                   textAlign: TextAlign.center,
                                   style: TextStyle(
                                       color: cs.onSurface.withValues(alpha: 0.35),
-                                      fontSize: 8,
+                                      fontSize: 11,
                                       fontWeight: FontWeight.w600))),
                         Container(
                           height: max(
@@ -769,7 +769,7 @@ class _StatsScreenState extends State<StatsScreen>
                       color: i == todayIdx
                           ? cs.primary.withValues(alpha: 0.8)
                           : cs.onSurface.withValues(alpha: 0.25),
-                      fontSize: 10,
+                      fontSize: 11,
                       fontWeight:
                           i == todayIdx ? FontWeight.w600 : FontWeight.w400,
                     ))),
@@ -827,7 +827,7 @@ class _StatsScreenState extends State<StatsScreen>
       Container(
         decoration: BoxDecoration(
           color: cs.surfaceContainerHigh,
-          borderRadius: BorderRadius.circular(10),
+          borderRadius: BorderRadius.circular(8),
         ),
         padding: const EdgeInsets.symmetric(horizontal: 12),
         child: DropdownButtonHideUnderline(
@@ -881,7 +881,7 @@ class _StatsScreenState extends State<StatsScreen>
             itemCount: coverIds.length,
             separatorBuilder: (_, __) => const SizedBox(width: 8),
             itemBuilder: (_, i) => ClipRRect(
-              borderRadius: BorderRadius.circular(6),
+              borderRadius: BorderRadius.circular(8),
               child: CachedNetworkImage(
                 imageUrl: api.getCoverUrl(coverIds[i], width: 120),
                 width: 64,
@@ -1108,7 +1108,7 @@ class _StatsScreenState extends State<StatsScreen>
             ]),
             const SizedBox(height: 8),
             ClipRRect(
-              borderRadius: BorderRadius.circular(6),
+              borderRadius: BorderRadius.circular(8),
               child: LinearProgressIndicator(
                 value: bookProgress,
                 minHeight: 8,
@@ -1146,7 +1146,7 @@ class _StatsScreenState extends State<StatsScreen>
     return Container(
       padding: const EdgeInsets.symmetric(vertical: 28, horizontal: 20),
       decoration: BoxDecoration(
-        borderRadius: BorderRadius.circular(20),
+        borderRadius: BorderRadius.circular(16),
         gradient: flatNotifier.value ? null : LinearGradient(
           begin: Alignment.topCenter,
           end: Alignment.bottomCenter,
@@ -1163,7 +1163,7 @@ class _StatsScreenState extends State<StatsScreen>
               color: cs.onSurface.withValues(alpha: 0.35),
               letterSpacing: 2,
               fontWeight: FontWeight.w500,
-              fontSize: 10,
+              fontSize: 11,
             )),
         const SizedBox(height: 14),
         Row(
@@ -1246,7 +1246,7 @@ class _StatsScreenState extends State<StatsScreen>
         color: isTappable
             ? accent.withValues(alpha: 0.06)
             : cs.onSurface.withValues(alpha: 0.04),
-        borderRadius: BorderRadius.circular(14),
+        borderRadius: BorderRadius.circular(12),
         border: Border.all(
             color: isTappable
                 ? accent.withValues(alpha: 0.25)
@@ -1258,7 +1258,7 @@ class _StatsScreenState extends State<StatsScreen>
           height: 36,
           decoration: BoxDecoration(
             color: accent.withValues(alpha: 0.12),
-            borderRadius: BorderRadius.circular(10),
+            borderRadius: BorderRadius.circular(8),
           ),
           child: Icon(icon, color: accent.withValues(alpha: 0.8), size: 18),
         ),
@@ -1272,12 +1272,12 @@ class _StatsScreenState extends State<StatsScreen>
           const SizedBox(height: 2),
           Text(label,
               style: tt.labelSmall?.copyWith(
-                  color: cs.onSurface.withValues(alpha: 0.35), fontSize: 11)),
+                  color: cs.onSurface.withValues(alpha: 0.35), fontSize: 12)),
           if (subtitle != null) ...[
             const SizedBox(height: 2),
             Text(subtitle,
                 style: tt.labelSmall?.copyWith(
-                    color: accent.withValues(alpha: 0.7), fontSize: 11)),
+                    color: accent.withValues(alpha: 0.7), fontSize: 12)),
           ],
         ])),
         if (trailing != null) trailing,
@@ -1289,10 +1289,10 @@ class _StatsScreenState extends State<StatsScreen>
     if (!isTappable) return card;
     return Material(
       color: Colors.transparent,
-      borderRadius: BorderRadius.circular(14),
+      borderRadius: BorderRadius.circular(12),
       child: InkWell(
         onTap: onTap,
-        borderRadius: BorderRadius.circular(14),
+        borderRadius: BorderRadius.circular(12),
         child: card,
       ),
     );
@@ -1306,7 +1306,7 @@ class _StatsScreenState extends State<StatsScreen>
       padding: const EdgeInsets.symmetric(vertical: 14, horizontal: 10),
       decoration: BoxDecoration(
         color: cs.onSurface.withValues(alpha: 0.04),
-        borderRadius: BorderRadius.circular(14),
+        borderRadius: BorderRadius.circular(12),
         border: Border.all(color: cs.onSurface.withValues(alpha: 0.06)),
       ),
       child: Column(children: [
@@ -1316,7 +1316,7 @@ class _StatsScreenState extends State<StatsScreen>
         const SizedBox(height: 4),
         Text(label,
             style: tt.labelSmall?.copyWith(
-                color: cs.onSurface.withValues(alpha: 0.35), fontSize: 10)),
+                color: cs.onSurface.withValues(alpha: 0.35), fontSize: 11)),
       ]),
     );
   }
@@ -1364,7 +1364,7 @@ class _StatsScreenState extends State<StatsScreen>
                                       color: isSelected
                                           ? cs.primary
                                           : cs.onSurface.withValues(alpha: 0.35),
-                                      fontSize: 9,
+                                      fontSize: 11,
                                       fontWeight: FontWeight.w600))),
                         Container(
                           height: max(ratio * 80, d.seconds > 0 ? 4 : 2),
@@ -1394,7 +1394,7 @@ class _StatsScreenState extends State<StatsScreen>
                       color: data[i].fullLabel == _dateKey(DateTime.now())
                           ? cs.primary.withValues(alpha: 0.8)
                           : cs.onSurface.withValues(alpha: 0.25),
-                      fontSize: 10,
+                      fontSize: 11,
                       fontWeight: data[i].fullLabel == _dateKey(DateTime.now())
                           ? FontWeight.w600
                           : FontWeight.w400,
@@ -1490,7 +1490,7 @@ class _StatsScreenState extends State<StatsScreen>
                       overflow: TextOverflow.ellipsis,
                       style: tt.labelSmall?.copyWith(
                           color: cs.onSurface.withValues(alpha: 0.3),
-                          fontSize: 10)),
+                          fontSize: 11)),
               ])),
           const SizedBox(width: 12),
           Column(crossAxisAlignment: CrossAxisAlignment.end, children: [
@@ -1504,7 +1504,7 @@ class _StatsScreenState extends State<StatsScreen>
                       ? l.statsScreenSessionCountOne(item.sessionCount)
                       : l.statsScreenSessionCountOther(item.sessionCount),
                   style: TextStyle(
-                      color: cs.onSurface.withValues(alpha: 0.2), fontSize: 9)),
+                      color: cs.onSurface.withValues(alpha: 0.2), fontSize: 11)),
           ]),
         ]),
       ),
@@ -2271,7 +2271,7 @@ class SessionDetailsSheetState extends State<SessionDetailsSheet> {
             child: Text(
               _fmtPos(position),
               style: const TextStyle(
-                  fontSize: 11, fontWeight: FontWeight.normal),
+                  fontSize: 12, fontWeight: FontWeight.normal),
             ),
           ),
         ],

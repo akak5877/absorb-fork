@@ -352,7 +352,7 @@ class _QuoteShareSheetState extends State<_QuoteShareSheet> {
           color: selected
               ? cs.primary.withValues(alpha: 0.16)
               : cs.onSurface.withValues(alpha: 0.06),
-          borderRadius: BorderRadius.circular(10),
+          borderRadius: BorderRadius.circular(8),
           border: Border.all(
             color: selected
                 ? cs.primary.withValues(alpha: 0.6)
@@ -446,7 +446,7 @@ class _QuoteCard extends StatelessWidget {
       final veil = _veilOpacity();
 
       return ClipRRect(
-        borderRadius: BorderRadius.circular(18),
+        borderRadius: BorderRadius.circular(16),
         child: Stack(fit: StackFit.expand, children: [
           if (cover != null)
             backdrop == _QuoteBackdrop.blur

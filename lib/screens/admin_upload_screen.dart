@@ -1436,7 +1436,7 @@ class _ExistingBookPickerState extends State<_ExistingBookPicker> {
             padding: const EdgeInsets.all(8),
             child: Row(children: [
               ClipRRect(
-                borderRadius: BorderRadius.circular(6),
+                borderRadius: BorderRadius.circular(8),
                 child: SizedBox(
                   width: 44,
                   height: 44,

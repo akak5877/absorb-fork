@@ -185,7 +185,7 @@ Widget _tipCard(ColorScheme cs, TextTheme tt, {required IconData icon, required 
       padding: const EdgeInsets.all(14),
       decoration: BoxDecoration(
         color: cs.surfaceContainerHigh,
-        borderRadius: BorderRadius.circular(14),
+        borderRadius: BorderRadius.circular(12),
       ),
       child: Row(
         crossAxisAlignment: CrossAxisAlignment.start,
@@ -194,7 +194,7 @@ Widget _tipCard(ColorScheme cs, TextTheme tt, {required IconData icon, required 
             padding: const EdgeInsets.all(8),
             decoration: BoxDecoration(
               color: cs.primaryContainer.withValues(alpha: 0.5),
-              borderRadius: BorderRadius.circular(10),
+              borderRadius: BorderRadius.circular(8),
             ),
             child: Icon(icon, size: 20, color: cs.primary),
           ),

@@ -608,16 +608,16 @@ class HomeScreenState extends State<HomeScreen> with SingleTickerProviderStateMi
                       if (allLibraries.length > 1)
                         Material(
                           color: cs.onSurface.withValues(alpha: 0.06),
-                          borderRadius: BorderRadius.circular(20),
+                          borderRadius: BorderRadius.circular(16),
                           clipBehavior: Clip.antiAlias,
                           child: InkWell(
                             onTap: () => showLibraryPickerSheet(context, lib),
-                            borderRadius: BorderRadius.circular(20),
+                            borderRadius: BorderRadius.circular(16),
                             child: Container(
                               padding: const EdgeInsets.symmetric(
                                   horizontal: 10, vertical: 5),
                               decoration: BoxDecoration(
-                                borderRadius: BorderRadius.circular(20),
+                                borderRadius: BorderRadius.circular(16),
                                 border: Border.all(
                                     color:
                                         cs.onSurface.withValues(alpha: 0.08)),
@@ -661,7 +661,7 @@ class HomeScreenState extends State<HomeScreen> with SingleTickerProviderStateMi
                             padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 5),
                             decoration: BoxDecoration(
                               color: cs.onSurface.withValues(alpha: 0.06),
-                              borderRadius: BorderRadius.circular(20),
+                              borderRadius: BorderRadius.circular(16),
                               border: Border.all(color: cs.onSurface.withValues(alpha: 0.08)),
                             ),
                             child: SizedBox(height: 20, child: Icon(Icons.tune_rounded, size: 18, color: cs.onSurfaceVariant)),
@@ -1120,11 +1120,11 @@ class _ContinueListeningCardState extends State<_ContinueListeningCard> {
 
     final card = Material(
       color: Colors.transparent,
-      borderRadius: BorderRadius.circular(14),
+      borderRadius: BorderRadius.circular(12),
       clipBehavior: Clip.antiAlias,
       child: Ink(
         decoration: BoxDecoration(
-          borderRadius: BorderRadius.circular(14),
+          borderRadius: BorderRadius.circular(12),
           gradient: LinearGradient(
             begin: Alignment.topLeft,
             end: Alignment.bottomRight,
@@ -1138,7 +1138,7 @@ class _ContinueListeningCardState extends State<_ContinueListeningCard> {
                   ? openDetails
                   : resume,
           onLongPress: widget.selectionMode ? null : openQuickActions,
-          borderRadius: BorderRadius.circular(14),
+          borderRadius: BorderRadius.circular(12),
           child: SizedBox(
             width: 150,
           child: Column(
@@ -1149,7 +1149,7 @@ class _ContinueListeningCardState extends State<_ContinueListeningCard> {
                 padding: const EdgeInsets.fromLTRB(10, 10, 10, 4),
                 child: DecoratedBox(
                   decoration: BoxDecoration(
-                    borderRadius: BorderRadius.circular(10),
+                    borderRadius: BorderRadius.circular(8),
                     boxShadow: [
                       BoxShadow(
                         color: accent.withValues(alpha: 0.45),
@@ -1160,7 +1160,7 @@ class _ContinueListeningCardState extends State<_ContinueListeningCard> {
                     ],
                   ),
                   child: ClipRRect(
-                    borderRadius: BorderRadius.circular(10),
+                    borderRadius: BorderRadius.circular(8),
                     child: AspectRatio(
                       aspectRatio: widget.rectangleCovers ? 2 / 3 : 1,
                       child: Stack(children: [
@@ -1245,7 +1245,7 @@ class _ContinueListeningCardState extends State<_ContinueListeningCard> {
                             style: tt.labelSmall?.copyWith(
                                 fontWeight: FontWeight.w700,
                                 color: rowAccent,
-                                fontSize: 11)),
+                                fontSize: 12)),
                         if (remaining > 0) ...[
                           const SizedBox(width: 6),
                           Expanded(
@@ -1253,7 +1253,7 @@ class _ContinueListeningCardState extends State<_ContinueListeningCard> {
                                 maxLines: 1,
                                 overflow: TextOverflow.ellipsis,
                                 style: tt.labelSmall?.copyWith(
-                                    color: cs.onSurfaceVariant, fontSize: 10)),
+                                    color: cs.onSurfaceVariant, fontSize: 11)),
                           ),
                         ],
                       ]),
@@ -1301,7 +1301,7 @@ class _ContinueListeningCardState extends State<_ContinueListeningCard> {
             child: IgnorePointer(
               child: DecoratedBox(
                 decoration: BoxDecoration(
-                  borderRadius: BorderRadius.circular(14),
+                  borderRadius: BorderRadius.circular(12),
                   border: Border.all(color: cs.primary, width: 3),
                   color: cs.primary.withValues(alpha: 0.18),
                 ),

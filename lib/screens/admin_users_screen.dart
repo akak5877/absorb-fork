@@ -188,7 +188,7 @@ class _AdminUsersScreenState extends State<AdminUsersScreen> {
           ]),
           const SizedBox(height: 3),
           Text(subtext, maxLines: 1, overflow: TextOverflow.ellipsis,
-            style: tt.labelSmall?.copyWith(color: subColor, fontSize: 10)),
+            style: tt.labelSmall?.copyWith(color: subColor, fontSize: 11)),
         ]),
       ),
     );
@@ -417,7 +417,7 @@ class _UserDetailScreenState extends State<_UserDetailScreen> {
                 _isOnline ? l.adminUsersOnlineNow : l.adminUsersLastSeen(_lastSeenStr),
                 style: tt.labelSmall?.copyWith(
                   color: _isOnline ? const Color(0xFF4CAF50).withValues(alpha: 0.8) : cs.onSurface.withValues(alpha: 0.3),
-                  fontSize: 11,
+                  fontSize: 12,
                 ),
               ),
               const SizedBox(width: 8),
@@ -427,7 +427,7 @@ class _UserDetailScreenState extends State<_UserDetailScreen> {
                   color: _isRoot ? Colors.amber.withValues(alpha: 0.12) : cs.primary.withValues(alpha: 0.1),
                   borderRadius: BorderRadius.circular(4)),
                 child: Text(_userType, style: tt.labelSmall?.copyWith(
-                  color: _isRoot ? Colors.amber : cs.primary, fontSize: 9, fontWeight: FontWeight.w600)),
+                  color: _isRoot ? Colors.amber : cs.primary, fontSize: 11, fontWeight: FontWeight.w600)),
               ),
             ]),
           ),
@@ -470,7 +470,7 @@ class _UserDetailScreenState extends State<_UserDetailScreen> {
                                       padding: const EdgeInsets.symmetric(vertical: 12),
                                       decoration: BoxDecoration(
                                         color: cs.surfaceContainerHigh,
-                                        borderRadius: BorderRadius.circular(14),
+                                        borderRadius: BorderRadius.circular(12),
                                       ),
                                       child: Row(mainAxisAlignment: MainAxisAlignment.center, children: [
                                         Icon(Icons.history_rounded, size: 16, color: cs.onSurface.withValues(alpha: 0.4)),
@@ -503,7 +503,7 @@ class _UserDetailScreenState extends State<_UserDetailScreen> {
                                         padding: const EdgeInsets.symmetric(vertical: 10),
                                         decoration: BoxDecoration(
                                           color: cs.surfaceContainerHigh,
-                                          borderRadius: BorderRadius.circular(14),
+                                          borderRadius: BorderRadius.circular(12),
                                         ),
                                         child: Row(mainAxisAlignment: MainAxisAlignment.center, children: [
                                           if (_loadingMoreSessions)
@@ -544,7 +544,7 @@ class _UserDetailScreenState extends State<_UserDetailScreen> {
                                         padding: const EdgeInsets.symmetric(vertical: 12),
                                         decoration: BoxDecoration(
                                           color: cs.surfaceContainerHigh,
-                                          borderRadius: BorderRadius.circular(14),
+                                          borderRadius: BorderRadius.circular(12),
                                         ),
                                         child: Row(mainAxisAlignment: MainAxisAlignment.center, children: [
                                           if (_fetchingMore)
@@ -579,7 +579,7 @@ class _UserDetailScreenState extends State<_UserDetailScreen> {
         child: Column(children: [
           Text(value, style: tt.titleMedium?.copyWith(fontWeight: FontWeight.w700, color: color)),
           const SizedBox(height: 2),
-          Text(label, style: tt.labelSmall?.copyWith(color: cs.onSurface.withValues(alpha: 0.3), fontSize: 10)),
+          Text(label, style: tt.labelSmall?.copyWith(color: cs.onSurface.withValues(alpha: 0.3), fontSize: 11)),
         ]),
       ),
     );
@@ -625,7 +625,7 @@ class _UserDetailScreenState extends State<_UserDetailScreen> {
       padding: const EdgeInsets.fromLTRB(16, 0, 16, 6),
       child: Container(
         padding: const EdgeInsets.all(12),
-        decoration: BoxDecoration(color: cs.surfaceContainerHigh, borderRadius: BorderRadius.circular(14)),
+        decoration: BoxDecoration(color: cs.surfaceContainerHigh, borderRadius: BorderRadius.circular(12)),
         child: Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
           ClipRRect(
             borderRadius: BorderRadius.circular(8),
@@ -641,7 +641,7 @@ class _UserDetailScreenState extends State<_UserDetailScreen> {
               maxLines: 1, overflow: TextOverflow.ellipsis),
             if (subtitle.isNotEmpty) ...[
               const SizedBox(height: 1),
-              Text(subtitle, style: tt.labelSmall?.copyWith(color: cs.onSurface.withValues(alpha: 0.3), fontSize: 10),
+              Text(subtitle, style: tt.labelSmall?.copyWith(color: cs.onSurface.withValues(alpha: 0.3), fontSize: 11),
                 maxLines: 1, overflow: TextOverflow.ellipsis),
             ],
             const SizedBox(height: 6),
@@ -662,15 +662,15 @@ class _UserDetailScreenState extends State<_UserDetailScreen> {
               Text(isFinished ? AppLocalizations.of(context)!.finished : '$percent%',
                 style: tt.labelSmall?.copyWith(
                   color: isFinished ? Colors.green.withValues(alpha: 0.8) : cs.onSurfaceVariant.withValues(alpha: 0.6),
-                  fontWeight: FontWeight.w600, fontSize: 10)),
+                  fontWeight: FontWeight.w600, fontSize: 11)),
             ]),
             const SizedBox(height: 3),
             Row(children: [
               Text('${formatHm(currentTime.toDouble())} / ${formatHm(duration.toDouble())}',
-                style: tt.labelSmall?.copyWith(color: cs.onSurface.withValues(alpha: 0.2), fontSize: 9)),
+                style: tt.labelSmall?.copyWith(color: cs.onSurface.withValues(alpha: 0.2), fontSize: 11)),
               if (lastUpdateStr.isNotEmpty) ...[
                 const Spacer(),
-                Text(lastUpdateStr, style: tt.labelSmall?.copyWith(color: cs.onSurface.withValues(alpha: 0.2), fontSize: 9)),
+                Text(lastUpdateStr, style: tt.labelSmall?.copyWith(color: cs.onSurface.withValues(alpha: 0.2), fontSize: 11)),
               ],
             ]),
           ])),
@@ -702,9 +702,9 @@ class _UserDetailScreenState extends State<_UserDetailScreen> {
       padding: const EdgeInsets.fromLTRB(16, 0, 16, 6),
       child: Material(
         color: cs.surfaceContainerHigh,
-        borderRadius: BorderRadius.circular(14),
+        borderRadius: BorderRadius.circular(12),
         child: InkWell(
-          borderRadius: BorderRadius.circular(14),
+          borderRadius: BorderRadius.circular(12),
           onTap: () => _showSessionDetails(s),
           child: Padding(
             padding: const EdgeInsets.all(12),
@@ -724,17 +724,17 @@ class _UserDetailScreenState extends State<_UserDetailScreen> {
           const SizedBox(width: 10),
           Expanded(child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
             Text(title, maxLines: 1, overflow: TextOverflow.ellipsis,
-              style: tt.bodySmall?.copyWith(color: cs.onSurface, fontWeight: FontWeight.w600, fontSize: 12)),
+              style: tt.bodySmall?.copyWith(color: cs.onSurface, fontWeight: FontWeight.w600, fontSize: 13)),
             if (author.isNotEmpty)
               Text(author, maxLines: 1, overflow: TextOverflow.ellipsis,
-                style: TextStyle(color: cs.onSurface.withValues(alpha: 0.3), fontSize: 10)),
+                style: TextStyle(color: cs.onSurface.withValues(alpha: 0.3), fontSize: 11)),
           ])),
           const SizedBox(width: 8),
           Column(crossAxisAlignment: CrossAxisAlignment.end, children: [
             Text(formatHm(duration), style: tt.labelSmall?.copyWith(
-              color: cs.onSurface.withValues(alpha: 0.4), fontWeight: FontWeight.w600, fontSize: 11)),
+              color: cs.onSurface.withValues(alpha: 0.4), fontWeight: FontWeight.w600, fontSize: 12)),
             if (updatedAt != null)
-              Text(_relativeDate(updatedAt), style: TextStyle(color: cs.onSurface.withValues(alpha: 0.18), fontSize: 9)),
+              Text(_relativeDate(updatedAt), style: TextStyle(color: cs.onSurface.withValues(alpha: 0.18), fontSize: 11)),
           ]),
         ]),
       ),
@@ -825,7 +825,7 @@ class _UserDetailScreenState extends State<_UserDetailScreen> {
             const SizedBox(height: 10),
             Text(
               hasHeaders ? l.adminSetupFileNoteWithHeaders : l.adminSetupFileNote,
-              style: TextStyle(fontSize: 12, color: cs.onSurfaceVariant.withValues(alpha: 0.8)),
+              style: TextStyle(fontSize: 13, color: cs.onSurfaceVariant.withValues(alpha: 0.8)),
             ),
           ]),
           actions: [
@@ -1046,7 +1046,7 @@ class _UserEditorSheetState extends State<_UserEditorSheet> {
                     padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 10),
                     decoration: BoxDecoration(
                       color: sel ? cs.primary.withValues(alpha: 0.1) : cs.onSurface.withValues(alpha: 0.03),
-                      borderRadius: BorderRadius.circular(10),
+                      borderRadius: BorderRadius.circular(8),
                       border: Border.all(color: sel ? cs.primary.withValues(alpha: 0.3) : cs.onSurface.withValues(alpha: 0.06))),
                     child: Row(children: [
                       Icon(sel ? Icons.check_circle_rounded : Icons.circle_outlined, size: 18, color: sel ? cs.primary : cs.onSurface.withValues(alpha: 0.24)),
@@ -1075,7 +1075,7 @@ class _UserEditorSheetState extends State<_UserEditorSheet> {
         Padding(padding: EdgeInsets.fromLTRB(20, 8, 20, MediaQuery.of(context).padding.bottom + 12),
           child: SizedBox(width: double.infinity, height: 48, child: FilledButton(
             onPressed: _saving ? null : _save,
-            style: FilledButton.styleFrom(backgroundColor: cs.primary, shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(14))),
+            style: FilledButton.styleFrom(backgroundColor: cs.primary, shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12))),
             child: _saving
               ? SizedBox(width: 20, height: 20, child: CircularProgressIndicator(strokeWidth: 2, color: cs.onPrimary))
               : Text(_isNew ? l.adminUsersCreateUser : l.adminUsersSaveChanges, style: TextStyle(fontWeight: FontWeight.w700, color: cs.onPrimary)),
@@ -1105,13 +1105,13 @@ class _UserEditorSheetState extends State<_UserEditorSheet> {
         child: Column(children: [
           Icon(ic, size: 20, color: on ? cs.primary : cs.onSurface.withValues(alpha: 0.3)), const SizedBox(height: 4),
           Text(label,
-            style: tt.labelSmall?.copyWith(color: on ? cs.primary : cs.onSurfaceVariant.withValues(alpha: 0.6), fontWeight: on ? FontWeight.w700 : FontWeight.w500, fontSize: 11)),
+            style: tt.labelSmall?.copyWith(color: on ? cs.primary : cs.onSurfaceVariant.withValues(alpha: 0.6), fontWeight: on ? FontWeight.w700 : FontWeight.w500, fontSize: 12)),
         ]))));
   }
 
   Widget _sw(ColorScheme cs, String l, bool v, ValueChanged<bool> cb, {String? sub}) => SwitchListTile(dense: true, contentPadding: EdgeInsets.zero,
-    title: Text(l, style: TextStyle(color: cs.onSurface, fontSize: 14)),
-    subtitle: sub != null ? Text(sub, style: TextStyle(color: cs.onSurface.withValues(alpha: 0.3), fontSize: 11)) : null,
+    title: Text(l, style: TextStyle(color: cs.onSurface, fontSize: 15)),
+    subtitle: sub != null ? Text(sub, style: TextStyle(color: cs.onSurface.withValues(alpha: 0.3), fontSize: 12)) : null,
     value: v, onChanged: cb);
 
   Future<void> _save() async {

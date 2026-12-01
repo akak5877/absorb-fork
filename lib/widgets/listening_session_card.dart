@@ -105,7 +105,7 @@ class ListeningSessionCard extends StatelessWidget {
                         style: tt.bodyMedium?.copyWith(
                           color: cs.onSurface,
                           fontWeight: FontWeight.w600,
-                          fontSize: 14,
+                          fontSize: 15,
                         ),
                       ),
                       if (author.isNotEmpty) ...[
@@ -116,7 +116,7 @@ class ListeningSessionCard extends StatelessWidget {
                           overflow: TextOverflow.ellipsis,
                           style: TextStyle(
                             color: cs.onSurface.withValues(alpha: 0.6),
-                            fontSize: 12,
+                            fontSize: 13,
                           ),
                         ),
                       ],
@@ -141,7 +141,7 @@ class ListeningSessionCard extends StatelessWidget {
                         _relativeDate(updatedAt, l),
                         style: TextStyle(
                           color: cs.onSurface.withValues(alpha: 0.5),
-                          fontSize: 11,
+                          fontSize: 12,
                         ),
                       ),
                     ],

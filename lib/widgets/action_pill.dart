@@ -76,7 +76,7 @@ class _ActionPill extends StatelessWidget {
             // font scales rather than overflowing it.
             Flexible(child: Text(data.label, textAlign: TextAlign.center, maxLines: 2,
               overflow: TextOverflow.ellipsis,
-              style: TextStyle(color: textColor, fontSize: 11, fontWeight: FontWeight.w500, height: 1.15))),
+              style: TextStyle(color: textColor, fontSize: 12, fontWeight: FontWeight.w500, height: 1.15))),
           ],
         ),
       ),

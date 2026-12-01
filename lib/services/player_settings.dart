@@ -1352,7 +1352,7 @@ class PlayerSettings {
   static Future<void> setEinkMode(bool v) => _set('einkMode', v);
 
   /// Seed color (ARGB int) used when [getColorSource] is 'manual'.
-  static Future<int> getManualSeedColor() => _get('manualSeedColor', 0xFF7C6FBF);
+  static Future<int> getManualSeedColor() => _get('manualSeedColor', 0xFFE8873A);
   static Future<void> setManualSeedColor(int v) => _set('manualSeedColor', v);
 
   /// Strength of the primary-tinted background gradient (top alpha, 0 = flat).

@@ -1135,7 +1135,7 @@ class _AdminLibraryEditScreenState extends State<AdminLibraryEditScreen> {
               margin: const EdgeInsets.only(bottom: 8),
               decoration: BoxDecoration(
                 color: colors.surfaceContainerHigh,
-                borderRadius: BorderRadius.circular(14),
+                borderRadius: BorderRadius.circular(12),
               ),
               child: ListTile(
                 leading: Switch(

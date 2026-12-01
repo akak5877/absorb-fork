@@ -237,7 +237,7 @@ class _BookRequestReleaseScreenState extends State<BookRequestReleaseScreen> {
     );
     return Row(children: [
       ClipRRect(
-        borderRadius: BorderRadius.circular(6),
+        borderRadius: BorderRadius.circular(8),
         child: r.coverUrl == null
             ? box
             : CachedNetworkImage(
@@ -372,8 +372,8 @@ class _BookRequestReleaseScreenState extends State<BookRequestReleaseScreen> {
 
   Widget _chip(String text, Color color) => Container(
         padding: const EdgeInsets.symmetric(horizontal: 7, vertical: 3),
-        decoration: BoxDecoration(color: color.withValues(alpha: 0.13), borderRadius: BorderRadius.circular(6)),
-        child: Text(text, style: TextStyle(fontSize: 11, fontWeight: FontWeight.w600, color: color)),
+        decoration: BoxDecoration(color: color.withValues(alpha: 0.13), borderRadius: BorderRadius.circular(8)),
+        child: Text(text, style: TextStyle(fontSize: 12, fontWeight: FontWeight.w600, color: color)),
       );
 
   String _reasonLabel(AppLocalizations l, BookRequestReleaseReason r) {

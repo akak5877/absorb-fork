@@ -797,7 +797,7 @@ class _AbsorbingScreenState extends State<AbsorbingScreen> {
                   padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 5),
                   decoration: BoxDecoration(
                     color: subtleBg,
-                    borderRadius: BorderRadius.circular(20),
+                    borderRadius: BorderRadius.circular(16),
                     border: Border.all(color: subtleBorder),
                   ),
                   child: SizedBox(
@@ -843,7 +843,7 @@ class _AbsorbingScreenState extends State<AbsorbingScreen> {
                   padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 5),
                   decoration: BoxDecoration(
                     color: subtleBg,
-                    borderRadius: BorderRadius.circular(20),
+                    borderRadius: BorderRadius.circular(16),
                     border: Border.all(color: subtleBorder),
                   ),
                   child: SizedBox(
@@ -860,7 +860,7 @@ class _AbsorbingScreenState extends State<AbsorbingScreen> {
                                   : _queueMode == 'auto_next'
                                       ? (_mergeLibraries ? l.queueModeAuto : lib.isPodcastLibrary ? l.queueModeShowLabel : l.queueModeSeriesLabel)
                                       : l.queueModeManual,
-                          style: TextStyle(fontSize: 10, fontWeight: FontWeight.w600, color: cs.primary),
+                          style: TextStyle(fontSize: 11, fontWeight: FontWeight.w600, color: cs.primary),
                         ),
                       ],
                     ]),
@@ -904,7 +904,7 @@ class _AbsorbingScreenState extends State<AbsorbingScreen> {
 
           final fullHeader = AbsorbPageHeader(
             title: Wording.of(context).absorbingTitle,
-            padding: const EdgeInsets.fromLTRB(20, 12, 20, 0),
+            padding: const EdgeInsets.fromLTRB(16, 12, 16, 0),
             trailing: offlineIcon,
             actions: headerActions,
           );
@@ -932,7 +932,7 @@ class _AbsorbingScreenState extends State<AbsorbingScreen> {
                     return Text(
                       hasNext ? l.upNext(_upNextLabel!) : l.nothingUpNext,
                       style: TextStyle(
-                        fontSize: 10,
+                        fontSize: 11,
                         fontWeight: FontWeight.w600,
                         color: hasNext ? greenColor : redColor,
                       ),
@@ -1634,7 +1634,7 @@ class _ReorderAbsorbingSheetState extends State<_ReorderAbsorbingSheet> {
     return Container(
       decoration: BoxDecoration(
         color: cs.surface,
-        borderRadius: const BorderRadius.vertical(top: Radius.circular(20)),
+        borderRadius: const BorderRadius.vertical(top: Radius.circular(24)),
       ),
       child: Column(children: [
         // Handle

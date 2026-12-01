@@ -67,7 +67,7 @@ class AdminTaskIndicator extends StatelessWidget {
                   '$runningCount',
                   style: TextStyle(
                     color: cs.onPrimary,
-                    fontSize: 9,
+                    fontSize: 11,
                     fontWeight: FontWeight.w700,
                   ),
                 ),
@@ -217,7 +217,7 @@ class _ServerTaskCard extends StatelessWidget {
       padding: const EdgeInsets.all(14),
       decoration: BoxDecoration(
         color: cs.surfaceContainerHigh,
-        borderRadius: BorderRadius.circular(14),
+        borderRadius: BorderRadius.circular(12),
       ),
       child: Row(
         crossAxisAlignment: CrossAxisAlignment.start,

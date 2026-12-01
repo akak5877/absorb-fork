@@ -179,7 +179,7 @@ class _UpcomingReleasesScreenState extends State<UpcomingReleasesScreen> {
                 style: tt.bodyMedium?.copyWith(fontWeight: FontWeight.w600)),
               const SizedBox(height: 4),
               Text(l.upcomingReleasesFinishedAfterDesc,
-                style: tt.bodySmall?.copyWith(color: cs.onSurfaceVariant, fontSize: 11)),
+                style: tt.bodySmall?.copyWith(color: cs.onSurfaceVariant, fontSize: 12)),
               const SizedBox(height: 12),
               Row(children: [
                 for (final v in options) ...[
@@ -196,7 +196,7 @@ class _UpcomingReleasesScreenState extends State<UpcomingReleasesScreen> {
                           color: v == _finishedAfterYears
                               ? cs.primary.withValues(alpha: 0.15)
                               : cs.onSurface.withValues(alpha: 0.06),
-                          borderRadius: BorderRadius.circular(14),
+                          borderRadius: BorderRadius.circular(12),
                           border: Border.all(color: v == _finishedAfterYears
                               ? cs.primary.withValues(alpha: 0.3)
                               : cs.onSurface.withValues(alpha: 0.1)),
@@ -205,7 +205,7 @@ class _UpcomingReleasesScreenState extends State<UpcomingReleasesScreen> {
                           v == 0 ? l.upcomingReleasesFinishedAfterNever : l.upcomingReleasesFinishedAfterYears(v),
                           style: TextStyle(
                             color: v == _finishedAfterYears ? cs.primary : cs.onSurfaceVariant,
-                            fontSize: 12, fontWeight: FontWeight.w500),
+                            fontSize: 13, fontWeight: FontWeight.w500),
                         )),
                       ),
                     ),
@@ -218,11 +218,11 @@ class _UpcomingReleasesScreenState extends State<UpcomingReleasesScreen> {
                 contentPadding: EdgeInsets.zero,
                 leading: Icon(Icons.visibility_off_rounded, color: cs.primary, size: 22),
                 title: Text(l.upcomingReleasesSkippedTitle,
-                  style: const TextStyle(fontSize: 14, fontWeight: FontWeight.w500)),
+                  style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w500)),
                 subtitle: _service.skippedCount == 0
-                    ? Text(l.upcomingReleasesSkippedNone, style: TextStyle(fontSize: 11, color: cs.onSurfaceVariant))
+                    ? Text(l.upcomingReleasesSkippedNone, style: TextStyle(fontSize: 12, color: cs.onSurfaceVariant))
                     : Text(l.upcomingReleasesSkippedCount(_service.skippedCount),
-                        style: TextStyle(fontSize: 11, color: cs.onSurfaceVariant)),
+                        style: TextStyle(fontSize: 12, color: cs.onSurfaceVariant)),
                 trailing: Icon(Icons.chevron_right_rounded, color: cs.onSurfaceVariant),
                 dense: true,
                 enabled: _service.skippedCount > 0,
@@ -236,9 +236,9 @@ class _UpcomingReleasesScreenState extends State<UpcomingReleasesScreen> {
                   contentPadding: EdgeInsets.zero,
                   leading: Icon(Icons.playlist_remove_rounded, color: cs.primary, size: 22),
                   title: Text(l.upcomingReleasesRemovedBooksTitle,
-                    style: const TextStyle(fontSize: 14, fontWeight: FontWeight.w500)),
+                    style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w500)),
                   subtitle: Text(l.upcomingReleasesRemovedCount(_service.ignoredCount),
-                    style: TextStyle(fontSize: 11, color: cs.onSurfaceVariant)),
+                    style: TextStyle(fontSize: 12, color: cs.onSurfaceVariant)),
                   trailing: Icon(Icons.chevron_right_rounded, color: cs.onSurfaceVariant),
                   dense: true,
                   onTap: () {
@@ -250,9 +250,9 @@ class _UpcomingReleasesScreenState extends State<UpcomingReleasesScreen> {
                 contentPadding: EdgeInsets.zero,
                 leading: Icon(Icons.language_rounded, color: cs.primary, size: 22),
                 title: Text(l.audibleSeriesRegionTitle,
-                  style: const TextStyle(fontSize: 14, fontWeight: FontWeight.w500)),
+                  style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w500)),
                 subtitle: Text(ApiService.audibleRegions[_region] ?? _region.toUpperCase(),
-                  style: TextStyle(fontSize: 11, color: cs.onSurfaceVariant)),
+                  style: TextStyle(fontSize: 12, color: cs.onSurfaceVariant)),
                 trailing: Icon(Icons.chevron_right_rounded, color: cs.onSurfaceVariant),
                 dense: true,
                 onTap: () {
@@ -297,7 +297,7 @@ class _UpcomingReleasesScreenState extends State<UpcomingReleasesScreen> {
         padding: const EdgeInsets.all(14),
         decoration: BoxDecoration(
           color: cs.primary.withValues(alpha: 0.08),
-          borderRadius: BorderRadius.circular(14),
+          borderRadius: BorderRadius.circular(12),
           border: Border.all(color: cs.primary.withValues(alpha: 0.2)),
         ),
         child: Row(children: [
@@ -305,9 +305,9 @@ class _UpcomingReleasesScreenState extends State<UpcomingReleasesScreen> {
           const SizedBox(width: 12),
           Expanded(
             child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-              Text(title, style: TextStyle(fontSize: 14, fontWeight: FontWeight.w600, color: cs.onSurface)),
+              Text(title, style: TextStyle(fontSize: 15, fontWeight: FontWeight.w600, color: cs.onSurface)),
               const SizedBox(height: 2),
-              Text(desc, style: TextStyle(fontSize: 11, color: cs.onSurfaceVariant)),
+              Text(desc, style: TextStyle(fontSize: 12, color: cs.onSurfaceVariant)),
             ]),
           ),
           Icon(Icons.chevron_right_rounded, color: cs.onSurfaceVariant),
@@ -351,7 +351,7 @@ class _UpcomingReleasesScreenState extends State<UpcomingReleasesScreen> {
                   const SizedBox(width: 8),
                   Expanded(
                     child: Text(l.upcomingReleasesFirstScanNote,
-                      style: TextStyle(fontSize: 12, color: cs.onSurfaceVariant)),
+                      style: TextStyle(fontSize: 13, color: cs.onSurfaceVariant)),
                   ),
                 ]),
               ),
@@ -374,12 +374,12 @@ class _UpcomingReleasesScreenState extends State<UpcomingReleasesScreen> {
                 contentPadding: EdgeInsets.zero,
                 leading: Icon(Icons.receipt_long_rounded, color: cs.primary, size: 22),
                 title: Text(l.upcomingReleasesLastScanReport,
-                  style: const TextStyle(fontSize: 14, fontWeight: FontWeight.w500)),
+                  style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w500)),
                 subtitle: Text(
                   report.deep
                       ? l.upcomingReleasesReportFoundDeep(report.upcoming, report.recent, report.missing)
                       : l.upcomingReleasesReportFound(report.upcoming, report.recent),
-                  style: TextStyle(fontSize: 11, color: cs.onSurfaceVariant)),
+                  style: TextStyle(fontSize: 12, color: cs.onSurfaceVariant)),
                 trailing: Icon(Icons.chevron_right_rounded, color: cs.onSurfaceVariant),
                 dense: true,
                 onTap: () {
@@ -442,7 +442,7 @@ class _UpcomingReleasesScreenState extends State<UpcomingReleasesScreen> {
               const SizedBox(height: 2),
               Center(child: Text(
                 report.deep ? '${l.upcomingReleasesScanDeepOption} - $ageLabel' : ageLabel,
-                style: tt.bodySmall?.copyWith(color: cs.onSurfaceVariant, fontSize: 11))),
+                style: tt.bodySmall?.copyWith(color: cs.onSurfaceVariant, fontSize: 12))),
               const SizedBox(height: 12),
               _reportRow(cs, Icons.check_circle_outline_rounded,
                 l.upcomingReleasesReportChecked(report.checked)),
@@ -459,7 +459,7 @@ class _UpcomingReleasesScreenState extends State<UpcomingReleasesScreen> {
                 Padding(
                   padding: const EdgeInsets.only(left: 28, bottom: 6),
                   child: Text(_reportNames(report.unmatchedNames),
-                    style: TextStyle(fontSize: 11, color: cs.onSurfaceVariant)),
+                    style: TextStyle(fontSize: 12, color: cs.onSurfaceVariant)),
                 ),
               _reportRow(cs, Icons.error_outline_rounded,
                 l.upcomingReleasesReportFailed(report.failedNames.length),
@@ -468,7 +468,7 @@ class _UpcomingReleasesScreenState extends State<UpcomingReleasesScreen> {
                 Padding(
                   padding: const EdgeInsets.only(left: 28),
                   child: Text(_reportNames(report.failedNames),
-                    style: TextStyle(fontSize: 11, color: cs.onSurfaceVariant)),
+                    style: TextStyle(fontSize: 12, color: cs.onSurfaceVariant)),
                 ),
             ]),
           ),
@@ -548,7 +548,7 @@ class _UpcomingReleasesScreenState extends State<UpcomingReleasesScreen> {
           ListTile(
             leading: Icon(Icons.collections_bookmark_rounded, color: cs.primary, size: 22),
             title: Text(l.upcomingReleasesOpenLibrarySeries,
-              style: const TextStyle(fontSize: 14, fontWeight: FontWeight.w500)),
+              style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w500)),
             dense: true, visualDensity: VisualDensity.compact,
             onTap: () {
               Navigator.pop(context);
@@ -565,7 +565,7 @@ class _UpcomingReleasesScreenState extends State<UpcomingReleasesScreen> {
           ),
         ListTile(
           leading: Icon(Icons.refresh_rounded, color: cs.primary, size: 22),
-          title: Text(l.upcomingReleasesRescanReleaseDate, style: const TextStyle(fontSize: 14, fontWeight: FontWeight.w500)),
+          title: Text(l.upcomingReleasesRescanReleaseDate, style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w500)),
           dense: true, visualDensity: VisualDensity.compact,
           onTap: () {
             Navigator.pop(context);
@@ -577,7 +577,7 @@ class _UpcomingReleasesScreenState extends State<UpcomingReleasesScreen> {
             leading: Icon(Icons.menu_book_rounded, color: cs.primary, size: 22),
             title: Text(l.rmabRequestCta,
                 style: const TextStyle(
-                    fontSize: 14, fontWeight: FontWeight.w500)),
+                    fontSize: 15, fontWeight: FontWeight.w500)),
             dense: true,
             visualDensity: VisualDensity.compact,
             onTap: () {
@@ -594,7 +594,7 @@ class _UpcomingReleasesScreenState extends State<UpcomingReleasesScreen> {
           ),
         ListTile(
           leading: Icon(Icons.playlist_remove_rounded, color: cs.error, size: 22),
-          title: Text(l.upcomingReleasesRemoveFromList, style: const TextStyle(fontSize: 14, fontWeight: FontWeight.w500)),
+          title: Text(l.upcomingReleasesRemoveFromList, style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w500)),
           dense: true, visualDensity: VisualDensity.compact,
           onTap: () {
             Navigator.pop(context);
@@ -637,18 +637,18 @@ class _UpcomingReleasesScreenState extends State<UpcomingReleasesScreen> {
           ListTile(
             leading: Icon(Icons.playlist_remove_rounded, color: cs.primary, size: 22),
             title: Text(l.upcomingReleasesRemoveThisScan,
-              style: const TextStyle(fontSize: 14, fontWeight: FontWeight.w500)),
+              style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w500)),
             subtitle: Text(l.upcomingReleasesRemoveThisScanDesc,
-              style: TextStyle(fontSize: 11, color: cs.onSurfaceVariant)),
+              style: TextStyle(fontSize: 12, color: cs.onSurfaceVariant)),
             dense: true, visualDensity: VisualDensity.compact,
             onTap: () => Navigator.pop(ctx, false),
           ),
           ListTile(
             leading: Icon(Icons.block_rounded, color: cs.error, size: 22),
             title: Text(l.upcomingReleasesRemoveForever,
-              style: const TextStyle(fontSize: 14, fontWeight: FontWeight.w500)),
+              style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w500)),
             subtitle: Text(l.upcomingReleasesRemoveForeverDesc,
-              style: TextStyle(fontSize: 11, color: cs.onSurfaceVariant)),
+              style: TextStyle(fontSize: 12, color: cs.onSurfaceVariant)),
             dense: true, visualDensity: VisualDensity.compact,
             onTap: () => Navigator.pop(ctx, true),
           ),
@@ -798,14 +798,14 @@ class _UpcomingReleasesScreenState extends State<UpcomingReleasesScreen> {
                       padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 5),
                       decoration: BoxDecoration(
                         color: cs.primary.withValues(alpha: 0.1),
-                        borderRadius: BorderRadius.circular(20),
+                        borderRadius: BorderRadius.circular(16),
                         border: Border.all(color: cs.primary.withValues(alpha: 0.2)),
                       ),
                       child: Row(mainAxisSize: MainAxisSize.min, children: [
                         Icon(Icons.refresh_rounded, size: 14, color: cs.primary),
                         const SizedBox(width: 4),
                         Text(l.upcomingReleasesScanSeries,
-                          style: TextStyle(fontSize: 12, fontWeight: FontWeight.w600, color: cs.primary)),
+                          style: TextStyle(fontSize: 13, fontWeight: FontWeight.w600, color: cs.primary)),
                       ]),
                     ),
                   ),
@@ -847,7 +847,7 @@ class _UpcomingReleasesScreenState extends State<UpcomingReleasesScreen> {
                       _service.currentSeriesName != null
                           ? l.upcomingReleasesCheckingSeries(_service.currentSeriesName!, _service.processedCount, _service.totalSeries)
                           : l.upcomingReleasesLoadingSeries,
-                      style: tt.bodySmall?.copyWith(color: cs.onSurfaceVariant, fontSize: 11),
+                      style: tt.bodySmall?.copyWith(color: cs.onSurfaceVariant, fontSize: 12),
                       maxLines: 1,
                       overflow: TextOverflow.ellipsis,
                     ),
@@ -872,7 +872,7 @@ class _UpcomingReleasesScreenState extends State<UpcomingReleasesScreen> {
                   if (_service.hasCachedResults && _service.cacheTime != null) ...[
                     const SizedBox(width: 6),
                     Text(_cacheAgeLabel(l), style: tt.bodySmall?.copyWith(
-                      color: cs.onSurfaceVariant.withValues(alpha: 0.5), fontSize: 11)),
+                      color: cs.onSurfaceVariant.withValues(alpha: 0.5), fontSize: 12)),
                   ],
                   if (_service.skippedCount > 0) ...[
                     const SizedBox(width: 6),
@@ -881,7 +881,7 @@ class _UpcomingReleasesScreenState extends State<UpcomingReleasesScreen> {
                       child: Text(
                         l.upcomingReleasesSkippedCount(_service.skippedCount),
                         style: tt.bodySmall?.copyWith(
-                          color: cs.primary, fontSize: 11, fontWeight: FontWeight.w600),
+                          color: cs.primary, fontSize: 12, fontWeight: FontWeight.w600),
                       ),
                     ),
                   ],
@@ -913,14 +913,14 @@ class _UpcomingReleasesScreenState extends State<UpcomingReleasesScreen> {
                         padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 5),
                         decoration: BoxDecoration(
                           color: _sortByDate ? cs.primary.withValues(alpha: 0.15) : cs.onSurface.withValues(alpha: 0.06),
-                          borderRadius: BorderRadius.circular(20),
+                          borderRadius: BorderRadius.circular(16),
                           border: _sortByDate ? Border.all(color: cs.primary.withValues(alpha: 0.3)) : null,
                         ),
                         child: Row(mainAxisSize: MainAxisSize.min, children: [
                           Icon(Icons.calendar_today_rounded, size: 13,
                             color: _sortByDate ? cs.primary : cs.onSurfaceVariant),
                           const SizedBox(width: 4),
-                          Text(l.upcomingReleasesDateChip, style: TextStyle(fontSize: 11, fontWeight: FontWeight.w600,
+                          Text(l.upcomingReleasesDateChip, style: TextStyle(fontSize: 12, fontWeight: FontWeight.w600,
                             color: _sortByDate ? cs.primary : cs.onSurfaceVariant)),
                         ]),
                       ),
@@ -1083,12 +1083,12 @@ class _UpcomingReleasesScreenState extends State<UpcomingReleasesScreen> {
         padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 6),
         decoration: BoxDecoration(
           color: selected ? cs.primary.withValues(alpha: 0.15) : cs.onSurface.withValues(alpha: 0.06),
-          borderRadius: BorderRadius.circular(20),
+          borderRadius: BorderRadius.circular(16),
           border: Border.all(color: selected ? cs.primary.withValues(alpha: 0.3) : cs.onSurface.withValues(alpha: 0.1)),
         ),
         child: Text(label, style: TextStyle(
           color: selected ? cs.primary : cs.onSurfaceVariant,
-          fontSize: 12, fontWeight: FontWeight.w600,
+          fontSize: 13, fontWeight: FontWeight.w600,
         )),
       ),
     );
@@ -1143,10 +1143,10 @@ class _UpcomingReleasesScreenState extends State<UpcomingReleasesScreen> {
                     padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 2),
                     decoration: BoxDecoration(
                       color: cs.error.withValues(alpha: 0.12),
-                      borderRadius: BorderRadius.circular(10),
+                      borderRadius: BorderRadius.circular(8),
                     ),
                     child: Text('${r.missingBooks.length}',
-                      style: TextStyle(fontSize: 11, fontWeight: FontWeight.w700, color: cs.error)),
+                      style: TextStyle(fontSize: 12, fontWeight: FontWeight.w700, color: cs.error)),
                   ),
                 ]),
               ),
@@ -1217,7 +1217,7 @@ class _UpcomingReleasesScreenState extends State<UpcomingReleasesScreen> {
                   ? cs.surfaceContainerHigh.withValues(alpha: 0.5)
                   : cs.surfaceContainerHigh,
           shape: RoundedRectangleBorder(
-            borderRadius: BorderRadius.circular(14),
+            borderRadius: BorderRadius.circular(12),
             side: selected
                 ? BorderSide(color: cs.primary, width: 1.5)
                 : BorderSide.none,
@@ -1245,16 +1245,16 @@ class _UpcomingReleasesScreenState extends State<UpcomingReleasesScreen> {
                       Positioned(top: 4, left: 4,
                         child: Container(
                           padding: const EdgeInsets.symmetric(horizontal: 5, vertical: 2),
-                          decoration: BoxDecoration(color: Colors.black.withValues(alpha: 0.7), borderRadius: BorderRadius.circular(6)),
-                          child: Text(l.upcomingReleasesSequenceLabel(sequence), style: const TextStyle(color: Colors.white, fontSize: 9, fontWeight: FontWeight.w600)),
+                          decoration: BoxDecoration(color: Colors.black.withValues(alpha: 0.7), borderRadius: BorderRadius.circular(8)),
+                          child: Text(l.upcomingReleasesSequenceLabel(sequence), style: const TextStyle(color: Colors.white, fontSize: 11, fontWeight: FontWeight.w600)),
                         ),
                       ),
                     if (isNew)
                       Positioned(top: 4, right: 4,
                         child: Container(
                           padding: const EdgeInsets.symmetric(horizontal: 5, vertical: 2),
-                          decoration: BoxDecoration(color: cs.tertiary.withValues(alpha: 0.9), borderRadius: BorderRadius.circular(6)),
-                          child: Text(l.upcomingReleasesBadgeNew, style: TextStyle(color: cs.onTertiary, fontSize: 8, fontWeight: FontWeight.w700)),
+                          decoration: BoxDecoration(color: cs.tertiary.withValues(alpha: 0.9), borderRadius: BorderRadius.circular(8)),
+                          child: Text(l.upcomingReleasesBadgeNew, style: TextStyle(color: cs.onTertiary, fontSize: 11, fontWeight: FontWeight.w700)),
                         ),
                       ),
                     if (selected)
@@ -1268,8 +1268,8 @@ class _UpcomingReleasesScreenState extends State<UpcomingReleasesScreen> {
                       Positioned(bottom: 4, left: 4,
                         child: Container(
                           padding: const EdgeInsets.symmetric(horizontal: 5, vertical: 2),
-                          decoration: BoxDecoration(color: cs.primary.withValues(alpha: 0.9), borderRadius: BorderRadius.circular(6)),
-                          child: Text(l.upcomingReleasesBadgeUpcoming, style: const TextStyle(color: Colors.white, fontSize: 8, fontWeight: FontWeight.w700)),
+                          decoration: BoxDecoration(color: cs.primary.withValues(alpha: 0.9), borderRadius: BorderRadius.circular(8)),
+                          child: Text(l.upcomingReleasesBadgeUpcoming, style: const TextStyle(color: Colors.white, fontSize: 11, fontWeight: FontWeight.w700)),
                         ),
                       ),
                     if (!isUpcoming)
@@ -1278,10 +1278,10 @@ class _UpcomingReleasesScreenState extends State<UpcomingReleasesScreen> {
                           padding: const EdgeInsets.symmetric(horizontal: 5, vertical: 2),
                           decoration: BoxDecoration(
                             color: isOwned ? downloadGreen.withValues(alpha: 0.9) : cs.error.withValues(alpha: 0.9),
-                            borderRadius: BorderRadius.circular(6),
+                            borderRadius: BorderRadius.circular(8),
                           ),
                           child: Text(isOwned ? l.upcomingReleasesBadgeAdded : l.upcomingReleasesBadgeMissing,
-                            style: const TextStyle(color: Colors.white, fontSize: 8, fontWeight: FontWeight.w700)),
+                            style: const TextStyle(color: Colors.white, fontSize: 11, fontWeight: FontWeight.w700)),
                         ),
                       ),
                   ]),
@@ -1297,7 +1297,7 @@ class _UpcomingReleasesScreenState extends State<UpcomingReleasesScreen> {
                     children: [
                       // Series name label
                       Text(seriesName, maxLines: 1, overflow: TextOverflow.ellipsis,
-                        style: tt.bodySmall?.copyWith(color: cs.primary, fontSize: 10, fontWeight: FontWeight.w600)),
+                        style: tt.bodySmall?.copyWith(color: cs.primary, fontSize: 11, fontWeight: FontWeight.w600)),
                       const SizedBox(height: 2),
                       Text(title, maxLines: 2, overflow: TextOverflow.ellipsis,
                         style: tt.bodyMedium?.copyWith(fontWeight: FontWeight.w600, color: cs.onSurface)),
@@ -1305,12 +1305,12 @@ class _UpcomingReleasesScreenState extends State<UpcomingReleasesScreen> {
                         Padding(
                           padding: const EdgeInsets.only(top: 1),
                           child: Text(subtitle, maxLines: 1, overflow: TextOverflow.ellipsis,
-                            style: tt.bodySmall?.copyWith(color: cs.onSurfaceVariant.withValues(alpha: 0.7), fontSize: 11)),
+                            style: tt.bodySmall?.copyWith(color: cs.onSurfaceVariant.withValues(alpha: 0.7), fontSize: 12)),
                         ),
                       const SizedBox(height: 4),
                       if (authors.isNotEmpty)
                         Text(authors, maxLines: 1, overflow: TextOverflow.ellipsis,
-                          style: tt.bodySmall?.copyWith(color: cs.onSurfaceVariant, fontSize: 11)),
+                          style: tt.bodySmall?.copyWith(color: cs.onSurfaceVariant, fontSize: 12)),
                       const SizedBox(height: 4),
                       Wrap(crossAxisAlignment: WrapCrossAlignment.center, children: [
                         if (releaseDate.isNotEmpty) ...[
@@ -1318,25 +1318,25 @@ class _UpcomingReleasesScreenState extends State<UpcomingReleasesScreen> {
                             size: 11, color: isUpcoming ? cs.primary : cs.onSurfaceVariant.withValues(alpha: 0.5)),
                           const SizedBox(width: 3),
                           Text(_formatDate(releaseDate, l),
-                            style: TextStyle(fontSize: 10,
+                            style: TextStyle(fontSize: 11,
                               fontWeight: isUpcoming ? FontWeight.w600 : FontWeight.w400,
                               color: isUpcoming ? cs.primary : cs.onSurfaceVariant.withValues(alpha: 0.5))),
                         ],
                         if (releaseDate.isNotEmpty && runtime.isNotEmpty)
                           Padding(
                             padding: const EdgeInsets.symmetric(horizontal: 6),
-                            child: Text('.', style: TextStyle(color: cs.onSurfaceVariant.withValues(alpha: 0.3), fontSize: 10)),
+                            child: Text('.', style: TextStyle(color: cs.onSurfaceVariant.withValues(alpha: 0.3), fontSize: 11)),
                           ),
                         if (runtime.isNotEmpty) ...[
                           Icon(Icons.schedule_rounded, size: 11, color: cs.onSurfaceVariant.withValues(alpha: 0.5)),
                           const SizedBox(width: 3),
-                          Text(runtime, style: TextStyle(fontSize: 10, color: cs.onSurfaceVariant.withValues(alpha: 0.5))),
+                          Text(runtime, style: TextStyle(fontSize: 11, color: cs.onSurfaceVariant.withValues(alpha: 0.5))),
                         ],
                         if (seriesAsin.isNotEmpty) ...[
                           if (releaseDate.isNotEmpty || runtime.isNotEmpty)
                             Padding(
                               padding: const EdgeInsets.symmetric(horizontal: 6),
-                              child: Text('.', style: TextStyle(color: cs.onSurfaceVariant.withValues(alpha: 0.3), fontSize: 10)),
+                              child: Text('.', style: TextStyle(color: cs.onSurfaceVariant.withValues(alpha: 0.3), fontSize: 11)),
                             ),
                           GestureDetector(
                             onTap: () {
@@ -1344,7 +1344,7 @@ class _UpcomingReleasesScreenState extends State<UpcomingReleasesScreen> {
                               showOverlayToast(context, l.upcomingReleasesAsinCopied, icon: Icons.copy_rounded);
                             },
                             child: Text(seriesAsin,
-                              style: TextStyle(fontSize: 10, letterSpacing: 0.3,
+                              style: TextStyle(fontSize: 11, letterSpacing: 0.3,
                                 color: cs.onSurfaceVariant.withValues(alpha: 0.5))),
                           ),
                         ],
@@ -1384,11 +1384,11 @@ class _UpcomingReleasesScreenState extends State<UpcomingReleasesScreen> {
                 padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 2),
                 decoration: BoxDecoration(
                   color: cs.primary.withValues(alpha: 0.12),
-                  borderRadius: BorderRadius.circular(10),
+                  borderRadius: BorderRadius.circular(8),
                 ),
                 child: Text(
                   '$totalCount',
-                  style: TextStyle(fontSize: 11, fontWeight: FontWeight.w700, color: cs.primary),
+                  style: TextStyle(fontSize: 12, fontWeight: FontWeight.w700, color: cs.primary),
                 ),
               ),
             ]),
@@ -1432,7 +1432,7 @@ class _UpcomingReleasesScreenState extends State<UpcomingReleasesScreen> {
                   ? cs.surfaceContainerHigh.withValues(alpha: 0.5)
                   : cs.surfaceContainerHigh,
           shape: RoundedRectangleBorder(
-            borderRadius: BorderRadius.circular(14),
+            borderRadius: BorderRadius.circular(12),
             side: selected
                 ? BorderSide(color: cs.primary, width: 1.5)
                 : BorderSide.none,
@@ -1460,16 +1460,16 @@ class _UpcomingReleasesScreenState extends State<UpcomingReleasesScreen> {
                       Positioned(top: 4, left: 4,
                         child: Container(
                           padding: const EdgeInsets.symmetric(horizontal: 5, vertical: 2),
-                          decoration: BoxDecoration(color: Colors.black.withValues(alpha: 0.7), borderRadius: BorderRadius.circular(6)),
-                          child: Text(l.upcomingReleasesSequenceLabel(sequence), style: const TextStyle(color: Colors.white, fontSize: 9, fontWeight: FontWeight.w600)),
+                          decoration: BoxDecoration(color: Colors.black.withValues(alpha: 0.7), borderRadius: BorderRadius.circular(8)),
+                          child: Text(l.upcomingReleasesSequenceLabel(sequence), style: const TextStyle(color: Colors.white, fontSize: 11, fontWeight: FontWeight.w600)),
                         ),
                       ),
                     if (isNew)
                       Positioned(top: 4, right: 4,
                         child: Container(
                           padding: const EdgeInsets.symmetric(horizontal: 5, vertical: 2),
-                          decoration: BoxDecoration(color: cs.tertiary.withValues(alpha: 0.9), borderRadius: BorderRadius.circular(6)),
-                          child: Text(l.upcomingReleasesBadgeNew, style: TextStyle(color: cs.onTertiary, fontSize: 8, fontWeight: FontWeight.w700)),
+                          decoration: BoxDecoration(color: cs.tertiary.withValues(alpha: 0.9), borderRadius: BorderRadius.circular(8)),
+                          child: Text(l.upcomingReleasesBadgeNew, style: TextStyle(color: cs.onTertiary, fontSize: 11, fontWeight: FontWeight.w700)),
                         ),
                       ),
                     if (selected)
@@ -1483,8 +1483,8 @@ class _UpcomingReleasesScreenState extends State<UpcomingReleasesScreen> {
                       Positioned(bottom: 4, left: 4,
                         child: Container(
                           padding: const EdgeInsets.symmetric(horizontal: 5, vertical: 2),
-                          decoration: BoxDecoration(color: cs.primary.withValues(alpha: 0.9), borderRadius: BorderRadius.circular(6)),
-                          child: Text(l.upcomingReleasesBadgeUpcoming, style: const TextStyle(color: Colors.white, fontSize: 8, fontWeight: FontWeight.w700)),
+                          decoration: BoxDecoration(color: cs.primary.withValues(alpha: 0.9), borderRadius: BorderRadius.circular(8)),
+                          child: Text(l.upcomingReleasesBadgeUpcoming, style: const TextStyle(color: Colors.white, fontSize: 11, fontWeight: FontWeight.w700)),
                         ),
                       ),
                     if (!isUpcoming)
@@ -1495,11 +1495,11 @@ class _UpcomingReleasesScreenState extends State<UpcomingReleasesScreen> {
                             color: isOwned
                                 ? downloadGreen.withValues(alpha: 0.9)
                                 : cs.error.withValues(alpha: 0.9),
-                            borderRadius: BorderRadius.circular(6),
+                            borderRadius: BorderRadius.circular(8),
                           ),
                           child: Text(
                             isOwned ? l.upcomingReleasesBadgeAdded : l.upcomingReleasesBadgeMissing,
-                            style: const TextStyle(color: Colors.white, fontSize: 8, fontWeight: FontWeight.w700),
+                            style: const TextStyle(color: Colors.white, fontSize: 11, fontWeight: FontWeight.w700),
                           ),
                         ),
                       ),
@@ -1520,15 +1520,15 @@ class _UpcomingReleasesScreenState extends State<UpcomingReleasesScreen> {
                         Padding(
                           padding: const EdgeInsets.only(top: 1),
                           child: Text(subtitle, maxLines: 1, overflow: TextOverflow.ellipsis,
-                            style: tt.bodySmall?.copyWith(color: cs.onSurfaceVariant.withValues(alpha: 0.7), fontSize: 11)),
+                            style: tt.bodySmall?.copyWith(color: cs.onSurfaceVariant.withValues(alpha: 0.7), fontSize: 12)),
                         ),
                       const SizedBox(height: 6),
                       if (authors.isNotEmpty)
                         Text(authors, maxLines: 1, overflow: TextOverflow.ellipsis,
-                          style: tt.bodySmall?.copyWith(color: cs.onSurfaceVariant, fontSize: 11)),
+                          style: tt.bodySmall?.copyWith(color: cs.onSurfaceVariant, fontSize: 12)),
                       if (narrators.isNotEmpty)
                         Text(l.narratedBy(narrators), maxLines: 1, overflow: TextOverflow.ellipsis,
-                          style: tt.bodySmall?.copyWith(color: cs.onSurfaceVariant.withValues(alpha: 0.6), fontSize: 10)),
+                          style: tt.bodySmall?.copyWith(color: cs.onSurfaceVariant.withValues(alpha: 0.6), fontSize: 11)),
                       const SizedBox(height: 4),
                       Wrap(crossAxisAlignment: WrapCrossAlignment.center, children: [
                         if (releaseDate.isNotEmpty) ...[
@@ -1536,25 +1536,25 @@ class _UpcomingReleasesScreenState extends State<UpcomingReleasesScreen> {
                             size: 11, color: isUpcoming ? cs.primary : cs.onSurfaceVariant.withValues(alpha: 0.5)),
                           const SizedBox(width: 3),
                           Text(_formatDate(releaseDate, l),
-                            style: TextStyle(fontSize: 10,
+                            style: TextStyle(fontSize: 11,
                               fontWeight: isUpcoming ? FontWeight.w600 : FontWeight.w400,
                               color: isUpcoming ? cs.primary : cs.onSurfaceVariant.withValues(alpha: 0.5))),
                         ],
                         if (releaseDate.isNotEmpty && runtime.isNotEmpty)
                           Padding(
                             padding: const EdgeInsets.symmetric(horizontal: 6),
-                            child: Text('.', style: TextStyle(color: cs.onSurfaceVariant.withValues(alpha: 0.3), fontSize: 10)),
+                            child: Text('.', style: TextStyle(color: cs.onSurfaceVariant.withValues(alpha: 0.3), fontSize: 11)),
                           ),
                         if (runtime.isNotEmpty) ...[
                           Icon(Icons.schedule_rounded, size: 11, color: cs.onSurfaceVariant.withValues(alpha: 0.5)),
                           const SizedBox(width: 3),
-                          Text(runtime, style: TextStyle(fontSize: 10, color: cs.onSurfaceVariant.withValues(alpha: 0.5))),
+                          Text(runtime, style: TextStyle(fontSize: 11, color: cs.onSurfaceVariant.withValues(alpha: 0.5))),
                         ],
                         if (seriesAsin.isNotEmpty) ...[
                           if (releaseDate.isNotEmpty || runtime.isNotEmpty)
                             Padding(
                               padding: const EdgeInsets.symmetric(horizontal: 6),
-                              child: Text('.', style: TextStyle(color: cs.onSurfaceVariant.withValues(alpha: 0.3), fontSize: 10)),
+                              child: Text('.', style: TextStyle(color: cs.onSurfaceVariant.withValues(alpha: 0.3), fontSize: 11)),
                             ),
                           GestureDetector(
                             onTap: () {
@@ -1562,7 +1562,7 @@ class _UpcomingReleasesScreenState extends State<UpcomingReleasesScreen> {
                               showOverlayToast(context, l.upcomingReleasesAsinCopied, icon: Icons.copy_rounded);
                             },
                             child: Text(seriesAsin,
-                              style: TextStyle(fontSize: 10, letterSpacing: 0.3,
+                              style: TextStyle(fontSize: 11, letterSpacing: 0.3,
                                 color: cs.onSurfaceVariant.withValues(alpha: 0.5))),
                           ),
                         ],
@@ -1663,7 +1663,7 @@ class _RemovedBooksSheetState extends State<_RemovedBooksSheet> {
                       child: Card(
                         elevation: 0,
                         color: cs.surfaceContainerHigh,
-                        shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(14)),
+                        shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12)),
                         clipBehavior: Clip.antiAlias,
                         child: Padding(
                           padding: const EdgeInsets.fromLTRB(10, 8, 6, 8),
@@ -1687,7 +1687,7 @@ class _RemovedBooksSheetState extends State<_RemovedBooksSheet> {
                                   style: tt.bodyMedium?.copyWith(fontWeight: FontWeight.w600)),
                                 if (entry.seriesName.isNotEmpty)
                                   Text(entry.seriesName, maxLines: 1, overflow: TextOverflow.ellipsis,
-                                    style: tt.bodySmall?.copyWith(color: cs.onSurfaceVariant, fontSize: 11)),
+                                    style: tt.bodySmall?.copyWith(color: cs.onSurfaceVariant, fontSize: 12)),
                               ]),
                             ),
                             TextButton(
@@ -1907,7 +1907,7 @@ class _SkippedSeriesSheetState extends State<_SkippedSeriesSheet> {
             style: TextStyle(fontSize: 13, fontWeight: FontWeight.w600, color: cs.primary)),
           const SizedBox(height: 8),
           Text(l.upcomingReleasesSetAsinInstructions,
-            style: TextStyle(fontSize: 12, color: cs.onSurfaceVariant)),
+            style: TextStyle(fontSize: 13, color: cs.onSurfaceVariant)),
           const SizedBox(height: 12),
           TextField(
             controller: controller,
@@ -1973,7 +1973,7 @@ class _SkippedSeriesSheetState extends State<_SkippedSeriesSheet> {
             ListTile(
               leading: Icon(Icons.travel_explore_rounded, color: cs.primary, size: 22),
               title: Text(l.seriesBooksFindMissingTitle,
-                style: const TextStyle(fontSize: 14, fontWeight: FontWeight.w500)),
+                style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w500)),
               dense: true, visualDensity: VisualDensity.compact,
               onTap: () {
                 Navigator.pop(ctx);
@@ -1983,7 +1983,7 @@ class _SkippedSeriesSheetState extends State<_SkippedSeriesSheet> {
           ListTile(
             leading: Icon(Icons.refresh_rounded, color: cs.primary, size: 22),
             title: Text(l.upcomingReleasesSkippedScanNow,
-              style: const TextStyle(fontSize: 14, fontWeight: FontWeight.w500)),
+              style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w500)),
             dense: true, visualDensity: VisualDensity.compact,
             onTap: () {
               Navigator.pop(ctx);
@@ -1993,7 +1993,7 @@ class _SkippedSeriesSheetState extends State<_SkippedSeriesSheet> {
           ListTile(
             leading: Icon(Icons.link_rounded, color: cs.primary, size: 22),
             title: Text(l.upcomingReleasesSetSeriesAsin,
-              style: const TextStyle(fontSize: 14, fontWeight: FontWeight.w500)),
+              style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w500)),
             dense: true, visualDensity: VisualDensity.compact,
             onTap: () {
               Navigator.pop(ctx);
@@ -2004,7 +2004,7 @@ class _SkippedSeriesSheetState extends State<_SkippedSeriesSheet> {
             leading: Icon(isAlways ? Icons.check_circle_rounded : Icons.play_circle_outline_rounded,
               color: cs.primary, size: 22),
             title: Text(l.upcomingReleasesSkippedAlwaysScan,
-              style: const TextStyle(fontSize: 14, fontWeight: FontWeight.w500)),
+              style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w500)),
             trailing: isAlways ? Icon(Icons.check_rounded, color: cs.primary, size: 18) : null,
             dense: true, visualDensity: VisualDensity.compact,
             onTap: () {
@@ -2016,7 +2016,7 @@ class _SkippedSeriesSheetState extends State<_SkippedSeriesSheet> {
             leading: Icon(isNever ? Icons.block_rounded : Icons.block_outlined,
               color: cs.error, size: 22),
             title: Text(l.upcomingReleasesSkippedNeverScan,
-              style: const TextStyle(fontSize: 14, fontWeight: FontWeight.w500)),
+              style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w500)),
             trailing: isNever ? Icon(Icons.check_rounded, color: cs.error, size: 18) : null,
             dense: true, visualDensity: VisualDensity.compact,
             onTap: () {
@@ -2052,7 +2052,7 @@ class _SkippedSeriesSheetState extends State<_SkippedSeriesSheet> {
             padding: const EdgeInsets.fromLTRB(24, 8, 24, 0),
             child: Text(l.upcomingReleasesSkippedOtherLibrary,
               textAlign: TextAlign.center,
-              style: tt.bodySmall?.copyWith(color: cs.error, fontSize: 11)),
+              style: tt.bodySmall?.copyWith(color: cs.error, fontSize: 12)),
           ),
         const SizedBox(height: 12),
         Expanded(
@@ -2149,7 +2149,7 @@ class _SkippedSeriesSheetState extends State<_SkippedSeriesSheet> {
           elevation: 0,
           color: cs.surfaceContainerHigh,
           shape: RoundedRectangleBorder(
-            borderRadius: BorderRadius.circular(14),
+            borderRadius: BorderRadius.circular(12),
             side: selected
                 ? BorderSide(color: cs.primary, width: 1.5)
                 : BorderSide.none,
@@ -2171,11 +2171,11 @@ class _SkippedSeriesSheetState extends State<_SkippedSeriesSheet> {
                         padding: const EdgeInsets.symmetric(horizontal: 5, vertical: 2),
                         decoration: BoxDecoration(
                           color: (isNever ? cs.error : cs.primary).withValues(alpha: 0.12),
-                          borderRadius: BorderRadius.circular(6),
+                          borderRadius: BorderRadius.circular(8),
                         ),
                         child: Text(
                           isNever ? l.upcomingReleasesSkippedNeverScan : l.upcomingReleasesSkippedAlwaysScan,
-                          style: TextStyle(fontSize: 9, fontWeight: FontWeight.w700,
+                          style: TextStyle(fontSize: 11, fontWeight: FontWeight.w700,
                             color: isNever ? cs.error : cs.primary),
                         ),
                       ),
@@ -2185,7 +2185,7 @@ class _SkippedSeriesSheetState extends State<_SkippedSeriesSheet> {
                     Padding(
                       padding: const EdgeInsets.only(top: 2),
                       child: Text(subtitle, maxLines: 1, overflow: TextOverflow.ellipsis,
-                        style: tt.bodySmall?.copyWith(color: cs.onSurfaceVariant, fontSize: 11)),
+                        style: tt.bodySmall?.copyWith(color: cs.onSurfaceVariant, fontSize: 12)),
                     ),
                 ]),
               ),

@@ -47,7 +47,7 @@ Future<DeleteChoice?> showDeleteConfirmDialog(
               const SizedBox(height: 8),
               if (!filesAlwaysGo) InkWell(
                 onTap: () => setLocal(() => hard = !hard),
-                borderRadius: BorderRadius.circular(10),
+                borderRadius: BorderRadius.circular(8),
                 child: Row(children: [
                   Checkbox(
                     value: hard,

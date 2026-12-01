@@ -205,7 +205,7 @@ class _SyncConnectionScreenState extends State<SyncConnectionScreen> {
                     elevation: 0,
                     color: Theme.of(context).colorScheme.surfaceContainerHigh,
                     shape: RoundedRectangleBorder(
-                        borderRadius: BorderRadius.circular(14)),
+                        borderRadius: BorderRadius.circular(12)),
                     child: ListTile(
                       leading: Icon(Icons.cloud_queue_rounded,
                           color: Theme.of(context).colorScheme.primary),
@@ -226,7 +226,7 @@ class _SyncConnectionScreenState extends State<SyncConnectionScreen> {
                               .colorScheme
                               .onSurfaceVariant),
                       shape: RoundedRectangleBorder(
-                          borderRadius: BorderRadius.circular(14)),
+                          borderRadius: BorderRadius.circular(12)),
                       onTap: () => launchUrl(
                           Uri.parse('https://nextcloud.com/install/'),
                           mode: LaunchMode.externalApplication),

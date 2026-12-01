@@ -2216,7 +2216,7 @@ class EbookReaderViewState extends State<EbookReaderView> with WidgetsBindingObs
       context: context,
       backgroundColor: cs.surface,
       shape: const RoundedRectangleBorder(
-        borderRadius: BorderRadius.vertical(top: Radius.circular(20)),
+        borderRadius: BorderRadius.vertical(top: Radius.circular(24)),
       ),
       builder: (ctx) => SafeArea(
         child: Column(
@@ -2267,7 +2267,7 @@ class EbookReaderViewState extends State<EbookReaderView> with WidgetsBindingObs
       context: context,
       backgroundColor: cs.surface,
       shape: const RoundedRectangleBorder(
-        borderRadius: BorderRadius.vertical(top: Radius.circular(20)),
+        borderRadius: BorderRadius.vertical(top: Radius.circular(24)),
       ),
       isScrollControlled: true,
       builder: (ctx) => StatefulBuilder(
@@ -2911,7 +2911,7 @@ class EbookReaderViewState extends State<EbookReaderView> with WidgetsBindingObs
       backgroundColor: cs.surface,
       isScrollControlled: true,
       shape: const RoundedRectangleBorder(
-        borderRadius: BorderRadius.vertical(top: Radius.circular(20)),
+        borderRadius: BorderRadius.vertical(top: Radius.circular(24)),
       ),
       builder: (ctx) => SafeArea(
         child: ListenableBuilder(
@@ -4850,7 +4850,7 @@ class EbookReaderViewState extends State<EbookReaderView> with WidgetsBindingObs
                     child: Text(
                       text,
                       style: TextStyle(
-                          fontSize: 14,
+                          fontSize: 15,
                           fontWeight: FontWeight.w600,
                           color: fg.withValues(alpha: 0.9)),
                     ),
@@ -4903,7 +4903,7 @@ class EbookReaderViewState extends State<EbookReaderView> with WidgetsBindingObs
             padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 6),
             decoration: BoxDecoration(
               color: fg.withValues(alpha: 0.08),
-              borderRadius: BorderRadius.circular(20),
+              borderRadius: BorderRadius.circular(16),
             ),
             child: Row(
               mainAxisSize: MainAxisSize.min,
@@ -4914,7 +4914,7 @@ class EbookReaderViewState extends State<EbookReaderView> with WidgetsBindingObs
                 Text(
                   AppLocalizations.of(context)!.readAlongLost,
                   style: TextStyle(
-                      fontSize: 12,
+                      fontSize: 13,
                       fontWeight: FontWeight.w600,
                       color: fg.withValues(alpha: 0.75)),
                 ),
@@ -4930,7 +4930,7 @@ class EbookReaderViewState extends State<EbookReaderView> with WidgetsBindingObs
             padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 6),
             decoration: BoxDecoration(
               color: fg.withValues(alpha: 0.08),
-              borderRadius: BorderRadius.circular(20),
+              borderRadius: BorderRadius.circular(16),
             ),
             child: Row(
               mainAxisSize: MainAxisSize.min,
@@ -4951,7 +4951,7 @@ class EbookReaderViewState extends State<EbookReaderView> with WidgetsBindingObs
                           '${(gate * 100).round()}%'
                       : AppLocalizations.of(context)!.lyricsListeningAhead,
                   style: TextStyle(
-                      fontSize: 12,
+                      fontSize: 13,
                       fontWeight: FontWeight.w600,
                       color: fg.withValues(alpha: 0.75)),
                 ),
@@ -4975,7 +4975,7 @@ class EbookReaderViewState extends State<EbookReaderView> with WidgetsBindingObs
         return Container(
           decoration: BoxDecoration(
             color: fg.withValues(alpha: 0.08),
-            borderRadius: BorderRadius.circular(20),
+            borderRadius: BorderRadius.circular(16),
           ),
           child: Row(
             mainAxisSize: MainAxisSize.min,
@@ -4999,7 +4999,7 @@ class EbookReaderViewState extends State<EbookReaderView> with WidgetsBindingObs
                   child: Text(label,
                       textAlign: TextAlign.center,
                       style: TextStyle(
-                          fontSize: 12,
+                          fontSize: 13,
                           fontWeight: FontWeight.w600,
                           color: fg.withValues(alpha: 0.75))),
                 ),
@@ -5865,7 +5865,7 @@ class EbookReaderViewState extends State<EbookReaderView> with WidgetsBindingObs
       backgroundColor: cs.surface,
       isScrollControlled: true,
       shape: const RoundedRectangleBorder(
-        borderRadius: BorderRadius.vertical(top: Radius.circular(20)),
+        borderRadius: BorderRadius.vertical(top: Radius.circular(24)),
       ),
       builder: (ctx) => DraggableScrollableSheet(
         expand: false,
@@ -6090,7 +6090,7 @@ class EbookReaderViewState extends State<EbookReaderView> with WidgetsBindingObs
                   style: TextStyle(
                     color: fg,
                     fontWeight: FontWeight.w600,
-                    fontSize: 16,
+                    fontSize: 15,
                   ),
                 ),
               ),
@@ -6136,7 +6136,7 @@ class EbookReaderViewState extends State<EbookReaderView> with WidgetsBindingObs
               if (_chapterPageTotal > 0)
                 Text(
                   '$_chapterPage / $_chapterPageTotal',
-                  style: TextStyle(color: fgDim, fontSize: 11),
+                  style: TextStyle(color: fgDim, fontSize: 12),
                 ),
               Expanded(
                 child: Padding(
@@ -6146,13 +6146,13 @@ class EbookReaderViewState extends State<EbookReaderView> with WidgetsBindingObs
                     textAlign: TextAlign.center,
                     maxLines: 1,
                     overflow: TextOverflow.ellipsis,
-                    style: TextStyle(color: fgDim, fontSize: 11),
+                    style: TextStyle(color: fgDim, fontSize: 12),
                   ),
                 ),
               ),
               Text(
                 percent,
-                style: TextStyle(color: fgDim, fontSize: 11),
+                style: TextStyle(color: fgDim, fontSize: 12),
               ),
             ],
           );
@@ -6293,7 +6293,7 @@ class EbookReaderViewState extends State<EbookReaderView> with WidgetsBindingObs
       context: context,
       backgroundColor: Theme.of(context).colorScheme.surface,
       shape: const RoundedRectangleBorder(
-        borderRadius: BorderRadius.vertical(top: Radius.circular(20)),
+        borderRadius: BorderRadius.vertical(top: Radius.circular(24)),
       ),
       builder: (ctx) {
         final cs = Theme.of(ctx).colorScheme;
@@ -6539,7 +6539,7 @@ class EbookReaderViewState extends State<EbookReaderView> with WidgetsBindingObs
                 context: context,
                 backgroundColor: Theme.of(context).colorScheme.surface,
                 shape: const RoundedRectangleBorder(
-                  borderRadius: BorderRadius.vertical(top: Radius.circular(20)),
+                  borderRadius: BorderRadius.vertical(top: Radius.circular(24)),
                 ),
                 // The sheet sits on the app surface, not the page, so it
                 // keeps the theme accent.

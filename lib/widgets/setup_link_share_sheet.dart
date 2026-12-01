@@ -60,7 +60,7 @@ class SetupLinkShareSheet extends StatelessWidget {
                 padding: const EdgeInsets.all(14),
                 decoration: BoxDecoration(
                   color: Colors.white,
-                  borderRadius: BorderRadius.circular(18),
+                  borderRadius: BorderRadius.circular(16),
                 ),
                 child: QrImageView(
                   key: const Key('setup-link-qr'),

@@ -229,7 +229,7 @@ class _LyricsOverlayState extends State<LyricsOverlay> {
   /// cannot.
   Widget _waiting(BuildContext context, LyricsService svc) {
     final l = AppLocalizations.of(context)!;
-    final quiet = TextStyle(color: _inkQuiet, fontSize: 12);
+    final quiet = TextStyle(color: _inkQuiet, fontSize: 13);
     final progress = svc.gateProgress;
     final rows = <Widget>[];
     if (progress != null) {
@@ -331,7 +331,7 @@ class _LyricsOverlayState extends State<LyricsOverlay> {
     return Container(
       decoration: BoxDecoration(
         color: _ink.withValues(alpha: 0.10),
-        borderRadius: BorderRadius.circular(20),
+        borderRadius: BorderRadius.circular(16),
       ),
       child: Row(
         mainAxisSize: MainAxisSize.min,
@@ -358,7 +358,7 @@ class _LyricsOverlayState extends State<LyricsOverlay> {
               child: Text(label,
                   textAlign: TextAlign.center,
                   style: TextStyle(
-                      fontSize: 12,
+                      fontSize: 13,
                       fontWeight: FontWeight.w600,
                       color: _ink.withValues(alpha: 0.75))),
             ),

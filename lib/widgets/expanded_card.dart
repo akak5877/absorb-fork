@@ -786,7 +786,7 @@ class _ExpandedCardState extends State<ExpandedCard> {
                                               size: 11, color: showSaved ? savedColor : streamColor),
                                             const SizedBox(width: 3),
                                             Text(showSaved ? l.saved : l.expandedCardStreaming, style: TextStyle(
-                                              fontSize: 10, fontWeight: FontWeight.w500,
+                                              fontSize: 11, fontWeight: FontWeight.w500,
                                               color: showSaved ? savedColor : streamColor,
                                             )),
                                           ]),
@@ -915,13 +915,13 @@ class _ExpandedCardState extends State<ExpandedCard> {
                                                 children: [
                                                   Icon(Icons.cast_connected_rounded, size: 36, color: accent.withValues(alpha: 0.9)),
                                                   const SizedBox(height: 8),
-                                                  Text(l.castingTo, style: TextStyle(color: Colors.white.withValues(alpha: 0.6), fontSize: 11, fontWeight: FontWeight.w500)),
+                                                  Text(l.castingTo, style: TextStyle(color: Colors.white.withValues(alpha: 0.6), fontSize: 12, fontWeight: FontWeight.w500)),
                                                   const SizedBox(height: 2),
                                                   Padding(
                                                     padding: const EdgeInsets.symmetric(horizontal: 16),
                                                     child: Text(
                                                       castService.connectedDeviceName ?? l.expandedCardDeviceFallback,
-                                                      style: TextStyle(color: accent, fontSize: 14, fontWeight: FontWeight.w700),
+                                                      style: TextStyle(color: accent, fontSize: 15, fontWeight: FontWeight.w700),
                                                       textAlign: TextAlign.center,
                                                       maxLines: 2,
                                                       overflow: TextOverflow.ellipsis,

@@ -262,7 +262,7 @@ class _NotesSheetState extends State<NotesSheet> {
                               padding: const EdgeInsets.only(right: 20),
                               decoration: BoxDecoration(
                                 color: cs.error.withValues(alpha: 0.12),
-                                borderRadius: BorderRadius.circular(14),
+                                borderRadius: BorderRadius.circular(12),
                               ),
                               child: Icon(Icons.delete_outline_rounded, color: cs.error),
                             ),
@@ -341,7 +341,7 @@ class _NoteCard extends StatelessWidget {
         padding: const EdgeInsets.all(14),
         decoration: BoxDecoration(
           color: cs.surfaceContainerHigh,
-          borderRadius: BorderRadius.circular(14),
+          borderRadius: BorderRadius.circular(12),
         ),
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,

@@ -11,6 +11,7 @@ import 'absorbing_shared.dart';
 import 'cover_image.dart';
 import 'book_detail_sheet.dart';
 import 'episode_list_sheet.dart';
+import '../utils/motion.dart';
 
 class BookCard extends StatelessWidget {
   final Map<String, dynamic> item;
@@ -234,7 +235,7 @@ class BookCard extends StatelessWidget {
                           color: Colors.red.withValues(alpha: 0.85),
                           borderRadius: BorderRadius.circular(4),
                         ),
-                        child: Text(l.bookCardExplicitBadge, style: const TextStyle(color: Colors.white, fontSize: 9, fontWeight: FontWeight.w800)),
+                        child: Text(l.bookCardExplicitBadge, style: const TextStyle(color: Colors.white, fontSize: 11, fontWeight: FontWeight.w800)),
                       ),
                     ),
                   if (DownloadService().isDownloaded(item['id'] as String? ?? ''))
@@ -378,7 +379,7 @@ class BookCard extends StatelessWidget {
                           color: Colors.red.withValues(alpha: 0.85),
                           borderRadius: BorderRadius.circular(4),
                         ),
-                        child: Text(l.bookCardExplicitBadge, style: const TextStyle(color: Colors.white, fontSize: 9, fontWeight: FontWeight.w800)),
+                        child: Text(l.bookCardExplicitBadge, style: const TextStyle(color: Colors.white, fontSize: 11, fontWeight: FontWeight.w800)),
                       ),
                     ),
                   if (unfinishedCount > 0)
@@ -390,13 +391,13 @@ class BookCard extends StatelessWidget {
                             horizontal: 6, vertical: 2),
                         decoration: BoxDecoration(
                           color: cs.primary,
-                          borderRadius: BorderRadius.circular(10),
+                          borderRadius: BorderRadius.circular(8),
                         ),
                         child: Text(
                           '$unfinishedCount',
                           style: TextStyle(
                             color: cs.onPrimary,
-                            fontSize: 10,
+                            fontSize: 11,
                             fontWeight: FontWeight.w700,
                           ),
                         ),
@@ -414,22 +415,34 @@ class BookCard extends StatelessWidget {
                         borderRadius: const BorderRadius.vertical(bottom: Radius.circular(12)),
                       ),
                     ),
+                  const Positioned.fill(child: CoverHairline(radius: 12)),
                 ],
               ),
             ),
           ),
         ),
         const SizedBox(height: 6),
-        // Title
+        // Title: reserving the full line height keeps every card in a row on a
+        // common baseline, whether its title wraps to two lines or not.
         Padding(
           padding: const EdgeInsets.symmetric(horizontal: 2),
-          child: Text(
-            title,
-            maxLines: coverAspectRatio < 1.0 ? 1 : 2,
-            overflow: TextOverflow.ellipsis,
-            style: tt.labelMedium?.copyWith(
-              fontWeight: FontWeight.w500,
-              color: cs.onSurface,
+          child: ConstrainedBox(
+            constraints: BoxConstraints(
+              minHeight: ((tt.labelMedium?.fontSize ?? 12) *
+                      (tt.labelMedium?.height ?? 1.35)) *
+                  (coverAspectRatio < 1.0 ? 1 : 2),
+            ),
+            child: Align(
+              alignment: Alignment.topLeft,
+              child: Text(
+                title,
+                maxLines: coverAspectRatio < 1.0 ? 1 : 2,
+                overflow: TextOverflow.ellipsis,
+                style: tt.labelMedium?.copyWith(
+                  fontWeight: FontWeight.w500,
+                  color: cs.onSurface,
+                ),
+              ),
             ),
           ),
         ),
@@ -551,8 +564,8 @@ class _PressableCardState extends State<_PressableCard>
     super.initState();
     _controller = AnimationController(
       vsync: this,
-      duration: const Duration(milliseconds: 100),
-      reverseDuration: const Duration(milliseconds: 200),
+      duration: Motion.fast,
+      reverseDuration: Motion.base,
     );
     _scale = Tween<double>(begin: 1.0, end: 0.96).animate(
       CurvedAnimation(parent: _controller, curve: Curves.easeInOut),

@@ -396,7 +396,7 @@ class _EditAuthorContentState extends State<_EditAuthorContent>
       elevation: 0,
       color: cs.onSurface.withValues(alpha: 0.05),
       shape: RoundedRectangleBorder(
-        borderRadius: BorderRadius.circular(14),
+        borderRadius: BorderRadius.circular(12),
         side: BorderSide(color: cs.onSurface.withValues(alpha: 0.06)),
       ),
       clipBehavior: Clip.antiAlias,

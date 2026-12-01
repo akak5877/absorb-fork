@@ -965,7 +965,7 @@ class _BookmarksScreenState extends State<BookmarksScreen>
                           filled: true,
                           fillColor: cs.surfaceContainerHigh,
                           border: OutlineInputBorder(
-                            borderRadius: BorderRadius.circular(14),
+                            borderRadius: BorderRadius.circular(12),
                             borderSide: BorderSide.none,
                           ),
                         ),
@@ -1094,7 +1094,7 @@ class _BookGroup extends StatelessWidget {
       child: Card(
         elevation: 0,
         color: cs.surfaceContainerHigh,
-        shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(14)),
+        shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12)),
         child: Padding(
           padding: const EdgeInsets.all(14),
           child: Column(
@@ -1203,7 +1203,7 @@ class _BookCover extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return ClipRRect(
-      borderRadius: BorderRadius.circular(6),
+      borderRadius: BorderRadius.circular(8),
       child: SizedBox(width: 40, height: 40, child: _image()),
     );
   }
@@ -1372,7 +1372,7 @@ class _HighlightGroup extends StatelessWidget {
       child: Card(
         elevation: 0,
         color: cs.surfaceContainerHigh,
-        shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(14)),
+        shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12)),
         child: Padding(
           padding: const EdgeInsets.all(14),
           child: Column(

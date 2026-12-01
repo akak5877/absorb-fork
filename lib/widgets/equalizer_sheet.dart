@@ -277,7 +277,7 @@ class _EqualizerSheetContentState extends State<_EqualizerSheetContent> {
         padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 8),
         decoration: BoxDecoration(
           color: cs.onSurfaceVariant.withValues(alpha: 0.08),
-          borderRadius: BorderRadius.circular(10),
+          borderRadius: BorderRadius.circular(8),
           border: Border.all(color: cs.onSurfaceVariant.withValues(alpha: 0.2)),
         ),
         child: Row(children: [
@@ -325,7 +325,7 @@ class _EqualizerSheetContentState extends State<_EqualizerSheetContent> {
                 padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 10),
                 decoration: BoxDecoration(
                   color: cs.tertiaryContainer.withValues(alpha: 0.55),
-                  borderRadius: BorderRadius.circular(10),
+                  borderRadius: BorderRadius.circular(8),
                   border: Border.all(color: cs.outlineVariant.withValues(alpha: 0.6)),
                 ),
                 child: Row(children: [
@@ -374,7 +374,7 @@ class _EqualizerSheetContentState extends State<_EqualizerSheetContent> {
                 padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 6),
                 decoration: BoxDecoration(
                   color: _eq.perItem ? accent.withValues(alpha: 0.1) : cs.onSurface.withValues(alpha: 0.04),
-                  borderRadius: BorderRadius.circular(10),
+                  borderRadius: BorderRadius.circular(8),
                   border: Border.all(color: _eq.perItem ? accent.withValues(alpha: 0.3) : cs.onSurface.withValues(alpha: 0.08)),
                 ),
                 child: Row(children: [
@@ -423,7 +423,7 @@ class _EqualizerSheetContentState extends State<_EqualizerSheetContent> {
                         padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 8),
                         decoration: BoxDecoration(
                           color: isActive ? accent.withValues(alpha: 0.2) : cs.onSurface.withValues(alpha: 0.06),
-                          borderRadius: BorderRadius.circular(20),
+                          borderRadius: BorderRadius.circular(16),
                           border: Border.all(
                             color: isActive ? accent.withValues(alpha: 0.5) : cs.onSurface.withValues(alpha: 0.1),
                           ),
@@ -434,7 +434,7 @@ class _EqualizerSheetContentState extends State<_EqualizerSheetContent> {
                             color: _vEnabled
                                 ? (isActive ? accent : cs.onSurface.withValues(alpha: 0.7))
                                 : cs.onSurface.withValues(alpha: 0.24),
-                            fontSize: 12,
+                            fontSize: 13,
                             fontWeight: isActive ? FontWeight.w700 : FontWeight.w500,
                           ),
                         ),
@@ -457,11 +457,11 @@ class _EqualizerSheetContentState extends State<_EqualizerSheetContent> {
                         padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 8),
                         decoration: BoxDecoration(
                           color: accent.withValues(alpha: 0.2),
-                          borderRadius: BorderRadius.circular(20),
+                          borderRadius: BorderRadius.circular(16),
                           border: Border.all(color: accent.withValues(alpha: 0.5)),
                         ),
                         child: Text(l.custom, style: TextStyle(
-                          color: accent, fontSize: 12, fontWeight: FontWeight.w700)),
+                          color: accent, fontSize: 13, fontWeight: FontWeight.w700)),
                       ),
                     ),
                   ),
@@ -538,7 +538,7 @@ class _EqualizerSheetContentState extends State<_EqualizerSheetContent> {
                   padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 6),
                   decoration: BoxDecoration(
                     color: cs.onSurface.withValues(alpha: 0.04),
-                    borderRadius: BorderRadius.circular(14),
+                    borderRadius: BorderRadius.circular(12),
                   ),
                   child: Row(
                     children: [
@@ -548,7 +548,7 @@ class _EqualizerSheetContentState extends State<_EqualizerSheetContent> {
                       Expanded(
                         child: Text(l.monoAudio, style: TextStyle(
                           color: _vMono ? cs.onSurface.withValues(alpha: 0.7) : cs.onSurface.withValues(alpha: 0.24),
-                          fontSize: 12, fontWeight: FontWeight.w500)),
+                          fontSize: 13, fontWeight: FontWeight.w500)),
                       ),
                       Transform.scale(
                         scale: 0.8,
@@ -570,7 +570,7 @@ class _EqualizerSheetContentState extends State<_EqualizerSheetContent> {
                     padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 6),
                     decoration: BoxDecoration(
                       color: cs.onSurface.withValues(alpha: 0.04),
-                      borderRadius: BorderRadius.circular(14),
+                      borderRadius: BorderRadius.circular(12),
                     ),
                     child: Row(
                       children: [
@@ -580,7 +580,7 @@ class _EqualizerSheetContentState extends State<_EqualizerSheetContent> {
                         Expanded(
                           child: Text(l.skipSilence, style: TextStyle(
                             color: _vSkipSilence ? cs.onSurface.withValues(alpha: 0.7) : cs.onSurface.withValues(alpha: 0.24),
-                            fontSize: 12, fontWeight: FontWeight.w500)),
+                            fontSize: 13, fontWeight: FontWeight.w500)),
                         ),
                         Transform.scale(
                           scale: 0.8,
@@ -655,7 +655,7 @@ class _EQBandSlider extends StatelessWidget {
         Text(eqBandLabel(level),
           style: TextStyle(
             color: enabled ? cs.onSurfaceVariant : cs.onSurface.withValues(alpha: 0.2),
-            fontSize: 10, fontWeight: FontWeight.w600)),
+            fontSize: 11, fontWeight: FontWeight.w600)),
         const SizedBox(height: 4),
         Expanded(
           child: RotatedBox(
@@ -682,10 +682,10 @@ class _EQBandSlider extends StatelessWidget {
         const SizedBox(height: 4),
         Text(label, style: TextStyle(
           color: enabled ? cs.onSurfaceVariant : cs.onSurface.withValues(alpha: 0.15),
-          fontSize: 10, fontWeight: FontWeight.w500)),
+          fontSize: 11, fontWeight: FontWeight.w500)),
         Text(eq.freqName(frequency), style: TextStyle(
           color: enabled ? cs.onSurfaceVariant.withValues(alpha: 0.5) : cs.onSurface.withValues(alpha: 0.1),
-          fontSize: 9, fontWeight: FontWeight.w400)),
+          fontSize: 11, fontWeight: FontWeight.w400)),
       ],
     );
   }
@@ -717,7 +717,7 @@ class _EffectRow extends StatelessWidget {
       padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 10),
       decoration: BoxDecoration(
         color: cs.onSurface.withValues(alpha: 0.04),
-        borderRadius: BorderRadius.circular(14),
+        borderRadius: BorderRadius.circular(12),
       ),
       child: Row(
         children: [
@@ -727,7 +727,7 @@ class _EffectRow extends StatelessWidget {
             width: 72,
             child: Text(label, style: TextStyle(
               color: enabled ? cs.onSurface.withValues(alpha: 0.7) : cs.onSurface.withValues(alpha: 0.24),
-              fontSize: 12, fontWeight: FontWeight.w500)),
+              fontSize: 13, fontWeight: FontWeight.w500)),
           ),
           Expanded(
             child: SliderTheme(
@@ -754,7 +754,7 @@ class _EffectRow extends StatelessWidget {
               textAlign: TextAlign.right,
               style: TextStyle(
                 color: enabled ? cs.onSurfaceVariant : cs.onSurface.withValues(alpha: 0.15),
-                fontSize: 11, fontWeight: FontWeight.w600)),
+                fontSize: 12, fontWeight: FontWeight.w600)),
           ),
         ],
       ),

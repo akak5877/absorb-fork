@@ -106,7 +106,7 @@ class BookResultTile extends StatelessWidget {
                             borderRadius: BorderRadius.circular(4),
                           ),
                           child: Text(l.librarySearchResultsSequence(sequenceBadge!),
-                            style: const TextStyle(color: Colors.white, fontSize: 8, fontWeight: FontWeight.w600)),
+                            style: const TextStyle(color: Colors.white, fontSize: 11, fontWeight: FontWeight.w600)),
                         ),
                       ),
                     if (isExplicit)
@@ -118,7 +118,7 @@ class BookResultTile extends StatelessWidget {
                             color: Colors.red.withValues(alpha: 0.85),
                             borderRadius: BorderRadius.circular(3),
                           ),
-                          child: Text(l.librarySearchResultsExplicitBadge, style: const TextStyle(color: Colors.white, fontSize: 7, fontWeight: FontWeight.w800)),
+                          child: Text(l.librarySearchResultsExplicitBadge, style: const TextStyle(color: Colors.white, fontSize: 11, fontWeight: FontWeight.w800)),
                         ),
                       ),
                     if (isFinished || isDownloaded)
@@ -154,7 +154,7 @@ class BookResultTile extends StatelessWidget {
                             maxLines: 1,
                             overflow: TextOverflow.ellipsis,
                             style: tt.bodySmall?.copyWith(
-                                color: cs.primary, fontSize: 11)),
+                                color: cs.primary, fontSize: 12)),
                       if (authorName.isNotEmpty)
                         Text(authorName,
                             maxLines: 1,
@@ -226,7 +226,7 @@ class SeriesResultCard extends StatelessWidget {
                   height: 44,
                   decoration: BoxDecoration(
                     color: cs.secondaryContainer,
-                    borderRadius: BorderRadius.circular(10),
+                    borderRadius: BorderRadius.circular(8),
                   ),
                   child: Center(
                     child: Icon(Icons.auto_stories_rounded,

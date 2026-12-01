@@ -79,7 +79,7 @@ class StatsLineChart extends StatelessWidget {
                   color: data[i].dateKey == todayKey
                       ? todayColor.withValues(alpha: 0.8)
                       : labelColor.withValues(alpha: 0.25),
-                  fontSize: 10,
+                  fontSize: 11,
                   fontWeight:
                       data[i].dateKey == todayKey ? FontWeight.w600 : FontWeight.w400,
                 ),
@@ -182,7 +182,7 @@ class _LinePainter extends CustomPainter {
           text: formatValue(maxVal),
           style: TextStyle(
             color: labelColor.withValues(alpha: 0.45),
-            fontSize: 9,
+            fontSize: 11,
             fontWeight: FontWeight.w600,
           ),
         ),
@@ -288,7 +288,7 @@ class StatsHeatmap extends StatelessWidget {
                   child: d.isEven
                       ? Text(dayLabels[d],
                           style: TextStyle(
-                              fontSize: 7,
+                              fontSize: 11,
                               height: 1.2,
                               color: labelColor.withValues(alpha: 0.35)))
                       : null,
@@ -339,7 +339,7 @@ class StatsHeatmap extends StatelessWidget {
       const SizedBox(height: 6),
       Row(mainAxisAlignment: MainAxisAlignment.end, children: [
         Text(lessLabel,
-            style: TextStyle(fontSize: 9, color: labelColor.withValues(alpha: 0.4))),
+            style: TextStyle(fontSize: 11, color: labelColor.withValues(alpha: 0.4))),
         const SizedBox(width: 4),
         for (final alpha in [0.0, 0.3, 0.55, 0.8, 1.0])
           Padding(
@@ -357,7 +357,7 @@ class StatsHeatmap extends StatelessWidget {
           ),
         const SizedBox(width: 4),
         Text(moreLabel,
-            style: TextStyle(fontSize: 9, color: labelColor.withValues(alpha: 0.4))),
+            style: TextStyle(fontSize: 11, color: labelColor.withValues(alpha: 0.4))),
       ]),
     ]);
   }
@@ -402,7 +402,7 @@ class _HeatmapPainter extends CustomPainter {
       final tp = TextPainter(
         text: TextSpan(
           text: entry.value,
-          style: TextStyle(fontSize: 8, color: labelColor.withValues(alpha: 0.35)),
+          style: TextStyle(fontSize: 11, color: labelColor.withValues(alpha: 0.35)),
         ),
         textDirection: TextDirection.ltr,
       )..layout();

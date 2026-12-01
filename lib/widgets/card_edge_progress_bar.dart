@@ -369,7 +369,7 @@ class _CardEdgeProgressBarState extends State<CardEdgeProgressBar>
                               color: _dragValue != null
                                   ? widget.accent
                                   : cs.onSurface.withValues(alpha: 0.7),
-                              fontSize: 11,
+                              fontSize: 12,
                               fontWeight: FontWeight.w600,
                               fontFeatures: const [FontFeature.tabularFigures()],
                               shadows: [Shadow(
@@ -380,14 +380,14 @@ class _CardEdgeProgressBarState extends State<CardEdgeProgressBar>
                               )],
                             ),
                           ),
-                          if (_dragValue != null && _edgeScrubSpeed < 1.0) Text(_scrubSpeedLabel(l, _edgeScrubSpeed), style: tt.labelSmall?.copyWith(color: widget.accent, fontSize: 11, fontWeight: FontWeight.w500)),
+                          if (_dragValue != null && _edgeScrubSpeed < 1.0) Text(_scrubSpeedLabel(l, _edgeScrubSpeed), style: tt.labelSmall?.copyWith(color: widget.accent, fontSize: 12, fontWeight: FontWeight.w500)),
                           Text(
                             '-${_fmt(_dragValue != null ? (1.0 - _dragValue!) * totalDur / speedDiv : bookRemaining)}',
                             style: tt.labelSmall?.copyWith(
                               color: _dragValue != null
                                   ? widget.accent
                                   : cs.onSurface.withValues(alpha: 0.6),
-                              fontSize: 11,
+                              fontSize: 12,
                               fontWeight: FontWeight.w500,
                               fontFeatures: const [FontFeature.tabularFigures()],
                               shadows: [Shadow(

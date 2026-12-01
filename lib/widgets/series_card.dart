@@ -92,7 +92,7 @@ class SeriesCard extends StatelessWidget {
               style: tt.labelSmall?.copyWith(
                 fontWeight: FontWeight.w600,
                 color: cs.onSurface,
-                fontSize: 11,
+                fontSize: 12,
               ),
             ),
           ),
@@ -102,7 +102,7 @@ class SeriesCard extends StatelessWidget {
               l.seriesCardBookCount(bookCount),
               style: tt.labelSmall?.copyWith(
                 color: cs.onSurfaceVariant,
-                fontSize: 10,
+                fontSize: 11,
               ),
             ),
           ),
@@ -148,7 +148,7 @@ class _StackedCovers extends StatelessWidget {
             bottom: i * inset,
             child: DecoratedBox(
               decoration: BoxDecoration(
-                borderRadius: BorderRadius.circular(10),
+                borderRadius: BorderRadius.circular(8),
                 boxShadow: [
                   BoxShadow(
                     color: Colors.black.withValues(alpha: 0.15),
@@ -158,7 +158,7 @@ class _StackedCovers extends StatelessWidget {
                 ],
               ),
               child: ClipRRect(
-                borderRadius: BorderRadius.circular(10),
+                borderRadius: BorderRadius.circular(8),
                 child: _coverImage(coverUrls[i]),
               ),
             ),
@@ -170,7 +170,7 @@ class _StackedCovers extends StatelessWidget {
           bottom: 0,
           child: DecoratedBox(
             decoration: BoxDecoration(
-              borderRadius: BorderRadius.circular(10),
+              borderRadius: BorderRadius.circular(8),
               boxShadow: count > 1
                   ? [BoxShadow(
                       color: Colors.black.withValues(alpha: 0.2),
@@ -180,7 +180,7 @@ class _StackedCovers extends StatelessWidget {
                   : [],
             ),
             child: ClipRRect(
-              borderRadius: BorderRadius.circular(10),
+              borderRadius: BorderRadius.circular(8),
               child: Stack(
                 fit: StackFit.expand,
                 children: [
@@ -216,7 +216,7 @@ class _StackedCovers extends StatelessWidget {
                           Text(booksFinished > 0 && booksFinished < numBooks
                               ? '$booksFinished/$numBooks'
                               : '$numBooks',
-                            style: TextStyle(fontSize: 8, fontWeight: FontWeight.w700,
+                            style: TextStyle(fontSize: 11, fontWeight: FontWeight.w700,
                               color: cs.onPrimaryContainer)),
                         ],
                       ),

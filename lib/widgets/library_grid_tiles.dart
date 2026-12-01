@@ -120,7 +120,7 @@ class _GridBookTileState extends State<GridBookTile> {
           AspectRatio(
             aspectRatio: widget.coverAspectRatio,
             child: ClipRRect(
-              borderRadius: BorderRadius.circular(10),
+              borderRadius: BorderRadius.circular(8),
               child: Stack(
                 fit: StackFit.expand,
                 children: [
@@ -153,13 +153,13 @@ class _GridBookTileState extends State<GridBookTile> {
                             horizontal: 6, vertical: 2),
                         decoration: BoxDecoration(
                           color: cs.primary,
-                          borderRadius: BorderRadius.circular(10),
+                          borderRadius: BorderRadius.circular(8),
                         ),
                         child: Text(
                           '$unfinishedCount',
                           style: TextStyle(
                             color: cs.onPrimary,
-                            fontSize: 10,
+                            fontSize: 11,
                             fontWeight: FontWeight.w700,
                           ),
                         ),
@@ -193,7 +193,7 @@ class _GridBookTileState extends State<GridBookTile> {
                           color: Colors.red.withValues(alpha: 0.85),
                           borderRadius: BorderRadius.circular(4),
                         ),
-                        child: Text(l.libraryGridTilesExplicitBadge, style: const TextStyle(color: Colors.white, fontSize: 9, fontWeight: FontWeight.w800)),
+                        child: Text(l.libraryGridTilesExplicitBadge, style: const TextStyle(color: Colors.white, fontSize: 11, fontWeight: FontWeight.w800)),
                       ),
                     ),
 
@@ -211,10 +211,10 @@ class _GridBookTileState extends State<GridBookTile> {
                         padding: const EdgeInsets.symmetric(horizontal: 5, vertical: 2),
                         decoration: BoxDecoration(
                           color: Colors.black.withValues(alpha: 0.7),
-                          borderRadius: BorderRadius.circular(6),
+                          borderRadius: BorderRadius.circular(8),
                         ),
                         child: Text(l.libraryGridTilesSequence(widget.sequenceBadge!),
-                          style: const TextStyle(color: Colors.white, fontSize: 9, fontWeight: FontWeight.w600)),
+                          style: const TextStyle(color: Colors.white, fontSize: 11, fontWeight: FontWeight.w600)),
                       ),
                     ),
 
@@ -229,6 +229,8 @@ class _GridBookTileState extends State<GridBookTile> {
                       ),
                     ),
 
+                  const Positioned.fill(child: CoverHairline(radius: 8)),
+
                   // ── Batch selection ──
                   if (widget.selectionMode) ...[
                     if (widget.selected)
@@ -236,7 +238,7 @@ class _GridBookTileState extends State<GridBookTile> {
                         child: DecoratedBox(
                           decoration: BoxDecoration(
                             border: Border.all(color: cs.primary, width: 3),
-                            borderRadius: BorderRadius.circular(10),
+                            borderRadius: BorderRadius.circular(8),
                             color: cs.primary.withValues(alpha: 0.18),
                           ),
                         ),
@@ -291,7 +293,7 @@ class _GridBookTileState extends State<GridBookTile> {
               overflow: TextOverflow.ellipsis,
               style: tt.labelSmall?.copyWith(
                 color: cs.onSurfaceVariant.withValues(alpha: 0.75),
-                fontSize: 10 * coverGridTextScale(context),
+                fontSize: 11 * coverGridTextScale(context),
               ),
             ),
           // Author
@@ -302,7 +304,7 @@ class _GridBookTileState extends State<GridBookTile> {
               overflow: TextOverflow.ellipsis,
               style: tt.labelSmall?.copyWith(
                 color: cs.onSurfaceVariant,
-                fontSize: 10 * coverGridTextScale(context),
+                fontSize: 11 * coverGridTextScale(context),
               ),
             ),
         ],
@@ -400,7 +402,7 @@ class _StackedCovers extends StatelessWidget {
               left: i * inset,
               bottom: i * inset,
               child: ClipRRect(
-                borderRadius: BorderRadius.circular(10),
+                borderRadius: BorderRadius.circular(8),
                 child: _coverImage(context, coverUrls[i]),
               ),
             ),
@@ -412,7 +414,7 @@ class _StackedCovers extends StatelessWidget {
             bottom: 0,
             child: DecoratedBox(
               decoration: BoxDecoration(
-                borderRadius: BorderRadius.circular(10),
+                borderRadius: BorderRadius.circular(8),
                 boxShadow: count > 1
                     ? [
                         BoxShadow(
@@ -424,7 +426,7 @@ class _StackedCovers extends StatelessWidget {
                     : [],
               ),
               child: ClipRRect(
-                borderRadius: BorderRadius.circular(10),
+                borderRadius: BorderRadius.circular(8),
                 child: Stack(
                   fit: StackFit.expand,
                   children: [
@@ -456,7 +458,7 @@ class _StackedCovers extends StatelessWidget {
                         padding: const EdgeInsets.symmetric(horizontal: 7, vertical: 3),
                         decoration: BoxDecoration(
                           color: cs.primaryContainer,
-                          borderRadius: BorderRadius.circular(10),
+                          borderRadius: BorderRadius.circular(8),
                         ),
                         child: Row(
                           mainAxisSize: MainAxisSize.min,
@@ -466,7 +468,7 @@ class _StackedCovers extends StatelessWidget {
                             Text(booksFinished > 0 && booksFinished < numBooks
                                 ? '$booksFinished/$numBooks'
                                 : '$numBooks',
-                              style: TextStyle(fontSize: 10, fontWeight: FontWeight.w700,
+                              style: TextStyle(fontSize: 11, fontWeight: FontWeight.w700,
                                 color: cs.onPrimaryContainer)),
                           ],
                         ),
@@ -605,7 +607,7 @@ class GridSeriesTile extends StatelessWidget {
               overflow: TextOverflow.ellipsis,
               style: tt.labelSmall?.copyWith(
                 color: cs.onSurfaceVariant,
-                fontSize: 10 * coverGridTextScale(context),
+                fontSize: 11 * coverGridTextScale(context),
               ),
             ),
         ],
@@ -727,7 +729,7 @@ class GridSeriesTileDirect extends StatelessWidget {
               overflow: TextOverflow.ellipsis,
               style: tt.labelSmall?.copyWith(
                 color: cs.onSurfaceVariant,
-                fontSize: 10 * coverGridTextScale(context),
+                fontSize: 11 * coverGridTextScale(context),
               ),
             ),
         ],
@@ -850,7 +852,7 @@ class GridListTile extends StatelessWidget {
             overflow: TextOverflow.ellipsis,
             style: tt.labelSmall?.copyWith(
                 color: cs.onSurfaceVariant,
-                fontSize: 10 * coverGridTextScale(context)),
+                fontSize: 11 * coverGridTextScale(context)),
           ),
         ],
       ),
@@ -977,7 +979,7 @@ class GridAuthorTile extends StatelessWidget {
                       padding: const EdgeInsets.symmetric(horizontal: 7, vertical: 3),
                       decoration: BoxDecoration(
                         color: cs.primaryContainer,
-                        borderRadius: BorderRadius.circular(10),
+                        borderRadius: BorderRadius.circular(8),
                       ),
                       child: Row(
                         mainAxisSize: MainAxisSize.min,
@@ -985,7 +987,7 @@ class GridAuthorTile extends StatelessWidget {
                           Icon(Icons.auto_stories_rounded, size: 11, color: cs.onPrimaryContainer),
                           const SizedBox(width: 3),
                           Text('$numBooks',
-                            style: TextStyle(fontSize: 10, fontWeight: FontWeight.w700,
+                            style: TextStyle(fontSize: 11, fontWeight: FontWeight.w700,
                               color: cs.onPrimaryContainer)),
                         ],
                       ),
@@ -1068,7 +1070,7 @@ Future<void> showSeriesScanMenu(
           leading: Icon(excluded ? Icons.visibility_rounded : Icons.visibility_off_rounded,
             color: cs.primary, size: 22),
           title: Text(excluded ? l.seriesIncludeInScan : l.seriesExcludeFromScan,
-            style: const TextStyle(fontSize: 14, fontWeight: FontWeight.w500)),
+            style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w500)),
           dense: true, visualDensity: VisualDensity.compact,
           onTap: () {
             Navigator.pop(ctx);

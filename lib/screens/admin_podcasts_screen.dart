@@ -209,16 +209,16 @@ class _AdminPodcastsScreenState extends State<AdminPodcastsScreen> {
             onTap: () => _openShowDetail(item),
             child: Container(
               padding: const EdgeInsets.all(12),
-              decoration: BoxDecoration(color: cs.surfaceContainerHigh, borderRadius: BorderRadius.circular(14)),
+              decoration: BoxDecoration(color: cs.surfaceContainerHigh, borderRadius: BorderRadius.circular(12)),
               child: Row(children: [
-                ClipRRect(borderRadius: BorderRadius.circular(10), child: _coverImg(cs, itemId)),
+                ClipRRect(borderRadius: BorderRadius.circular(8), child: _coverImg(cs, itemId)),
                 const SizedBox(width: 12),
                 Expanded(child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
                   Text(title, style: tt.bodyMedium?.copyWith(fontWeight: FontWeight.w600, color: cs.onSurface), maxLines: 2, overflow: TextOverflow.ellipsis),
                   if (author.isNotEmpty) ...[const SizedBox(height: 2),
                     Text(author, style: tt.bodySmall?.copyWith(color: cs.onSurfaceVariant.withValues(alpha: 0.6)), maxLines: 1, overflow: TextOverflow.ellipsis)],
                   const SizedBox(height: 4),
-                  Text(l.adminPodcastsEpisodesCount(numEps), style: tt.labelSmall?.copyWith(color: cs.primary.withValues(alpha: 0.7), fontSize: 11)),
+                  Text(l.adminPodcastsEpisodesCount(numEps), style: tt.labelSmall?.copyWith(color: cs.primary.withValues(alpha: 0.7), fontSize: 12)),
                 ])),
                 Icon(Icons.chevron_right_rounded, color: cs.onSurface.withValues(alpha: 0.15)),
               ]),
@@ -238,7 +238,7 @@ class _AdminPodcastsScreenState extends State<AdminPodcastsScreen> {
   }
 
   Widget _coverPlaceholder(ColorScheme cs) => Container(width: 56, height: 56,
-    decoration: BoxDecoration(color: cs.primary.withValues(alpha: 0.1), borderRadius: BorderRadius.circular(10)),
+    decoration: BoxDecoration(color: cs.primary.withValues(alpha: 0.1), borderRadius: BorderRadius.circular(8)),
     child: Icon(Icons.podcasts_rounded, color: cs.primary.withValues(alpha: 0.4)));
 
   // ─── Search Sheet ───────────────────────────────────────────
@@ -448,7 +448,7 @@ class _PodcastSearchSheetState extends State<_PodcastSearchSheet> {
     return Container(
       decoration: BoxDecoration(
         color: cs.surfaceContainerHigh,
-        borderRadius: const BorderRadius.vertical(top: Radius.circular(20)),
+        borderRadius: const BorderRadius.vertical(top: Radius.circular(24)),
       ),
       child: AdaptiveDraggableScrollableSheet(
         initialChildSize: 0.85,
@@ -509,12 +509,12 @@ class _PodcastSearchSheetState extends State<_PodcastSearchSheet> {
                   padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 6),
                   decoration: BoxDecoration(
                     color: selected ? cs.primary.withValues(alpha: 0.15) : cs.onSurface.withValues(alpha: 0.04),
-                    borderRadius: BorderRadius.circular(20),
+                    borderRadius: BorderRadius.circular(16),
                     border: Border.all(color: selected ? cs.primary.withValues(alpha: 0.4) : cs.onSurface.withValues(alpha: 0.06)),
                   ),
                   child: Text(genres[id] ?? '', style: tt.labelSmall?.copyWith(
                     color: selected ? cs.primary : cs.onSurface.withValues(alpha: 0.5),
-                    fontWeight: selected ? FontWeight.w700 : FontWeight.w500, fontSize: 12)),
+                    fontWeight: selected ? FontWeight.w700 : FontWeight.w500, fontSize: 13)),
                 ),
               ),
             );
@@ -551,7 +551,7 @@ class _PodcastSearchSheetState extends State<_PodcastSearchSheet> {
                             padding: const EdgeInsets.all(12),
                             decoration: BoxDecoration(
                               color: cs.onSurface.withValues(alpha: 0.04),
-                              borderRadius: BorderRadius.circular(14),
+                              borderRadius: BorderRadius.circular(12),
                             ),
                             child: Row(children: [
                               // Rank number
@@ -559,7 +559,7 @@ class _PodcastSearchSheetState extends State<_PodcastSearchSheet> {
                                 style: tt.labelMedium?.copyWith(color: cs.onSurface.withValues(alpha: 0.25), fontWeight: FontWeight.w700))),
                               const SizedBox(width: 10),
                               ClipRRect(
-                                borderRadius: BorderRadius.circular(10),
+                                borderRadius: BorderRadius.circular(8),
                                 child: imageUrl.isNotEmpty
                                     ? Image.network(imageUrl, width: 50, height: 50, fit: BoxFit.cover,
                                         errorBuilder: (_, __, ___) => _ph(cs))
@@ -570,10 +570,10 @@ class _PodcastSearchSheetState extends State<_PodcastSearchSheet> {
                                 Text(name, style: tt.bodySmall?.copyWith(fontWeight: FontWeight.w600, color: cs.onSurface),
                                   maxLines: 2, overflow: TextOverflow.ellipsis),
                                 if (artist.isNotEmpty) ...[const SizedBox(height: 2),
-                                  Text(artist, style: tt.labelSmall?.copyWith(color: cs.onSurfaceVariant.withValues(alpha: 0.6), fontSize: 11),
+                                  Text(artist, style: tt.labelSmall?.copyWith(color: cs.onSurfaceVariant.withValues(alpha: 0.6), fontSize: 12),
                                     maxLines: 1, overflow: TextOverflow.ellipsis)],
                                 if (category.isNotEmpty) ...[const SizedBox(height: 2),
-                                  Text(category, style: tt.labelSmall?.copyWith(color: cs.primary.withValues(alpha: 0.5), fontSize: 10))],
+                                  Text(category, style: tt.labelSmall?.copyWith(color: cs.primary.withValues(alpha: 0.5), fontSize: 11))],
                               ])),
                               const SizedBox(width: 8),
                               if (isLoading)
@@ -611,7 +611,7 @@ class _PodcastSearchSheetState extends State<_PodcastSearchSheet> {
               : IconButton(icon: Icon(Icons.arrow_forward_rounded, color: cs.primary), onPressed: _search),
           filled: true,
           fillColor: cs.onSurface.withValues(alpha: 0.05),
-          border: OutlineInputBorder(borderRadius: BorderRadius.circular(14), borderSide: BorderSide.none),
+          border: OutlineInputBorder(borderRadius: BorderRadius.circular(12), borderSide: BorderSide.none),
           contentPadding: const EdgeInsets.symmetric(horizontal: 16, vertical: 12),
         ),
       ),
@@ -668,12 +668,12 @@ class _PodcastSearchSheetState extends State<_PodcastSearchSheet> {
               padding: const EdgeInsets.all(12),
               decoration: BoxDecoration(
                 color: cs.onSurface.withValues(alpha: 0.04),
-                borderRadius: BorderRadius.circular(14),
+                borderRadius: BorderRadius.circular(12),
               ),
               child: Row(
                 children: [
                   ClipRRect(
-                    borderRadius: BorderRadius.circular(10),
+                    borderRadius: BorderRadius.circular(8),
                     child: imageUrl.isNotEmpty
                         ? Image.network(
                             imageUrl,
@@ -696,11 +696,11 @@ class _PodcastSearchSheetState extends State<_PodcastSearchSheet> {
                         ],
                         if (metaParts.isNotEmpty) ...[
                           const SizedBox(height: 3),
-                          Text(metaParts.join(' · '), style: tt.labelSmall?.copyWith(color: cs.onSurfaceVariant.withValues(alpha: 0.45), fontSize: 10), maxLines: 1, overflow: TextOverflow.ellipsis),
+                          Text(metaParts.join(' · '), style: tt.labelSmall?.copyWith(color: cs.onSurfaceVariant.withValues(alpha: 0.45), fontSize: 11), maxLines: 1, overflow: TextOverflow.ellipsis),
                         ],
                         if (genres != null && genres.isNotEmpty) ...[
                           const SizedBox(height: 3),
-                          Text(genres.take(3).join(', '), style: tt.labelSmall?.copyWith(color: cs.primary.withValues(alpha: 0.5), fontSize: 10), maxLines: 1, overflow: TextOverflow.ellipsis),
+                          Text(genres.take(3).join(', '), style: tt.labelSmall?.copyWith(color: cs.primary.withValues(alpha: 0.5), fontSize: 11), maxLines: 1, overflow: TextOverflow.ellipsis),
                         ],
                       ],
                     ),
@@ -718,7 +718,7 @@ class _PodcastSearchSheetState extends State<_PodcastSearchSheet> {
 
   Widget _ph(ColorScheme cs) => Container(
     width: 50, height: 50,
-    decoration: BoxDecoration(color: cs.primary.withValues(alpha: 0.1), borderRadius: BorderRadius.circular(10)),
+    decoration: BoxDecoration(color: cs.primary.withValues(alpha: 0.1), borderRadius: BorderRadius.circular(8)),
     child: Icon(Icons.podcasts_rounded, color: cs.primary.withValues(alpha: 0.4), size: 22),
   );
 
@@ -872,7 +872,7 @@ class _PodcastPreviewScreenState extends State<_PodcastPreviewScreen> {
                             color: cs.primary.withValues(alpha: 0.1),
                             borderRadius: BorderRadius.circular(12),
                           ),
-                          child: Text(g.toString(), style: tt.labelSmall?.copyWith(color: cs.primary, fontSize: 11)),
+                          child: Text(g.toString(), style: tt.labelSmall?.copyWith(color: cs.primary, fontSize: 12)),
                         )).toList(),
                       ),
                     ),
@@ -889,7 +889,7 @@ class _PodcastPreviewScreenState extends State<_PodcastPreviewScreen> {
                           Flexible(
                             child: Text(
                               _feedUrl,
-                              style: tt.labelSmall?.copyWith(color: cs.onSurface.withValues(alpha: 0.25), fontSize: 10),
+                              style: tt.labelSmall?.copyWith(color: cs.onSurface.withValues(alpha: 0.25), fontSize: 11),
                               maxLines: 1,
                               overflow: TextOverflow.ellipsis,
                             ),
@@ -931,7 +931,7 @@ class _PodcastPreviewScreenState extends State<_PodcastPreviewScreen> {
                           padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 8),
                           decoration: BoxDecoration(
                             color: cs.surfaceContainerHigh,
-                            borderRadius: BorderRadius.circular(10),
+                            borderRadius: BorderRadius.circular(8),
                           ),
                           child: Text(
                             epTitle,
@@ -970,7 +970,7 @@ class _PodcastPreviewScreenState extends State<_PodcastPreviewScreen> {
                   label: Text(_adding ? l.adminPodcastsAdding : l.adminPodcastsAddToLibrary, style: const TextStyle(fontWeight: FontWeight.w700)),
                   style: FilledButton.styleFrom(
                     backgroundColor: cs.primary,
-                    shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(14)),
+                    shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12)),
                   ),
                 ),
               ),
@@ -1368,7 +1368,7 @@ class _PodcastDetailScreenState extends State<_PodcastDetailScreen> with SingleT
               if (author.isNotEmpty) ...[const SizedBox(height: 2),
                 Text(author, style: tt.bodySmall?.copyWith(color: cs.onSurfaceVariant.withValues(alpha: 0.6)))],
               const SizedBox(height: 6),
-              Text(l.adminPodcastsDownloadedCount(_episodes.length), style: tt.labelSmall?.copyWith(color: cs.primary.withValues(alpha: 0.7), fontSize: 11)),
+              Text(l.adminPodcastsDownloadedCount(_episodes.length), style: tt.labelSmall?.copyWith(color: cs.primary.withValues(alpha: 0.7), fontSize: 12)),
             ])),
           ])),
 
@@ -1506,7 +1506,7 @@ class _PodcastDetailScreenState extends State<_PodcastDetailScreen> with SingleT
                       maxLines: 2, overflow: TextOverflow.ellipsis),
                     const SizedBox(height: 2),
                     Text(isActive ? l.adminPodcastsDownloadingDots : l.downloadsQueued,
-                      style: tt.labelSmall?.copyWith(color: cs.primary.withValues(alpha: 0.7), fontSize: 10)),
+                      style: tt.labelSmall?.copyWith(color: cs.primary.withValues(alpha: 0.7), fontSize: 11)),
                   ])),
                 ]),
               ));
@@ -1548,9 +1548,9 @@ class _PodcastDetailScreenState extends State<_PodcastDetailScreen> with SingleT
                     Text(epTitle, style: tt.bodySmall?.copyWith(fontWeight: FontWeight.w600, color: cs.onSurface), maxLines: 2, overflow: TextOverflow.ellipsis),
                     const SizedBox(height: 3),
                     Row(children: [
-                      if (pubAt != null) Text(_fmtDate(pubAt.toInt()), style: tt.labelSmall?.copyWith(color: cs.onSurface.withValues(alpha: 0.24), fontSize: 10)),
+                      if (pubAt != null) Text(_fmtDate(pubAt.toInt()), style: tt.labelSmall?.copyWith(color: cs.onSurface.withValues(alpha: 0.24), fontSize: 11)),
                       if (pubAt != null && durStr.isNotEmpty) Text(' · ', style: tt.labelSmall?.copyWith(color: cs.onSurface.withValues(alpha: 0.15))),
-                      if (durStr.isNotEmpty) Text(durStr, style: tt.labelSmall?.copyWith(color: cs.onSurface.withValues(alpha: 0.24), fontSize: 10)),
+                      if (durStr.isNotEmpty) Text(durStr, style: tt.labelSmall?.copyWith(color: cs.onSurface.withValues(alpha: 0.24), fontSize: 11)),
                     ]),
                   ])),
                   if (!_isSelectingDownloaded) ...[
@@ -1573,7 +1573,7 @@ class _PodcastDetailScreenState extends State<_PodcastDetailScreen> with SingleT
                 padding: const EdgeInsets.all(14),
                 decoration: BoxDecoration(
                   color: cs.surfaceContainerHigh,
-                  borderRadius: BorderRadius.circular(14),
+                  borderRadius: BorderRadius.circular(12),
                   boxShadow: [BoxShadow(color: Colors.black.withValues(alpha: 0.15), blurRadius: 12, offset: const Offset(0, 4))],
                 ),
                 child: Icon(Icons.close_rounded, size: 20, color: cs.onSurface.withValues(alpha: 0.6)),
@@ -1586,7 +1586,7 @@ class _PodcastDetailScreenState extends State<_PodcastDetailScreen> with SingleT
                 padding: const EdgeInsets.symmetric(vertical: 14),
                 decoration: BoxDecoration(
                   color: Colors.red.shade400,
-                  borderRadius: BorderRadius.circular(14),
+                  borderRadius: BorderRadius.circular(12),
                   boxShadow: [BoxShadow(color: Colors.red.withValues(alpha: 0.3), blurRadius: 12, offset: const Offset(0, 4))],
                 ),
                 child: Row(mainAxisAlignment: MainAxisAlignment.center, children: [
@@ -1677,7 +1677,7 @@ class _PodcastDetailScreenState extends State<_PodcastDetailScreen> with SingleT
         padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 9),
         decoration: BoxDecoration(
           color: cs.surfaceContainerHighest,
-          borderRadius: BorderRadius.circular(20),
+          borderRadius: BorderRadius.circular(16),
           boxShadow: [BoxShadow(color: Colors.black.withValues(alpha: 0.12), blurRadius: 8, offset: const Offset(0, 2))],
         ),
         child: Row(mainAxisSize: MainAxisSize.min, children: [
@@ -1742,7 +1742,7 @@ class _PodcastDetailScreenState extends State<_PodcastDetailScreen> with SingleT
                     Text(epTitle, style: tt.bodySmall?.copyWith(fontWeight: FontWeight.w600,
                       color: already ? cs.onSurfaceVariant.withValues(alpha: 0.6) : cs.onSurface), maxLines: 2, overflow: TextOverflow.ellipsis),
                     if (pubDate != null) ...[const SizedBox(height: 3),
-                      Text(_fmtDate(pubDate.toInt()), style: tt.labelSmall?.copyWith(color: cs.onSurface.withValues(alpha: 0.24), fontSize: 10))],
+                      Text(_fmtDate(pubDate.toInt()), style: tt.labelSmall?.copyWith(color: cs.onSurface.withValues(alpha: 0.24), fontSize: 11))],
                   ])),
                   const SizedBox(width: 8),
                   if (!_isSelecting) ...[
@@ -1773,7 +1773,7 @@ class _PodcastDetailScreenState extends State<_PodcastDetailScreen> with SingleT
                   padding: const EdgeInsets.all(14),
                   decoration: BoxDecoration(
                     color: cs.surfaceContainerHigh,
-                    borderRadius: BorderRadius.circular(14),
+                    borderRadius: BorderRadius.circular(12),
                     boxShadow: [BoxShadow(color: Colors.black.withValues(alpha: 0.15), blurRadius: 12, offset: const Offset(0, 4))],
                   ),
                   child: Icon(Icons.close_rounded, size: 20, color: cs.onSurface.withValues(alpha: 0.6)),
@@ -1786,7 +1786,7 @@ class _PodcastDetailScreenState extends State<_PodcastDetailScreen> with SingleT
                   padding: const EdgeInsets.symmetric(vertical: 14),
                   decoration: BoxDecoration(
                     color: cs.primary,
-                    borderRadius: BorderRadius.circular(14),
+                    borderRadius: BorderRadius.circular(12),
                     boxShadow: [BoxShadow(color: cs.primary.withValues(alpha: 0.3), blurRadius: 12, offset: const Offset(0, 4))],
                   ),
                   child: Row(mainAxisAlignment: MainAxisAlignment.center, children: [
@@ -1815,7 +1815,7 @@ class _PodcastDetailScreenState extends State<_PodcastDetailScreen> with SingleT
         return Container(
           margin: const EdgeInsets.only(bottom: 10),
           padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 14),
-          decoration: BoxDecoration(color: cs.surfaceContainerHigh, borderRadius: BorderRadius.circular(14)),
+          decoration: BoxDecoration(color: cs.surfaceContainerHigh, borderRadius: BorderRadius.circular(12)),
           child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
             Row(children: [
               Icon(Icons.cloud_download_rounded, size: 20, color: cs.onSurfaceVariant),
@@ -1828,7 +1828,7 @@ class _PodcastDetailScreenState extends State<_PodcastDetailScreen> with SingleT
             ]),
             const SizedBox(height: 12),
             // Date picker
-            Text(l.adminPodcastsLookForEpisodesAfter, style: tt.labelSmall?.copyWith(color: cs.onSurfaceVariant, fontSize: 10)),
+            Text(l.adminPodcastsLookForEpisodesAfter, style: tt.labelSmall?.copyWith(color: cs.onSurfaceVariant, fontSize: 11)),
             const SizedBox(height: 6),
             GestureDetector(
               onTap: () async {
@@ -1871,7 +1871,7 @@ class _PodcastDetailScreenState extends State<_PodcastDetailScreen> with SingleT
             ),
             const SizedBox(height: 12),
             // Limit chips
-            Text(l.adminPodcastsMaxEpisodes, style: tt.labelSmall?.copyWith(color: cs.onSurfaceVariant, fontSize: 10)),
+            Text(l.adminPodcastsMaxEpisodes, style: tt.labelSmall?.copyWith(color: cs.onSurfaceVariant, fontSize: 11)),
             const SizedBox(height: 6),
             Wrap(spacing: 6, runSpacing: 6, children: [
               for (final n in [1, 3, 5, 10, 25])
@@ -1886,7 +1886,7 @@ class _PodcastDetailScreenState extends State<_PodcastDetailScreen> with SingleT
                     ),
                     child: Text('$n', style: tt.labelSmall?.copyWith(
                       color: _checkLimit == n ? cs.primary : cs.onSurface.withValues(alpha: 0.5),
-                      fontWeight: _checkLimit == n ? FontWeight.w700 : FontWeight.w500, fontSize: 12)),
+                      fontWeight: _checkLimit == n ? FontWeight.w700 : FontWeight.w500, fontSize: 13)),
                   ),
                 ),
             ]),
@@ -1920,7 +1920,7 @@ class _PodcastDetailScreenState extends State<_PodcastDetailScreen> with SingleT
               child: Container(
                 width: double.infinity,
                 padding: const EdgeInsets.symmetric(vertical: 10),
-                decoration: BoxDecoration(color: cs.primary.withValues(alpha: 0.12), borderRadius: BorderRadius.circular(10)),
+                decoration: BoxDecoration(color: cs.primary.withValues(alpha: 0.12), borderRadius: BorderRadius.circular(8)),
                 child: Center(child: Text(l.adminPodcastsCheckAndDownload, style: tt.bodySmall?.copyWith(color: cs.primary, fontWeight: FontWeight.w700))),
               ),
             ),
@@ -1935,7 +1935,7 @@ class _PodcastDetailScreenState extends State<_PodcastDetailScreen> with SingleT
           child: Container(
             margin: const EdgeInsets.only(bottom: 10),
             padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 14),
-            decoration: BoxDecoration(color: cs.surfaceContainerHigh, borderRadius: BorderRadius.circular(14)),
+            decoration: BoxDecoration(color: cs.surfaceContainerHigh, borderRadius: BorderRadius.circular(12)),
             child: Row(children: [
               Icon(Icons.edit_note_rounded, size: 20, color: cs.onSurfaceVariant),
               const SizedBox(width: 12),
@@ -1955,7 +1955,7 @@ class _PodcastDetailScreenState extends State<_PodcastDetailScreen> with SingleT
         child: Container(
           margin: const EdgeInsets.only(bottom: 10),
           padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 14),
-          decoration: BoxDecoration(color: cs.surfaceContainerHigh, borderRadius: BorderRadius.circular(14)),
+          decoration: BoxDecoration(color: cs.surfaceContainerHigh, borderRadius: BorderRadius.circular(12)),
           child: Row(children: [
             Icon(Icons.auto_fix_high_rounded, size: 20, color: cs.onSurfaceVariant),
             const SizedBox(width: 12),
@@ -1975,7 +1975,7 @@ class _PodcastDetailScreenState extends State<_PodcastDetailScreen> with SingleT
         return Container(
           margin: const EdgeInsets.only(bottom: 10),
           padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 10),
-          decoration: BoxDecoration(color: cs.surfaceContainerHigh, borderRadius: BorderRadius.circular(14)),
+          decoration: BoxDecoration(color: cs.surfaceContainerHigh, borderRadius: BorderRadius.circular(12)),
           child: Row(children: [
             Icon(Icons.downloading_rounded, size: 20, color: cs.onSurfaceVariant),
             const SizedBox(width: 12),
@@ -2074,7 +2074,7 @@ class _PodcastDetailScreenState extends State<_PodcastDetailScreen> with SingleT
           return Container(
             margin: const EdgeInsets.only(bottom: 10),
             padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 14),
-            decoration: BoxDecoration(color: cs.surfaceContainerHigh, borderRadius: BorderRadius.circular(14)),
+            decoration: BoxDecoration(color: cs.surfaceContainerHigh, borderRadius: BorderRadius.circular(12)),
             child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
               Row(children: [
                 Icon(Icons.schedule_rounded, size: 20, color: cs.onSurfaceVariant),
@@ -2123,7 +2123,7 @@ class _PodcastDetailScreenState extends State<_PodcastDetailScreen> with SingleT
               ]),
               const SizedBox(height: 10),
               // Frequency
-              Text(l.adminPodcastsFrequency, style: tt.labelSmall?.copyWith(color: cs.onSurfaceVariant, fontSize: 10)),
+              Text(l.adminPodcastsFrequency, style: tt.labelSmall?.copyWith(color: cs.onSurfaceVariant, fontSize: 11)),
               const SizedBox(height: 6),
               Wrap(spacing: 6, runSpacing: 6, children: [
                 for (final f in [('hourly', l.adminPodcastsFreqHourly), ('daily', l.adminPodcastsFreqDaily), ('weekly', l.adminPodcastsFreqWeekly)])
@@ -2132,7 +2132,7 @@ class _PodcastDetailScreenState extends State<_PodcastDetailScreen> with SingleT
               // Day of week (weekly only)
               if (freq == 'weekly') ...[
                 const SizedBox(height: 12),
-                Text(l.adminPodcastsDay, style: tt.labelSmall?.copyWith(color: cs.onSurfaceVariant, fontSize: 10)),
+                Text(l.adminPodcastsDay, style: tt.labelSmall?.copyWith(color: cs.onSurfaceVariant, fontSize: 11)),
                 const SizedBox(height: 6),
                 Wrap(spacing: 6, runSpacing: 6, children: [
                   for (int i = 0; i < 7; i++)
@@ -2142,7 +2142,7 @@ class _PodcastDetailScreenState extends State<_PodcastDetailScreen> with SingleT
               // Time (daily/weekly only)
               if (freq != 'hourly') ...[
                 const SizedBox(height: 12),
-                Text(l.adminPodcastsTime, style: tt.labelSmall?.copyWith(color: cs.onSurfaceVariant, fontSize: 10)),
+                Text(l.adminPodcastsTime, style: tt.labelSmall?.copyWith(color: cs.onSurfaceVariant, fontSize: 11)),
                 const SizedBox(height: 6),
                 GestureDetector(
                   onTap: () async {
@@ -2172,7 +2172,7 @@ class _PodcastDetailScreenState extends State<_PodcastDetailScreen> with SingleT
                 ),
               ],
               const SizedBox(height: 8),
-              Text(currentCron, style: tt.bodySmall?.copyWith(color: cs.onSurfaceVariant.withValues(alpha: 0.4), fontFamily: 'monospace', fontSize: 10)),
+              Text(currentCron, style: tt.bodySmall?.copyWith(color: cs.onSurfaceVariant.withValues(alpha: 0.4), fontFamily: 'monospace', fontSize: 11)),
             ]),
           );
         }),
@@ -2182,7 +2182,7 @@ class _PodcastDetailScreenState extends State<_PodcastDetailScreen> with SingleT
         Container(
           margin: const EdgeInsets.only(bottom: 10),
           padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 14),
-          decoration: BoxDecoration(color: cs.surfaceContainerHigh, borderRadius: BorderRadius.circular(14)),
+          decoration: BoxDecoration(color: cs.surfaceContainerHigh, borderRadius: BorderRadius.circular(12)),
           child: Row(children: [
             Icon(Icons.rss_feed_rounded, size: 20, color: cs.onSurfaceVariant),
             const SizedBox(width: 12),
@@ -2301,7 +2301,7 @@ class _PodcastDetailScreenState extends State<_PodcastDetailScreen> with SingleT
           border: Border.all(color: selected ? cs.primary.withValues(alpha: 0.4) : cs.onSurface.withValues(alpha: 0.08)),
         ),
         child: Text(label, style: TextStyle(
-          fontSize: 12, fontWeight: selected ? FontWeight.w600 : FontWeight.w500,
+          fontSize: 13, fontWeight: selected ? FontWeight.w600 : FontWeight.w500,
           color: selected ? cs.primary : cs.onSurfaceVariant,
         )),
       ),
@@ -2401,15 +2401,15 @@ class _EpisodeDetailSheet extends StatelessWidget {
             child: Align(alignment: Alignment.centerLeft,
               child: Wrap(spacing: 8, runSpacing: 6, children: chips.map((c) => Container(
                 padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 4),
-                decoration: BoxDecoration(color: cs.onSurface.withValues(alpha: 0.06), borderRadius: BorderRadius.circular(6)),
-                child: Text(c, style: tt.labelSmall?.copyWith(color: cs.onSurface.withValues(alpha: 0.54), fontSize: 11)),
+                decoration: BoxDecoration(color: cs.onSurface.withValues(alpha: 0.06), borderRadius: BorderRadius.circular(8)),
+                child: Text(c, style: tt.labelSmall?.copyWith(color: cs.onSurface.withValues(alpha: 0.54), fontSize: 12)),
               )).toList()))),
 
         // File type
         if (fileType.isNotEmpty)
           Padding(padding: const EdgeInsets.fromLTRB(20, 8, 20, 0),
             child: Align(alignment: Alignment.centerLeft,
-              child: Text(fileType, style: tt.labelSmall?.copyWith(color: cs.onSurface.withValues(alpha: 0.24), fontSize: 10)))),
+              child: Text(fileType, style: tt.labelSmall?.copyWith(color: cs.onSurface.withValues(alpha: 0.24), fontSize: 11)))),
 
         // Description
         if (descriptionHtml.isNotEmpty)
@@ -2434,7 +2434,7 @@ class _EpisodeDetailSheet extends StatelessWidget {
                 onPressed: () => Navigator.pop(context),
                 style: OutlinedButton.styleFrom(
                   side: BorderSide(color: cs.onSurface.withValues(alpha: 0.1)),
-                  shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(14)),
+                  shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12)),
                   padding: const EdgeInsets.symmetric(vertical: 14),
                 ),
                 child: Text(l.adminPodcastsBack, style: TextStyle(color: cs.onSurface.withValues(alpha: 0.54), fontWeight: FontWeight.w600)),
@@ -2452,7 +2452,7 @@ class _EpisodeDetailSheet extends StatelessWidget {
                   foregroundColor: alreadyDownloaded ? Colors.green : cs.onPrimary,
                   disabledBackgroundColor: alreadyDownloaded ? Colors.green.withValues(alpha: 0.15) : cs.onSurface.withValues(alpha: 0.06),
                   disabledForegroundColor: alreadyDownloaded ? Colors.green : cs.onSurfaceVariant.withValues(alpha: 0.6),
-                  shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(14)),
+                  shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12)),
                   padding: const EdgeInsets.symmetric(vertical: 14),
                 ),
               ),
@@ -2540,8 +2540,8 @@ class _DownloadedEpisodeDetailSheet extends StatelessWidget {
             child: Align(alignment: Alignment.centerLeft,
               child: Wrap(spacing: 8, runSpacing: 6, children: chips.map((c) => Container(
                 padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 4),
-                decoration: BoxDecoration(color: cs.onSurface.withValues(alpha: 0.06), borderRadius: BorderRadius.circular(6)),
-                child: Text(c, style: tt.labelSmall?.copyWith(color: cs.onSurface.withValues(alpha: 0.54), fontSize: 11)),
+                decoration: BoxDecoration(color: cs.onSurface.withValues(alpha: 0.06), borderRadius: BorderRadius.circular(8)),
+                child: Text(c, style: tt.labelSmall?.copyWith(color: cs.onSurface.withValues(alpha: 0.54), fontSize: 12)),
               )).toList()))),
 
         if (descriptionHtml.isNotEmpty)
@@ -2565,7 +2565,7 @@ class _DownloadedEpisodeDetailSheet extends StatelessWidget {
                 onPressed: () => Navigator.pop(context),
                 style: OutlinedButton.styleFrom(
                   side: BorderSide(color: cs.onSurface.withValues(alpha: 0.1)),
-                  shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(14)),
+                  shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12)),
                   padding: const EdgeInsets.symmetric(vertical: 14),
                 ),
                 child: Text(l.adminPodcastsBack, style: TextStyle(color: cs.onSurface.withValues(alpha: 0.54), fontWeight: FontWeight.w600)),
@@ -2585,7 +2585,7 @@ class _DownloadedEpisodeDetailSheet extends StatelessWidget {
                   foregroundColor: Colors.red.shade300,
                   disabledBackgroundColor: Colors.red.withValues(alpha: 0.08),
                   disabledForegroundColor: Colors.red.withValues(alpha: 0.4),
-                  shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(14)),
+                  shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12)),
                   padding: const EdgeInsets.symmetric(vertical: 14),
                 ),
               ),
@@ -2706,7 +2706,7 @@ class _PodcastMatchSheetState extends State<_PodcastMatchSheet> {
     return Container(
       decoration: BoxDecoration(
         color: cs.surfaceContainerHigh,
-        borderRadius: const BorderRadius.vertical(top: Radius.circular(20)),
+        borderRadius: const BorderRadius.vertical(top: Radius.circular(24)),
       ),
       child: AdaptiveDraggableScrollableSheet(
         initialChildSize: 0.75,
@@ -2742,7 +2742,7 @@ class _PodcastMatchSheetState extends State<_PodcastMatchSheet> {
                     : IconButton(icon: Icon(Icons.arrow_forward_rounded, color: cs.primary), onPressed: _search),
                 filled: true,
                 fillColor: cs.onSurface.withValues(alpha: 0.05),
-                border: OutlineInputBorder(borderRadius: BorderRadius.circular(14), borderSide: BorderSide.none),
+                border: OutlineInputBorder(borderRadius: BorderRadius.circular(12), borderSide: BorderSide.none),
                 contentPadding: const EdgeInsets.symmetric(horizontal: 16, vertical: 12),
               ),
             ),
@@ -2779,11 +2779,11 @@ class _PodcastMatchSheetState extends State<_PodcastMatchSheet> {
                                     padding: const EdgeInsets.all(12),
                                     decoration: BoxDecoration(
                                       color: cs.onSurface.withValues(alpha: 0.04),
-                                      borderRadius: BorderRadius.circular(14),
+                                      borderRadius: BorderRadius.circular(12),
                                     ),
                                     child: Row(children: [
                                       ClipRRect(
-                                        borderRadius: BorderRadius.circular(10),
+                                        borderRadius: BorderRadius.circular(8),
                                         child: imageUrl.isNotEmpty
                                             ? Image.network(imageUrl, width: 56, height: 56, fit: BoxFit.cover,
                                                 errorBuilder: (_, __, ___) => _ph(cs))
@@ -2798,7 +2798,7 @@ class _PodcastMatchSheetState extends State<_PodcastMatchSheet> {
                                             maxLines: 1, overflow: TextOverflow.ellipsis)],
                                         if (genres != null && genres.isNotEmpty) ...[const SizedBox(height: 3),
                                           Text(genres.take(3).join(', '), style: tt.labelSmall?.copyWith(
-                                            color: cs.primary.withValues(alpha: 0.5), fontSize: 10))],
+                                            color: cs.primary.withValues(alpha: 0.5), fontSize: 11))],
                                       ])),
                                       const SizedBox(width: 8),
                                       Icon(Icons.check_circle_outline_rounded, color: cs.primary.withValues(alpha: 0.4)),
@@ -2816,7 +2816,7 @@ class _PodcastMatchSheetState extends State<_PodcastMatchSheet> {
 
   Widget _ph(ColorScheme cs) => Container(
     width: 56, height: 56,
-    decoration: BoxDecoration(color: cs.primary.withValues(alpha: 0.1), borderRadius: BorderRadius.circular(10)),
+    decoration: BoxDecoration(color: cs.primary.withValues(alpha: 0.1), borderRadius: BorderRadius.circular(8)),
     child: Icon(Icons.podcasts_rounded, color: cs.primary.withValues(alpha: 0.4), size: 22),
   );
 }

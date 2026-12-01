@@ -68,8 +68,7 @@ class CoverImageProvider extends ImageProvider<CoverImageProvider> {
 ///
 /// Decodes at [memCacheWidth] when given, so a dense grid does not keep several
 /// megabytes of full-size bitmaps per tile in memory.
-class CoverImage extends StatelessWidget {
-  const CoverImage({
+class CoverImage extends StatelessWidget {  const CoverImage({
     super.key,
     required this.url,
     this.headers = const <String, String>{},
@@ -112,6 +111,35 @@ class CoverImage extends StatelessWidget {
         return placeholder ?? const SizedBox.shrink();
       },
       errorBuilder: (_, __, ___) => fallback,
+    );
+  }
+}
+
+/// A 1px hairline drawn on top of cover art.
+///
+/// White or pale artwork otherwise dissolves into a pale surface, and dark
+/// artwork into a dark one; a very low-alpha stroke keeps the edge without
+/// reading as a frame.
+class CoverHairline extends StatelessWidget {
+  const CoverHairline({super.key, required this.radius});
+
+  final double radius;
+
+  @override
+  Widget build(BuildContext context) {
+    final dark = Theme.of(context).brightness == Brightness.dark;
+    return IgnorePointer(
+      child: DecoratedBox(
+        decoration: BoxDecoration(
+          borderRadius: BorderRadius.circular(radius),
+          border: Border.all(
+            color: dark
+                ? Colors.white.withValues(alpha: 0.10)
+                : Colors.black.withValues(alpha: 0.08),
+            width: 1,
+          ),
+        ),
+      ),
     );
   }
 }

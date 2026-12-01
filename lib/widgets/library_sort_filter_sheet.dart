@@ -186,7 +186,7 @@ class _SortFilterSheetState extends State<SortFilterSheet> with SingleTickerProv
             Padding(
               padding: const EdgeInsets.only(bottom: 8),
               child: Text(l.sort, style: TextStyle(
-                fontSize: 16, fontWeight: FontWeight.w600, color: cs.primary)),
+                fontSize: 15, fontWeight: FontWeight.w600, color: cs.primary)),
             ),
           SizedBox(
             height: _calcHeight(),
@@ -259,7 +259,7 @@ class _SortFilterSheetState extends State<SortFilterSheet> with SingleTickerProv
                       child: Row(mainAxisSize: MainAxisSize.min, children: [
                         Icon(widget.sortAsc ? Icons.arrow_upward_rounded : Icons.arrow_downward_rounded, size: 14, color: cs.primary),
                         const SizedBox(width: 4),
-                        Text(widget.sortAsc ? l.asc : l.desc, style: TextStyle(fontSize: 11, fontWeight: FontWeight.w600, color: cs.primary)),
+                        Text(widget.sortAsc ? l.asc : l.desc, style: TextStyle(fontSize: 12, fontWeight: FontWeight.w600, color: cs.primary)),
                       ]),
                     ),
                   ) : null,
@@ -277,7 +277,7 @@ class _SortFilterSheetState extends State<SortFilterSheet> with SingleTickerProv
               margin: const EdgeInsets.only(bottom: 4),
               decoration: BoxDecoration(
                 color: _collapseSeries ? cs.secondary.withValues(alpha: 0.12) : Colors.transparent,
-                borderRadius: BorderRadius.circular(14),
+                borderRadius: BorderRadius.circular(12),
               ),
               child: Row(children: [
                 Icon(Icons.auto_stories_rounded, size: 20,
@@ -285,7 +285,7 @@ class _SortFilterSheetState extends State<SortFilterSheet> with SingleTickerProv
                 const SizedBox(width: 12),
                 Expanded(
                   child: Text(l.collapseSeries, style: TextStyle(
-                    fontSize: 14,
+                    fontSize: 15,
                     fontWeight: _collapseSeries ? FontWeight.w600 : FontWeight.w400,
                     color: _collapseSeries ? cs.secondary : cs.onSurface)),
                 ),
@@ -308,7 +308,7 @@ class _SortFilterSheetState extends State<SortFilterSheet> with SingleTickerProv
               padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 12),
               decoration: BoxDecoration(
                 color: cs.primary.withValues(alpha: 0.08),
-                borderRadius: BorderRadius.circular(14),
+                borderRadius: BorderRadius.circular(12),
                 border: Border.all(color: cs.primary.withValues(alpha: 0.15)),
               ),
               child: Row(children: [
@@ -319,9 +319,9 @@ class _SortFilterSheetState extends State<SortFilterSheet> with SingleTickerProv
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
                       Text(l.adminMatchAll, style: TextStyle(
-                        fontSize: 14, fontWeight: FontWeight.w600, color: cs.primary)),
+                        fontSize: 15, fontWeight: FontWeight.w600, color: cs.primary)),
                       Text(l.librarySortFilterMatchAllAuthorsSubtitle, style: TextStyle(
-                        fontSize: 11, color: cs.onSurfaceVariant)),
+                        fontSize: 12, color: cs.onSurfaceVariant)),
                     ],
                   ),
                 ),
@@ -357,7 +357,7 @@ class _SortFilterSheetState extends State<SortFilterSheet> with SingleTickerProv
               padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 12),
               decoration: BoxDecoration(
                 color: cs.primary.withValues(alpha: 0.08),
-                borderRadius: BorderRadius.circular(14),
+                borderRadius: BorderRadius.circular(12),
                 border: Border.all(color: cs.primary.withValues(alpha: 0.15)),
               ),
               child: Row(children: [
@@ -368,9 +368,9 @@ class _SortFilterSheetState extends State<SortFilterSheet> with SingleTickerProv
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
                       Text(l.librarySortFilterUpcomingReleases, style: TextStyle(
-                        fontSize: 14, fontWeight: FontWeight.w600, color: cs.primary)),
+                        fontSize: 15, fontWeight: FontWeight.w600, color: cs.primary)),
                       Text(l.librarySortFilterUpcomingReleasesSubtitle, style: TextStyle(
-                        fontSize: 11, color: cs.onSurfaceVariant)),
+                        fontSize: 12, color: cs.onSurfaceVariant)),
                     ],
                   ),
                 ),
@@ -396,7 +396,7 @@ class _SortFilterSheetState extends State<SortFilterSheet> with SingleTickerProv
           padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 12),
           decoration: BoxDecoration(
             color: cs.primary.withValues(alpha: 0.08),
-            borderRadius: BorderRadius.circular(14),
+            borderRadius: BorderRadius.circular(12),
             border: Border.all(color: cs.primary.withValues(alpha: 0.15)),
           ),
           child: Row(children: [
@@ -406,8 +406,8 @@ class _SortFilterSheetState extends State<SortFilterSheet> with SingleTickerProv
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
-                  Text(title, style: TextStyle(fontSize: 14, fontWeight: FontWeight.w600, color: cs.primary)),
-                  Text(subtitle, style: TextStyle(fontSize: 11, color: cs.onSurfaceVariant)),
+                  Text(title, style: TextStyle(fontSize: 15, fontWeight: FontWeight.w600, color: cs.primary)),
+                  Text(subtitle, style: TextStyle(fontSize: 12, color: cs.onSurfaceVariant)),
                 ],
               ),
             ),
@@ -535,11 +535,11 @@ class _SortFilterSheetState extends State<SortFilterSheet> with SingleTickerProv
               onTap: widget.onClearFilter,
               child: Container(
                 padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 10),
-                decoration: BoxDecoration(color: cs.errorContainer.withValues(alpha: 0.4), borderRadius: BorderRadius.circular(14)),
+                decoration: BoxDecoration(color: cs.errorContainer.withValues(alpha: 0.4), borderRadius: BorderRadius.circular(12)),
                 child: Row(children: [
                   Icon(Icons.clear_rounded, size: 18, color: cs.error),
                   const SizedBox(width: 10),
-                  Text(l.clearFilter, style: TextStyle(fontSize: 14, fontWeight: FontWeight.w600, color: cs.error)),
+                  Text(l.clearFilter, style: TextStyle(fontSize: 15, fontWeight: FontWeight.w600, color: cs.error)),
                 ]),
               ),
             ),
@@ -674,7 +674,7 @@ class _SortFilterSheetState extends State<SortFilterSheet> with SingleTickerProv
             padding: const EdgeInsets.only(left: 16),
             child: widget.availableGenres.isEmpty
                 ? Padding(padding: const EdgeInsets.all(12),
-                    child: Text(l.noGenresFound, style: TextStyle(fontSize: 12, color: cs.onSurfaceVariant)))
+                    child: Text(l.noGenresFound, style: TextStyle(fontSize: 13, color: cs.onSurfaceVariant)))
                 : Column(children: widget.availableGenres.map((genre) {
                     final selected = widget.currentFilter == LibraryFilter.genre && widget.genreFilter == genre;
                     return SheetOption(
@@ -698,7 +698,7 @@ class _SortFilterSheetState extends State<SortFilterSheet> with SingleTickerProv
             padding: const EdgeInsets.only(left: 16),
             child: widget.availableTags.isEmpty
                 ? Padding(padding: const EdgeInsets.all(12),
-                    child: Text(l.noTagsFound, style: TextStyle(fontSize: 12, color: cs.onSurfaceVariant)))
+                    child: Text(l.noTagsFound, style: TextStyle(fontSize: 13, color: cs.onSurfaceVariant)))
                 : Column(children: widget.availableTags.map((tag) {
                     final selected = widget.currentFilter == LibraryFilter.tag && widget.tagFilter == tag;
                     return SheetOption(
@@ -743,7 +743,7 @@ class _SortFilterSheetState extends State<SortFilterSheet> with SingleTickerProv
                 ),
                 decoration: BoxDecoration(
                   color: cs.errorContainer.withValues(alpha: 0.4),
-                  borderRadius: BorderRadius.circular(14),
+                  borderRadius: BorderRadius.circular(12),
                 ),
                 child: Row(children: [
                   Icon(Icons.clear_rounded, size: 18, color: cs.error),
@@ -751,7 +751,7 @@ class _SortFilterSheetState extends State<SortFilterSheet> with SingleTickerProv
                   Text(
                     l.clearFilter,
                     style: TextStyle(
-                      fontSize: 14,
+                      fontSize: 15,
                       fontWeight: FontWeight.w600,
                       color: cs.error,
                     ),
@@ -1005,13 +1005,13 @@ class _SortFilterSheetState extends State<SortFilterSheet> with SingleTickerProv
                 padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 10),
                 decoration: BoxDecoration(
                     color: cs.errorContainer.withValues(alpha: 0.4),
-                    borderRadius: BorderRadius.circular(14)),
+                    borderRadius: BorderRadius.circular(12)),
                 child: Row(children: [
                   Icon(Icons.clear_rounded, size: 18, color: cs.error),
                   const SizedBox(width: 10),
                   Text(l.clearFilter,
                       style: TextStyle(
-                          fontSize: 14,
+                          fontSize: 15,
                           fontWeight: FontWeight.w600,
                           color: cs.error)),
                 ]),
@@ -1065,7 +1065,7 @@ class SheetOption extends StatelessWidget {
         margin: EdgeInsets.only(bottom: compact ? 2 : 4),
         decoration: BoxDecoration(
           color: selected ? selectedColor.withValues(alpha: 0.12) : Colors.transparent,
-          borderRadius: BorderRadius.circular(14),
+          borderRadius: BorderRadius.circular(12),
         ),
         child: Row(children: [
           Icon(icon, size: iconSize, color: selected ? selectedColor : cs.onSurfaceVariant),

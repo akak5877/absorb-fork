@@ -103,7 +103,7 @@ class _CollectionPickerSheetState extends State<CollectionPickerSheet> {
           )),
           // Title
           Text(l.addToCollection, style: TextStyle(
-            color: cs.onSurface, fontSize: 16, fontWeight: FontWeight.w600,
+            color: cs.onSurface, fontSize: 15, fontWeight: FontWeight.w600,
           )),
           const SizedBox(height: 12),
           // New collection
@@ -114,7 +114,7 @@ class _CollectionPickerSheetState extends State<CollectionPickerSheet> {
                 Expanded(child: TextField(
                   controller: _nameController,
                   autofocus: true,
-                  style: TextStyle(color: cs.onSurface, fontSize: 14),
+                  style: TextStyle(color: cs.onSurface, fontSize: 15),
                   decoration: InputDecoration(
                     hintText: l.collectionNameHint,
                     hintStyle: TextStyle(color: cs.onSurface.withValues(alpha: 0.4)),
@@ -180,7 +180,7 @@ class _CollectionPickerSheetState extends State<CollectionPickerSheet> {
           height: 44,
           decoration: BoxDecoration(
             color: cs.onSurface.withValues(alpha: enabled ? 0.06 : 0.03),
-            borderRadius: BorderRadius.circular(14),
+            borderRadius: BorderRadius.circular(12),
             border: Border.all(color: cs.onSurface.withValues(alpha: 0.1)),
           ),
           child: Row(mainAxisAlignment: MainAxisAlignment.center, children: [

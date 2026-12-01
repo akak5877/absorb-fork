@@ -257,7 +257,7 @@ class _AdminSessionsScreenState extends State<AdminSessionsScreen> {
                           style: tt.bodyMedium?.copyWith(
                               color: cs.onSurface,
                               fontWeight: FontWeight.w600,
-                              fontSize: 14)),
+                              fontSize: 15)),
                       if (username != null && username.isNotEmpty) ...[
                         const SizedBox(height: 2),
                         Row(children: [
@@ -268,7 +268,7 @@ class _AdminSessionsScreenState extends State<AdminSessionsScreen> {
                           Text(username,
                               style: TextStyle(
                                   color: cs.onSurface.withValues(alpha: 0.6),
-                                  fontSize: 12)),
+                                  fontSize: 13)),
                         ]),
                       ],
                     ]),
@@ -285,7 +285,7 @@ class _AdminSessionsScreenState extends State<AdminSessionsScreen> {
                   Text(_relativeDate(updatedAt, l),
                       style: TextStyle(
                           color: cs.onSurface.withValues(alpha: 0.5),
-                          fontSize: 11)),
+                          fontSize: 12)),
                 ],
               ]),
             ]),

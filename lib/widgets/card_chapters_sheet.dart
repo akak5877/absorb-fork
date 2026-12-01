@@ -254,7 +254,7 @@ class _ChaptersBodyState extends State<_ChaptersBody> {
                             color: isCurrent
                                 ? accent.withValues(alpha: 0.7)
                                 : cs.onSurface.withValues(alpha: 0.24),
-                            fontSize: 10,
+                            fontSize: 11,
                             fontWeight: FontWeight.w600)),
                     const SizedBox(width: 8),
                     Text(fmtDur((end - start) / widget.displaySpeed),

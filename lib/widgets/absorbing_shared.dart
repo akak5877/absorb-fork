@@ -261,7 +261,7 @@ class _DownloadWideButtonState extends State<DownloadWideButton> {
         clipBehavior: Clip.antiAlias,
         decoration: BoxDecoration(
           color: downloaded ? dlGreen.withValues(alpha: 0.06) : Theme.of(context).colorScheme.onSurface.withValues(alpha: 0.06),
-          borderRadius: BorderRadius.circular(14),
+          borderRadius: BorderRadius.circular(12),
           border: Border.all(color: downloaded ? dlGreen.withValues(alpha: 0.15) : Theme.of(context).colorScheme.onSurface.withValues(alpha: 0.08)),
         ),
         child: Stack(children: [
@@ -280,7 +280,7 @@ class _DownloadWideButtonState extends State<DownloadWideButton> {
             children: [
               Icon(icon, size: 16, color: color),
               const SizedBox(width: 8),
-              Text(label, style: TextStyle(color: color, fontSize: 12, fontWeight: FontWeight.w500)),
+              Text(label, style: TextStyle(color: color, fontSize: 13, fontWeight: FontWeight.w500)),
             ],
           )),
         ]),

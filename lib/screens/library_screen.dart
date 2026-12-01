@@ -18,6 +18,7 @@ import '../services/audio_player_service.dart';
 import '../widgets/absorb_page_header.dart';
 import '../widgets/library_picker_sheet.dart';
 import '../widgets/library_search_results.dart';
+import '../widgets/shimmer.dart';
 import '../widgets/podcast_episode_feed.dart';
 import '../main.dart' show flatNotifier, gradientIntensityNotifier;
 import '../widgets/library_sort_filter_sheet.dart';
@@ -3123,7 +3124,7 @@ class LibraryScreenState extends State<LibraryScreen>
                               ),
                               decoration: BoxDecoration(
                                 color: cs.onSurface.withValues(alpha: 0.06),
-                                borderRadius: BorderRadius.circular(20),
+                                borderRadius: BorderRadius.circular(16),
                                 border: Border.all(
                                   color: cs.onSurface.withValues(alpha: 0.08),
                                 ),
@@ -3290,7 +3291,7 @@ class LibraryScreenState extends State<LibraryScreen>
                     color: active
                         ? cs.primary.withValues(alpha: 0.15)
                         : Colors.transparent,
-                    borderRadius: BorderRadius.circular(20),
+                    borderRadius: BorderRadius.circular(16),
                   ),
                   child: Row(
                     mainAxisSize: MainAxisSize.min,
@@ -3377,7 +3378,7 @@ class LibraryScreenState extends State<LibraryScreen>
                           color: active
                               ? cs.primary.withValues(alpha: 0.15)
                               : Colors.transparent,
-                          borderRadius: BorderRadius.circular(20),
+                          borderRadius: BorderRadius.circular(16),
                         ),
                         child: Row(
                           mainAxisSize: MainAxisSize.min,
@@ -3506,7 +3507,7 @@ class LibraryScreenState extends State<LibraryScreen>
                 ),
                 decoration: BoxDecoration(
                   color: cs.tertiary.withValues(alpha: 0.12),
-                  borderRadius: BorderRadius.circular(20),
+                  borderRadius: BorderRadius.circular(16),
                 ),
                 child: Row(
                   mainAxisSize: MainAxisSize.min,
@@ -3520,7 +3521,7 @@ class LibraryScreenState extends State<LibraryScreen>
                     Text(
                       _filterLabelOf(l),
                       style: TextStyle(
-                        fontSize: 12,
+                        fontSize: 13,
                         fontWeight: FontWeight.w600,
                         color: cs.tertiary,
                       ),
@@ -3544,7 +3545,7 @@ class LibraryScreenState extends State<LibraryScreen>
                 ),
                 decoration: BoxDecoration(
                   color: cs.tertiary.withValues(alpha: 0.12),
-                  borderRadius: BorderRadius.circular(20),
+                  borderRadius: BorderRadius.circular(16),
                 ),
                 child: Row(
                   mainAxisSize: MainAxisSize.min,
@@ -3558,7 +3559,7 @@ class LibraryScreenState extends State<LibraryScreen>
                     Text(
                       _seriesFilterLabelOf(l),
                       style: TextStyle(
-                        fontSize: 12,
+                        fontSize: 13,
                         fontWeight: FontWeight.w600,
                         color: cs.tertiary,
                       ),
@@ -4000,9 +4001,11 @@ class LibraryScreenState extends State<LibraryScreen>
         physics: const AlwaysScrollableScrollPhysics(),
         slivers: [
           injector,
-          const SliverFillRemaining(
-            hasScrollBody: false,
-            child: Center(child: CircularProgressIndicator()),
+          const SliverToBoxAdapter(
+            child: Padding(
+              padding: EdgeInsets.only(top: 8),
+              child: ShimmerSearchList(),
+            ),
           ),
         ],
       );
@@ -4310,7 +4313,7 @@ class LibraryScreenState extends State<LibraryScreen>
         Material(
           color: Colors.transparent,
           child: InkWell(
-            borderRadius: BorderRadius.circular(10),
+            borderRadius: BorderRadius.circular(8),
             onTap: showPodcastLookup
                 ? _openPodcastLookup
                 : _bookRequestsOn

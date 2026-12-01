@@ -1153,7 +1153,7 @@ class _RequestDetailSheet extends StatelessWidget {
           const SizedBox(height: 12),
           Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
             ClipRRect(
-              borderRadius: BorderRadius.circular(10),
+              borderRadius: BorderRadius.circular(8),
               child: SizedBox(
                 width: 88,
                 height: 88,
@@ -1238,7 +1238,7 @@ class _RequestDetailSheet extends StatelessWidget {
               padding: const EdgeInsets.all(12),
               decoration: BoxDecoration(
                 color: cs.errorContainer.withValues(alpha: 0.5),
-                borderRadius: BorderRadius.circular(10),
+                borderRadius: BorderRadius.circular(8),
               ),
               child: Text(request.errorMessage!,
                   style: tt.bodySmall?.copyWith(color: cs.onErrorContainer)),

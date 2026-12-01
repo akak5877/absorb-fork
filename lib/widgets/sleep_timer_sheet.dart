@@ -229,7 +229,7 @@ class _SleepTimerSheetState extends State<SleepTimerSheet> {
       // Quick add buttons (not applicable to "end of episode")
       if (!isEpisode) ...[
         Text(l.addMoreTime,
-            style: TextStyle(color: cs.onSurfaceVariant, fontSize: 12)),
+            style: TextStyle(color: cs.onSurfaceVariant, fontSize: 13)),
         const SizedBox(height: 10),
         if (isTime)
           Wrap(
@@ -363,7 +363,7 @@ class _SleepTimerSheetState extends State<SleepTimerSheet> {
                       style: TextStyle(
                         color:
                             secondsUntil > 0 ? cs.onSurfaceVariant : cs.error,
-                        fontSize: 12,
+                        fontSize: 13,
                       ),
                     ),
                   ],
@@ -389,7 +389,7 @@ class _SleepTimerSheetState extends State<SleepTimerSheet> {
           selected: {_useChapterEnd},
           style: const ButtonStyle(
             visualDensity: VisualDensity.compact,
-            textStyle: WidgetStatePropertyAll(TextStyle(fontSize: 12)),
+            textStyle: WidgetStatePropertyAll(TextStyle(fontSize: 13)),
           ),
           onSelectionChanged: (v) => setState(() => _useChapterEnd = v.first),
         ),
@@ -400,7 +400,7 @@ class _SleepTimerSheetState extends State<SleepTimerSheet> {
       // Estimated end time
       if (!isPast) ...[
         Text(l.sleepTimerSheetSpecificEndsAt,
-            style: TextStyle(color: cs.onSurfaceVariant, fontSize: 12)),
+            style: TextStyle(color: cs.onSurfaceVariant, fontSize: 13)),
         const SizedBox(height: 4),
         Text(_formatWallClock(endTime),
             style: TextStyle(
@@ -411,7 +411,7 @@ class _SleepTimerSheetState extends State<SleepTimerSheet> {
         const SizedBox(height: 4),
         Text(
             l.sleepTimerSheetSpecificCountdown(_formatCountdown(Duration(seconds: realSecondsUntil.round()))),
-            style: TextStyle(color: cs.onSurfaceVariant, fontSize: 12)),
+            style: TextStyle(color: cs.onSurfaceVariant, fontSize: 13)),
       ] else
         Text(l.sleepTimerSheetSpecificAlreadyPassed,
             style: TextStyle(color: cs.error, fontSize: 13)),
@@ -440,7 +440,7 @@ class _SleepTimerSheetState extends State<SleepTimerSheet> {
                   },
             child: Text(
               isPast ? l.sleepTimerSheetSpecificStartButtonPassed : l.sleepTimerSheetSpecificStartButton,
-              style: const TextStyle(fontWeight: FontWeight.w600, fontSize: 14),
+              style: const TextStyle(fontWeight: FontWeight.w600, fontSize: 15),
             ),
           )),
     ]);
@@ -475,7 +475,7 @@ class _SleepTimerSheetState extends State<SleepTimerSheet> {
           decoration: BoxDecoration(
             color:
                 selected ? accent.withValues(alpha: 0.2) : Colors.transparent,
-            borderRadius: BorderRadius.circular(10),
+            borderRadius: BorderRadius.circular(8),
           ),
           child: Row(mainAxisAlignment: MainAxisAlignment.center, children: [
             Icon(icon,
@@ -484,7 +484,7 @@ class _SleepTimerSheetState extends State<SleepTimerSheet> {
             Text(label,
                 style: TextStyle(
                   color: selected ? accent : cs.onSurfaceVariant,
-                  fontSize: 12,
+                  fontSize: 13,
                   fontWeight: selected ? FontWeight.w600 : FontWeight.w400,
                 )),
           ]),
@@ -526,10 +526,10 @@ class _SleepTimerSheetState extends State<SleepTimerSheet> {
             Row(mainAxisAlignment: MainAxisAlignment.spaceBetween, children: [
           Text(l.sleepTimerSheetMinShort(1),
               style: TextStyle(
-                  color: cs.onSurface.withValues(alpha: 0.3), fontSize: 11)),
+                  color: cs.onSurface.withValues(alpha: 0.3), fontSize: 12)),
           Text(l.sleepTimerSheetMinShort(120),
               style: TextStyle(
-                  color: cs.onSurface.withValues(alpha: 0.3), fontSize: 11)),
+                  color: cs.onSurface.withValues(alpha: 0.3), fontSize: 12)),
         ]),
       ),
       const SizedBox(height: 12),
@@ -564,7 +564,7 @@ class _SleepTimerSheetState extends State<SleepTimerSheet> {
             },
             child: Text(l.startMinTimer(_customMinutes.round()),
                 style:
-                    const TextStyle(fontWeight: FontWeight.w600, fontSize: 14)),
+                    const TextStyle(fontWeight: FontWeight.w600, fontSize: 15)),
           )),
     ]);
   }
@@ -627,7 +627,7 @@ class _SleepTimerSheetState extends State<SleepTimerSheet> {
             },
             child: Text(l.sleepTimerSheetStartChapterSleep(_customChapters),
                 style:
-                    const TextStyle(fontWeight: FontWeight.w600, fontSize: 14)),
+                    const TextStyle(fontWeight: FontWeight.w600, fontSize: 15)),
           )),
     ]);
   }
@@ -655,7 +655,7 @@ class _SleepTimerSheetState extends State<SleepTimerSheet> {
             },
             child: Text(l.sleepTimerSheetEpisodeSleepStart,
                 style:
-                    const TextStyle(fontWeight: FontWeight.w600, fontSize: 14)),
+                    const TextStyle(fontWeight: FontWeight.w600, fontSize: 15)),
           )),
     ]);
   }
@@ -730,10 +730,10 @@ class _SleepTimerSheetState extends State<SleepTimerSheet> {
             Row(mainAxisAlignment: MainAxisAlignment.spaceBetween, children: [
           Text(l.off,
               style: TextStyle(
-                  color: cs.onSurface.withValues(alpha: 0.3), fontSize: 11)),
+                  color: cs.onSurface.withValues(alpha: 0.3), fontSize: 12)),
           Text(l.sleepTimerSheetMinShort(120),
               style: TextStyle(
-                  color: cs.onSurface.withValues(alpha: 0.3), fontSize: 11)),
+                  color: cs.onSurface.withValues(alpha: 0.3), fontSize: 12)),
         ]),
       ),
       if (isEnabled)
@@ -743,7 +743,7 @@ class _SleepTimerSheetState extends State<SleepTimerSheet> {
             l.sleepRewindUndoNote(
                 SleepTimerService.sleepRewindUndoWindow.inMinutes),
             style: TextStyle(
-                color: cs.onSurface.withValues(alpha: 0.45), fontSize: 11),
+                color: cs.onSurface.withValues(alpha: 0.45), fontSize: 12),
           ),
         ),
     ]);
@@ -780,7 +780,7 @@ class _SleepTimerSheetState extends State<SleepTimerSheet> {
                   fontWeight: FontWeight.w500)),
           Text(subtitle,
               style: TextStyle(
-                  color: cs.onSurface.withValues(alpha: 0.3), fontSize: 11)),
+                  color: cs.onSurface.withValues(alpha: 0.3), fontSize: 12)),
         ])),
       ]),
       const SizedBox(height: 10),
@@ -796,7 +796,7 @@ class _SleepTimerSheetState extends State<SleepTimerSheet> {
           selected: {_shakeMode},
           style: ButtonStyle(
             visualDensity: VisualDensity.compact,
-            textStyle: WidgetStatePropertyAll(TextStyle(fontSize: 12)),
+            textStyle: WidgetStatePropertyAll(TextStyle(fontSize: 13)),
           ),
           onSelectionChanged: (v) {
             setState(() => _shakeMode = v.first);
@@ -815,12 +815,12 @@ class _SleepTimerSheetState extends State<SleepTimerSheet> {
               mainAxisAlignment: MainAxisAlignment.spaceBetween,
               children: [
                 Text(l.shakeAdds,
-                    style: TextStyle(color: cs.onSurfaceVariant, fontSize: 12)),
+                    style: TextStyle(color: cs.onSurfaceVariant, fontSize: 13)),
                 Text(l.minutesValue(_shakeAddMinutes),
                     style: TextStyle(
                         fontWeight: FontWeight.w600,
                         color: accent,
-                        fontSize: 12)),
+                        fontSize: 13)),
               ],
             ),
             SliderTheme(
@@ -885,7 +885,7 @@ class _SleepTimerSheetState extends State<SleepTimerSheet> {
             color: active
                 ? accent.withValues(alpha: 0.2)
                 : cs.onSurface.withValues(alpha: 0.06),
-            borderRadius: BorderRadius.circular(20),
+            borderRadius: BorderRadius.circular(16),
             border: Border.all(
                 color: active
                     ? accent.withValues(alpha: 0.4)

@@ -323,7 +323,7 @@ class _PresetThumb extends StatelessWidget {
       height: 60,
       decoration: BoxDecoration(
         border: Border.all(color: selected ? cs.primary : cs.outlineVariant, width: selected ? 2.5 : 1),
-        borderRadius: BorderRadius.circular(6),
+        borderRadius: BorderRadius.circular(8),
       ),
       clipBehavior: Clip.antiAlias,
       child: CustomPaint(painter: _ThumbPainter(zones)),

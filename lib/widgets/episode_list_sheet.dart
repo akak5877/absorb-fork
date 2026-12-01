@@ -948,7 +948,7 @@ class _EpisodeListSheetState extends State<EpisodeListSheet> {
                         });
                       },
                       child: Text(l.selectAll,
-                        style: TextStyle(fontSize: 12, color: cs.primary, fontWeight: FontWeight.w500)),
+                        style: TextStyle(fontSize: 13, color: cs.primary, fontWeight: FontWeight.w500)),
                     ),
                   ] else ...[
                     Text(l.episodes, style: tt.titleSmall?.copyWith(color: cs.onSurfaceVariant, fontWeight: FontWeight.w600)),
@@ -969,7 +969,7 @@ class _EpisodeListSheetState extends State<EpisodeListSheet> {
                         mainAxisSize: MainAxisSize.min,
                         children: [
                           Text(_sortLabel(l),
-                            style: TextStyle(fontSize: 11, color: cs.onSurfaceVariant.withValues(alpha: 0.6))),
+                            style: TextStyle(fontSize: 12, color: cs.onSurfaceVariant.withValues(alpha: 0.6))),
                           const SizedBox(width: 2),
                           Icon(_sortAscending ? Icons.arrow_upward_rounded : Icons.arrow_downward_rounded,
                             size: 14, color: cs.onSurfaceVariant.withValues(alpha: 0.6)),
@@ -1125,11 +1125,11 @@ class _EpisodeListSheetState extends State<EpisodeListSheet> {
       padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 5),
       decoration: BoxDecoration(
         color: highlight ? cs.primary.withValues(alpha: 0.15) : cs.onSurface.withValues(alpha: 0.06),
-        borderRadius: BorderRadius.circular(20),
+        borderRadius: BorderRadius.circular(16),
         border: Border.all(color: highlight ? cs.primary.withValues(alpha: 0.3) : cs.onSurface.withValues(alpha: 0.08))),
       child: Row(mainAxisSize: MainAxisSize.min, children: [
         Icon(icon, size: 12, color: highlight ? cs.primary : cs.onSurfaceVariant), const SizedBox(width: 4),
         Flexible(child: Text(text, overflow: TextOverflow.ellipsis, maxLines: 1,
-          style: TextStyle(color: highlight ? cs.primary : cs.onSurfaceVariant, fontSize: 11)))]));
+          style: TextStyle(color: highlight ? cs.primary : cs.onSurfaceVariant, fontSize: 12)))]));
   }
 }

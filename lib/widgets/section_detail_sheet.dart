@@ -170,11 +170,11 @@ class _SectionDetailSheetState extends State<SectionDetailSheet> {
             elevation: 0,
             color: cs.surfaceContainerHigh,
             shape: RoundedRectangleBorder(
-                borderRadius: BorderRadius.circular(14)),
+                borderRadius: BorderRadius.circular(12)),
             clipBehavior: Clip.antiAlias,
             child: InkWell(
               onTap: () => _openEntityDetail(context, item),
-              borderRadius: BorderRadius.circular(14),
+              borderRadius: BorderRadius.circular(12),
               child: SizedBox(
                 height: 112,
                 child: Row(children: [
@@ -290,7 +290,7 @@ class _SectionDetailSheetState extends State<SectionDetailSheet> {
               AspectRatio(
                 aspectRatio: widget.coverAspectRatio,
                 child: ClipRRect(
-                  borderRadius: BorderRadius.circular(10),
+                  borderRadius: BorderRadius.circular(8),
                   child: Stack(children: [
                     Positioned.fill(child: _cover(coverUrl, lib, cs)),
                     if (isExplicit) _explicitBadge(l),
@@ -315,7 +315,7 @@ class _SectionDetailSheetState extends State<SectionDetailSheet> {
                     maxLines: 1,
                     overflow: TextOverflow.ellipsis,
                     style: tt.labelSmall?.copyWith(
-                        fontSize: 10, color: cs.onSurfaceVariant)),
+                        fontSize: 11, color: cs.onSurfaceVariant)),
             ],
           ),
         );
@@ -355,7 +355,7 @@ class _SectionDetailSheetState extends State<SectionDetailSheet> {
           child: Text(l.bookCardExplicitBadge,
               style: const TextStyle(
                   color: Colors.white,
-                  fontSize: 9,
+                  fontSize: 11,
                   fontWeight: FontWeight.w800)),
         ),
       );

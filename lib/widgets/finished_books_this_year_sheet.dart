@@ -240,7 +240,7 @@ class _FinishedBooksThisYearSheetState
             elevation: 0,
             color: cs.surfaceContainerHigh,
             shape: RoundedRectangleBorder(
-                borderRadius: BorderRadius.circular(14)),
+                borderRadius: BorderRadius.circular(12)),
             clipBehavior: Clip.antiAlias,
             child: InkWell(
               onTap: () => showBookDetailSheet(context, itemId),
@@ -248,7 +248,7 @@ class _FinishedBooksThisYearSheetState
                   ? _confirmRestore(itemId, title)
                   : _confirmRemove(itemId, title,
                       finishedAt is num ? finishedAt.toInt() : null),
-              borderRadius: BorderRadius.circular(14),
+              borderRadius: BorderRadius.circular(12),
               child: SizedBox(
                 height: 128,
                 child: Row(children: [
@@ -338,7 +338,7 @@ class _FinishedBooksThisYearSheetState
               AspectRatio(
                 aspectRatio: 1.0,
                 child: ClipRRect(
-                  borderRadius: BorderRadius.circular(10),
+                  borderRadius: BorderRadius.circular(8),
                   child: Stack(children: [
                     Positioned.fill(child: _cover(coverUrl, lib, cs)),
                     _finishedBadge(isDownloaded),
@@ -356,7 +356,7 @@ class _FinishedBooksThisYearSheetState
                     maxLines: 1,
                     overflow: TextOverflow.ellipsis,
                     style: tt.labelSmall
-                        ?.copyWith(fontSize: 10, color: cs.onSurfaceVariant)),
+                        ?.copyWith(fontSize: 11, color: cs.onSurfaceVariant)),
               if (finishedAt is num)
                 Padding(
                   padding: const EdgeInsets.only(top: 2),
@@ -403,7 +403,7 @@ class _FinishedBooksThisYearSheetState
               maxLines: 1,
               overflow: TextOverflow.ellipsis,
               style: tt.labelSmall?.copyWith(
-                  fontSize: 10,
+                  fontSize: 11,
                   color: cs.onSurfaceVariant.withValues(alpha: 0.85))),
         ),
       ],

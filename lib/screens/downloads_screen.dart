@@ -571,7 +571,7 @@ class _DownloadCard extends StatelessWidget {
           elevation: 0,
           color: cs.surfaceContainerHigh,
           shape:
-              RoundedRectangleBorder(borderRadius: BorderRadius.circular(14)),
+              RoundedRectangleBorder(borderRadius: BorderRadius.circular(12)),
           child: Padding(
             padding: const EdgeInsets.all(12),
             child: Row(
@@ -730,7 +730,7 @@ class _ActiveDownloadCard extends StatelessWidget {
       child: Card(
         elevation: 0,
         color: cs.surfaceContainerHigh,
-        shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(14)),
+        shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12)),
         child: Padding(
           padding: const EdgeInsets.all(12),
           child: Row(

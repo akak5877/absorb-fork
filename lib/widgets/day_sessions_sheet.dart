@@ -229,7 +229,7 @@ class _DaySessionsSheetState extends State<DaySessionsSheet> {
                       alpha: 0.45,
                     ),
                     border: OutlineInputBorder(
-                      borderRadius: BorderRadius.circular(14),
+                      borderRadius: BorderRadius.circular(12),
                       borderSide: BorderSide.none,
                     ),
                   ),

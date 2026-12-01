@@ -292,7 +292,7 @@ class _BookOrbitMatchViewState extends State<BookOrbitMatchView> with AutomaticK
             padding: const EdgeInsets.only(right: 5),
             child: SizedBox(width: 10, height: 10, child: CircularProgressIndicator(strokeWidth: 1.5, color: color)),
           ),
-        Text(text, style: TextStyle(fontSize: 11, fontWeight: FontWeight.w600, color: color)),
+        Text(text, style: TextStyle(fontSize: 12, fontWeight: FontWeight.w600, color: color)),
       ]),
     );
   }
@@ -314,9 +314,9 @@ class _BookOrbitMatchViewState extends State<BookOrbitMatchView> with AutomaticK
       color: cs.surfaceContainerHigh,
       child: Icon(Icons.image_not_supported_outlined, size: width * 0.4, color: cs.onSurfaceVariant),
     );
-    if (url.isEmpty) return ClipRRect(borderRadius: BorderRadius.circular(6), child: box);
+    if (url.isEmpty) return ClipRRect(borderRadius: BorderRadius.circular(8), child: box);
     return ClipRRect(
-      borderRadius: BorderRadius.circular(6),
+      borderRadius: BorderRadius.circular(8),
       child: CachedNetworkImage(
         imageUrl: url,
         // Results point at the sources' own servers, which must not get the
@@ -384,8 +384,8 @@ class _BookOrbitMatchViewState extends State<BookOrbitMatchView> with AutomaticK
 
   Widget _tag(String text, Color color) => Container(
         padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 2),
-        decoration: BoxDecoration(color: color.withValues(alpha: 0.12), borderRadius: BorderRadius.circular(6)),
-        child: Text(text, style: TextStyle(fontSize: 10.5, fontWeight: FontWeight.w600, color: color)),
+        decoration: BoxDecoration(color: color.withValues(alpha: 0.12), borderRadius: BorderRadius.circular(8)),
+        child: Text(text, style: TextStyle(fontSize: 11, fontWeight: FontWeight.w600, color: color)),
       );
 
   // Compare

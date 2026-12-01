@@ -258,7 +258,7 @@ class _AdminStatsScreenState extends State<AdminStatsScreen> {
               maxLines: 1, overflow: TextOverflow.ellipsis),
           const SizedBox(height: 2),
           Text(label, textAlign: TextAlign.center,
-              style: tt.labelSmall?.copyWith(color: cs.onSurfaceVariant.withValues(alpha: 0.6), fontSize: 10)),
+              style: tt.labelSmall?.copyWith(color: cs.onSurfaceVariant.withValues(alpha: 0.6), fontSize: 11)),
         ]),
       );
 }

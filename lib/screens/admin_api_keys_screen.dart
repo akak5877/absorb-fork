@@ -105,7 +105,7 @@ class _AdminApiKeysScreenState extends State<AdminApiKeysScreen> {
         child: Row(children: [
           Container(
             width: 38, height: 38,
-            decoration: BoxDecoration(color: statusColor.withValues(alpha: 0.12), borderRadius: BorderRadius.circular(10)),
+            decoration: BoxDecoration(color: statusColor.withValues(alpha: 0.12), borderRadius: BorderRadius.circular(8)),
             child: Icon(Icons.vpn_key_rounded, size: 18, color: statusColor.withValues(alpha: 0.9)),
           ),
           const SizedBox(width: 12),
@@ -116,18 +116,18 @@ class _AdminApiKeysScreenState extends State<AdminApiKeysScreen> {
               Container(
                 padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 1),
                 decoration: BoxDecoration(color: statusColor.withValues(alpha: 0.12), borderRadius: BorderRadius.circular(4)),
-                child: Text(statusLabel, style: tt.labelSmall?.copyWith(color: statusColor, fontSize: 9, fontWeight: FontWeight.w600)),
+                child: Text(statusLabel, style: tt.labelSmall?.copyWith(color: statusColor, fontSize: 11, fontWeight: FontWeight.w600)),
               ),
             ]),
             const SizedBox(height: 3),
             if (owner.isNotEmpty)
               Text(
                 owner,
-                style: tt.labelSmall?.copyWith(color: cs.onSurface.withValues(alpha: 0.4), fontSize: 11),
+                style: tt.labelSmall?.copyWith(color: cs.onSurface.withValues(alpha: 0.4), fontSize: 12),
                 maxLines: 1, overflow: TextOverflow.ellipsis,
               ),
             const SizedBox(height: 1),
-            Text(expiryStr, style: tt.labelSmall?.copyWith(color: cs.onSurface.withValues(alpha: 0.28), fontSize: 10)),
+            Text(expiryStr, style: tt.labelSmall?.copyWith(color: cs.onSurface.withValues(alpha: 0.28), fontSize: 11)),
           ])),
           PopupMenuButton<String>(
             icon: Icon(Icons.more_vert_rounded, size: 20, color: cs.onSurface.withValues(alpha: 0.4)),
@@ -259,7 +259,7 @@ class _ApiKeyEditorSheetState extends State<_ApiKeyEditorSheet> {
                   padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 8),
                   decoration: BoxDecoration(
                     color: on ? cs.primary.withValues(alpha: 0.15) : cs.onSurface.withValues(alpha: 0.03),
-                    borderRadius: BorderRadius.circular(20),
+                    borderRadius: BorderRadius.circular(16),
                     border: Border.all(color: on ? cs.primary.withValues(alpha: 0.4) : cs.onSurface.withValues(alpha: 0.06))),
                   child: Text(uname, style: tt.labelMedium?.copyWith(
                     color: on ? cs.primary : cs.onSurfaceVariant.withValues(alpha: 0.7), fontWeight: on ? FontWeight.w700 : FontWeight.w500)),
@@ -276,7 +276,7 @@ class _ApiKeyEditorSheetState extends State<_ApiKeyEditorSheet> {
                   padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 8),
                   decoration: BoxDecoration(
                     color: on ? cs.primary.withValues(alpha: 0.15) : cs.onSurface.withValues(alpha: 0.03),
-                    borderRadius: BorderRadius.circular(20),
+                    borderRadius: BorderRadius.circular(16),
                     border: Border.all(color: on ? cs.primary.withValues(alpha: 0.4) : cs.onSurface.withValues(alpha: 0.06))),
                   child: Text(expiryLabels[i], style: tt.labelMedium?.copyWith(
                     color: on ? cs.primary : cs.onSurfaceVariant.withValues(alpha: 0.7), fontWeight: on ? FontWeight.w700 : FontWeight.w500)),
@@ -285,14 +285,14 @@ class _ApiKeyEditorSheetState extends State<_ApiKeyEditorSheet> {
             })),
             const SizedBox(height: 8),
             SwitchListTile(dense: true, contentPadding: EdgeInsets.zero,
-              title: Text(l.adminApiKeysActive, style: TextStyle(color: cs.onSurface, fontSize: 14)),
-              subtitle: Text(l.adminApiKeysActiveSub, style: TextStyle(color: cs.onSurface.withValues(alpha: 0.3), fontSize: 11)),
+              title: Text(l.adminApiKeysActive, style: TextStyle(color: cs.onSurface, fontSize: 15)),
+              subtitle: Text(l.adminApiKeysActiveSub, style: TextStyle(color: cs.onSurface.withValues(alpha: 0.3), fontSize: 12)),
               value: _isActive, onChanged: (v) => setState(() => _isActive = v)),
           ]))),
         Padding(padding: EdgeInsets.fromLTRB(20, 8, 20, MediaQuery.of(context).padding.bottom + 12),
           child: SizedBox(width: double.infinity, height: 48, child: FilledButton(
             onPressed: _saving ? null : _create,
-            style: FilledButton.styleFrom(backgroundColor: cs.primary, shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(14))),
+            style: FilledButton.styleFrom(backgroundColor: cs.primary, shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12))),
             child: _saving
               ? SizedBox(width: 20, height: 20, child: CircularProgressIndicator(strokeWidth: 2, color: cs.onPrimary))
               : Text(l.adminApiKeysCreate, style: TextStyle(fontWeight: FontWeight.w700, color: cs.onPrimary)),
@@ -359,7 +359,7 @@ class _ApiKeyCreatedSheet extends StatelessWidget {
           child: Column(crossAxisAlignment: CrossAxisAlignment.start, mainAxisSize: MainAxisSize.min, children: [
             Row(children: [
               Container(width: 38, height: 38,
-                decoration: BoxDecoration(color: const Color(0xFF4CAF50).withValues(alpha: 0.12), borderRadius: BorderRadius.circular(10)),
+                decoration: BoxDecoration(color: const Color(0xFF4CAF50).withValues(alpha: 0.12), borderRadius: BorderRadius.circular(8)),
                 child: const Icon(Icons.check_rounded, size: 20, color: Color(0xFF4CAF50))),
               const SizedBox(width: 12),
               Expanded(child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
@@ -384,7 +384,7 @@ class _ApiKeyCreatedSheet extends StatelessWidget {
               padding: const EdgeInsets.all(14),
               decoration: BoxDecoration(color: cs.onSurface.withValues(alpha: 0.04), borderRadius: BorderRadius.circular(12),
                 border: Border.all(color: cs.onSurface.withValues(alpha: 0.08))),
-              child: SelectableText(token, style: TextStyle(color: cs.onSurface, fontFamily: 'monospace', fontSize: 12, height: 1.4)),
+              child: SelectableText(token, style: TextStyle(color: cs.onSurface, fontFamily: 'monospace', fontSize: 13, height: 1.4)),
             ),
             const SizedBox(height: 16),
             Row(children: [
@@ -396,14 +396,14 @@ class _ApiKeyCreatedSheet extends StatelessWidget {
                 style: OutlinedButton.styleFrom(
                   foregroundColor: cs.primary,
                   side: BorderSide(color: cs.primary.withValues(alpha: 0.4)),
-                  shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(14))),
+                  shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12))),
                 icon: const Icon(Icons.copy_rounded, size: 18),
                 label: Text(l.adminApiKeysCopy, style: const TextStyle(fontWeight: FontWeight.w700)),
               ))),
               const SizedBox(width: 12),
               Expanded(child: SizedBox(height: 48, child: FilledButton(
                 onPressed: () => Navigator.pop(context),
-                style: FilledButton.styleFrom(backgroundColor: cs.primary, shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(14))),
+                style: FilledButton.styleFrom(backgroundColor: cs.primary, shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12))),
                 child: Text(l.adminApiKeysDone, style: TextStyle(fontWeight: FontWeight.w700, color: cs.onPrimary)),
               ))),
             ]),

@@ -60,7 +60,7 @@ final ValueNotifier<bool> flatNotifier = ValueNotifier(false);
 final ValueNotifier<String> colorSourceNotifier = ValueNotifier('dynamic');
 
 /// Fixed seed color used when [colorSourceNotifier] is 'manual'.
-final ValueNotifier<Color> manualSeedNotifier = ValueNotifier(const Color(0xFF7C6FBF));
+final ValueNotifier<Color> manualSeedNotifier = ValueNotifier(const Color(0xFFE8873A));
 
 /// Top alpha of the primary-tinted background gradient (0 = flat). Read by
 /// screens that paint the gradient so the intensity slider applies everywhere.
@@ -357,7 +357,7 @@ class AbsorbApp extends StatelessWidget {
           systemNavigationBarIconBrightness: isDark ? Brightness.light : Brightness.dark,
         ));
 
-        const defaultSeed = Color(0xFF7C6FBF); // deep muted purple
+        const defaultSeed = Color(0xFFE8873A); // brand amber, matches the launcher icon
         final seedColor = isManual
             ? manualSeedNotifier.value
             : (coverScheme?.primary ?? defaultSeed);
@@ -511,7 +511,7 @@ class AbsorbApp extends StatelessWidget {
                       : null,
                   labelTextStyle: WidgetStatePropertyAll(
                     TextStyle(
-                      fontSize: 11,
+                      fontSize: 12,
                       fontWeight: FontWeight.w500,
                       color: lightScheme.onSurfaceVariant,
                     ),
@@ -560,6 +560,11 @@ class AbsorbApp extends StatelessWidget {
                   elevation: 0,
                   shape: RoundedRectangleBorder(
                     borderRadius: BorderRadius.circular(16),
+                    // On a near-black background the container tone alone is
+                    // too close to the page; a 6% hairline restores the edge.
+                    side: BorderSide(
+                      color: Colors.white.withValues(alpha: 0.06),
+                    ),
                   ),
                 ),
                 navigationBarTheme: NavigationBarThemeData(
@@ -567,7 +572,7 @@ class AbsorbApp extends StatelessWidget {
                   indicatorColor: darkScheme.primary.withValues(alpha: 0.15),
                   labelTextStyle: WidgetStatePropertyAll(
                     TextStyle(
-                      fontSize: 11,
+                      fontSize: 12,
                       fontWeight: FontWeight.w500,
                       color: darkScheme.onSurfaceVariant,
                     ),

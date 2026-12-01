@@ -412,7 +412,7 @@ class _EpisodeDetailSheetState extends State<EpisodeDetailSheet> {
                   height: 36, width: 44,
                   decoration: BoxDecoration(
                     color: cs.onSurface.withValues(alpha: 0.06),
-                    borderRadius: BorderRadius.circular(14),
+                    borderRadius: BorderRadius.circular(12),
                     border: Border.all(color: cs.onSurface.withValues(alpha: 0.1)),
                   ),
                   child: Icon(Icons.more_horiz_rounded, size: 18, color: cs.onSurfaceVariant),
@@ -593,7 +593,7 @@ class _EpisodeDetailSheetState extends State<EpisodeDetailSheet> {
             clipBehavior: Clip.antiAlias,
             decoration: BoxDecoration(
               color: downloaded ? dlGreen.withValues(alpha: 0.06) : cs.onSurface.withValues(alpha: 0.06),
-              borderRadius: BorderRadius.circular(14),
+              borderRadius: BorderRadius.circular(12),
               border: Border.all(color: downloaded ? dlGreen.withValues(alpha: 0.15) : cs.onSurface.withValues(alpha: 0.08)),
             ),
             child: Stack(children: [
@@ -610,7 +610,7 @@ class _EpisodeDetailSheetState extends State<EpisodeDetailSheet> {
               Center(child: Row(mainAxisAlignment: MainAxisAlignment.center, children: [
                 Icon(icon, size: 16, color: color),
                 const SizedBox(width: 6),
-                Text(label, style: TextStyle(color: color, fontSize: 12, fontWeight: FontWeight.w500)),
+                Text(label, style: TextStyle(color: color, fontSize: 13, fontWeight: FontWeight.w500)),
               ])),
             ]),
           ),
@@ -626,7 +626,7 @@ class _EpisodeDetailSheetState extends State<EpisodeDetailSheet> {
         height: 36,
         decoration: BoxDecoration(
           color: isFinished ? Colors.green.withValues(alpha: 0.06) : cs.onSurface.withValues(alpha: 0.06),
-          borderRadius: BorderRadius.circular(14),
+          borderRadius: BorderRadius.circular(12),
           border: Border.all(color: isFinished ? Colors.green.withValues(alpha: 0.15) : cs.onSurface.withValues(alpha: 0.08)),
         ),
         child: Row(mainAxisAlignment: MainAxisAlignment.center, children: [
@@ -641,7 +641,7 @@ class _EpisodeDetailSheetState extends State<EpisodeDetailSheet> {
             maxLines: 1, overflow: TextOverflow.ellipsis,
             style: TextStyle(
               color: isFinished ? Colors.green : cs.onSurfaceVariant,
-              fontSize: 12, fontWeight: FontWeight.w500,
+              fontSize: 13, fontWeight: FontWeight.w500,
             ),
           )),
         ]),
@@ -829,11 +829,11 @@ class _EpisodeDetailSheetState extends State<EpisodeDetailSheet> {
     return Container(
       constraints: const BoxConstraints(maxWidth: 200),
       padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 5),
-      decoration: BoxDecoration(color: cs.onSurface.withValues(alpha: 0.06), borderRadius: BorderRadius.circular(20),
+      decoration: BoxDecoration(color: cs.onSurface.withValues(alpha: 0.06), borderRadius: BorderRadius.circular(16),
         border: Border.all(color: cs.onSurface.withValues(alpha: 0.08))),
       child: Row(mainAxisSize: MainAxisSize.min, children: [
         Icon(icon, size: 12, color: cs.onSurfaceVariant), const SizedBox(width: 4),
         Flexible(child: Text(text, overflow: TextOverflow.ellipsis, maxLines: 1,
-          style: TextStyle(color: cs.onSurfaceVariant, fontSize: 11)))]));
+          style: TextStyle(color: cs.onSurfaceVariant, fontSize: 12)))]));
   }
 }

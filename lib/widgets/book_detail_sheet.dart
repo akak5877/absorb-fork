@@ -138,7 +138,7 @@ class BookDetailInfoChip extends StatelessWidget {
         color: onTap != null
             ? cs.tertiary.withValues(alpha: 0.10)
             : cs.onSurface.withValues(alpha: 0.06),
-        borderRadius: BorderRadius.circular(20),
+        borderRadius: BorderRadius.circular(16),
         border: Border.all(
           color: onTap != null
               ? cs.tertiary.withValues(alpha: 0.30)
@@ -163,7 +163,7 @@ class BookDetailInfoChip extends StatelessWidget {
               maxLines: 1,
               style: TextStyle(
                 color: onTap != null ? cs.tertiary : cs.onSurfaceVariant,
-                fontSize: 11,
+                fontSize: 12,
               ),
             ),
           ),
@@ -971,7 +971,7 @@ class _BookDetailSheetContentState extends State<_BookDetailSheetContent> {
                   padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 7),
                   decoration: BoxDecoration(
                     color: accent.withValues(alpha: 0.10),
-                    borderRadius: BorderRadius.circular(20),
+                    borderRadius: BorderRadius.circular(16),
                     border: Border.all(color: accent.withValues(alpha: 0.18)),
                   ),
                   child: Row(mainAxisSize: MainAxisSize.min, children: [
@@ -980,7 +980,7 @@ class _BookDetailSheetContentState extends State<_BookDetailSheetContent> {
                     Text(
                       '${s['name'] as String? ?? ''}'
                       '${(s['sequence'] as String? ?? '').isNotEmpty ? ' #${s['sequence']}' : ''}',
-                      style: TextStyle(fontSize: 12, fontWeight: FontWeight.w600, color: accent),
+                      style: TextStyle(fontSize: 13, fontWeight: FontWeight.w600, color: accent),
                     ),
                     const SizedBox(width: 2),
                     Icon(Icons.chevron_right_rounded, size: 16, color: accent.withValues(alpha: 0.6)),
@@ -1002,21 +1002,21 @@ class _BookDetailSheetContentState extends State<_BookDetailSheetContent> {
               padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 5),
               decoration: BoxDecoration(
                 color: cs.onSurface.withValues(alpha: 0.06),
-                borderRadius: BorderRadius.circular(20),
+                borderRadius: BorderRadius.circular(16),
                 border: Border.all(color: cs.onSurface.withValues(alpha: 0.08)),
               ),
               child: Row(mainAxisSize: MainAxisSize.min, children: [
                 ..._buildStars((_rating!['rating'] as num).toDouble(), accent),
                 const SizedBox(width: 6),
                 Text((_rating!['rating'] as num).toStringAsFixed(1),
-                  style: TextStyle(fontSize: 11, fontWeight: FontWeight.w600, color: cs.onSurfaceVariant)),
+                  style: TextStyle(fontSize: 12, fontWeight: FontWeight.w600, color: cs.onSurfaceVariant)),
                 if (((_rating!['count'] as num?) ?? 0) > 0) ...[
                   const SizedBox(width: 3),
                   Text('(${_formatRatingCount((_rating!['count'] as num).toInt(), l.localeName)})',
-                    style: TextStyle(fontSize: 11, color: cs.onSurfaceVariant)),
+                    style: TextStyle(fontSize: 12, color: cs.onSurfaceVariant)),
                 ],
                 const SizedBox(width: 4),
-                Text(l.onAudible, style: TextStyle(fontSize: 11, color: cs.onSurfaceVariant)),
+                Text(l.onAudible, style: TextStyle(fontSize: 12, color: cs.onSurfaceVariant)),
               ]),
             ),
           ),
@@ -1239,7 +1239,7 @@ class _BookDetailSheetContentState extends State<_BookDetailSheetContent> {
                 ? Padding(
                     padding: const EdgeInsets.only(top: 6),
                     child: InkWell(
-                      borderRadius: BorderRadius.circular(10),
+                      borderRadius: BorderRadius.circular(8),
                       onTap: () => ReadListenSync.instance.syncNow(widget.itemId),
                       child: Padding(
                         padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 4),
@@ -1293,7 +1293,7 @@ class _BookDetailSheetContentState extends State<_BookDetailSheetContent> {
             height: 40,
             child: Material(
               color: accent.withValues(alpha: 0.14),
-              borderRadius: BorderRadius.circular(14),
+              borderRadius: BorderRadius.circular(12),
               clipBehavior: Clip.antiAlias,
               child: InkWell(
                 onTap: () => _openEbookReader(context, auth, ebookFile, title),
@@ -1351,7 +1351,7 @@ class _BookDetailSheetContentState extends State<_BookDetailSheetContent> {
               child: Material(
                 color: Colors.transparent,
                 shape: RoundedRectangleBorder(
-                  borderRadius: BorderRadius.circular(14),
+                  borderRadius: BorderRadius.circular(12),
                   side: BorderSide(color: accent.withValues(alpha: 0.3)),
                 ),
                 clipBehavior: Clip.antiAlias,
@@ -1387,7 +1387,7 @@ class _BookDetailSheetContentState extends State<_BookDetailSheetContent> {
             height: 36,
             decoration: BoxDecoration(
               color: isFinished ? Colors.green.withValues(alpha: 0.06) : cs.onSurface.withValues(alpha: 0.06),
-              borderRadius: BorderRadius.circular(14),
+              borderRadius: BorderRadius.circular(12),
               border: Border.all(color: isFinished ? Colors.green.withValues(alpha: 0.15) : cs.onSurface.withValues(alpha: 0.08)),
             ),
             child: Row(mainAxisAlignment: MainAxisAlignment.center, children: [
@@ -1401,7 +1401,7 @@ class _BookDetailSheetContentState extends State<_BookDetailSheetContent> {
                 isFinished ? Wording.of(context).fullyAbsorbed : Wording.of(context).fullyAbsorbAction,
                 style: TextStyle(
                   color: isFinished ? Colors.green : cs.onSurfaceVariant,
-                  fontSize: 12, fontWeight: FontWeight.w500,
+                  fontSize: 13, fontWeight: FontWeight.w500,
                 ),
               ),
             ]),
@@ -1430,7 +1430,7 @@ class _BookDetailSheetContentState extends State<_BookDetailSheetContent> {
                         height: 36,
                         decoration: BoxDecoration(
                           color: saved ? dlGreen.withValues(alpha: 0.08) : cs.onSurface.withValues(alpha: 0.06),
-                          borderRadius: BorderRadius.circular(14),
+                          borderRadius: BorderRadius.circular(12),
                           border: Border.all(color: saved ? dlGreen.withValues(alpha: 0.2) : cs.onSurface.withValues(alpha: 0.08)),
                         ),
                         child: Row(mainAxisAlignment: MainAxisAlignment.center, children: [
@@ -1441,7 +1441,7 @@ class _BookDetailSheetContentState extends State<_BookDetailSheetContent> {
                                 size: 16, color: saved ? dlGreen : cs.onSurfaceVariant),
                           const SizedBox(width: 6),
                           Text(saved ? l.saved : l.ebookDownload,
-                              style: TextStyle(color: saved ? dlGreen : cs.onSurfaceVariant, fontSize: 12, fontWeight: FontWeight.w500)),
+                              style: TextStyle(color: saved ? dlGreen : cs.onSurfaceVariant, fontSize: 13, fontWeight: FontWeight.w500)),
                         ]),
                       ),
                     );
@@ -1457,7 +1457,7 @@ class _BookDetailSheetContentState extends State<_BookDetailSheetContent> {
             height: 36,
             decoration: BoxDecoration(
               color: cs.onSurface.withValues(alpha: 0.06),
-              borderRadius: BorderRadius.circular(14),
+              borderRadius: BorderRadius.circular(12),
               border: Border.all(color: cs.onSurface.withValues(alpha: 0.08)),
             ),
             child: Row(mainAxisAlignment: MainAxisAlignment.center, children: [
@@ -1468,7 +1468,7 @@ class _BookDetailSheetContentState extends State<_BookDetailSheetContent> {
                     size: 16, color: cs.onSurfaceVariant),
               const SizedBox(width: 6),
               Text((_preview?.isPlaying ?? false) ? l.chapterStopPreview : l.preview,
-                  style: TextStyle(color: cs.onSurfaceVariant, fontSize: 12, fontWeight: FontWeight.w500)),
+                  style: TextStyle(color: cs.onSurfaceVariant, fontSize: 13, fontWeight: FontWeight.w500)),
             ]),
           ),
         ),
@@ -1482,13 +1482,13 @@ class _BookDetailSheetContentState extends State<_BookDetailSheetContent> {
           height: 36,
           decoration: BoxDecoration(
             color: cs.onSurface.withValues(alpha: 0.06),
-            borderRadius: BorderRadius.circular(14),
+            borderRadius: BorderRadius.circular(12),
             border: Border.all(color: cs.onSurface.withValues(alpha: 0.1)),
           ),
           child: Row(mainAxisAlignment: MainAxisAlignment.center, children: [
             Icon(Icons.more_horiz_rounded, size: 16, color: cs.onSurfaceVariant),
             const SizedBox(width: 6),
-            Text(l.moreActions, style: TextStyle(color: cs.onSurfaceVariant, fontSize: 12, fontWeight: FontWeight.w500)),
+            Text(l.moreActions, style: TextStyle(color: cs.onSurfaceVariant, fontSize: 13, fontWeight: FontWeight.w500)),
           ]),
         ),
       ),
@@ -1587,7 +1587,7 @@ class _BookDetailSheetContentState extends State<_BookDetailSheetContent> {
             return Column(children: [
               if (done > 0) ...[
                 InkWell(
-                  borderRadius: BorderRadius.circular(10),
+                  borderRadius: BorderRadius.circular(8),
                   onTap: () => setState(() => _finishedChaptersExpanded = !_finishedChaptersExpanded),
                   child: Padding(
                     padding: const EdgeInsets.symmetric(horizontal: 4, vertical: 10),
@@ -1794,7 +1794,7 @@ class _BookDetailSheetContentState extends State<_BookDetailSheetContent> {
     }
     return InkWell(
       onTap: () => _editPersonalNote(auth, note),
-      borderRadius: BorderRadius.circular(10),
+      borderRadius: BorderRadius.circular(8),
       child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
         Row(children: [
           Text(l.personalNoteTitle, style: tt.titleSmall?.copyWith(color: cs.onSurfaceVariant, fontWeight: FontWeight.w600)),
@@ -1874,7 +1874,7 @@ class _BookDetailSheetContentState extends State<_BookDetailSheetContent> {
             ? null
             : () => _openProviderPage(url);
     final mark = Text(b['mark'] as String,
-        style: TextStyle(fontSize: 8, fontWeight: FontWeight.w700, color: cs.onSurface));
+        style: TextStyle(fontSize: 11, fontWeight: FontWeight.w700, color: cs.onSurface));
     final icon = b['icon'] as String?;
     return Tooltip(
       message: rating == null
@@ -1883,7 +1883,7 @@ class _BookDetailSheetContentState extends State<_BookDetailSheetContent> {
       child: Material(
         color: color.withValues(alpha: 0.10),
         shape: RoundedRectangleBorder(
-          borderRadius: BorderRadius.circular(6),
+          borderRadius: BorderRadius.circular(8),
           side: BorderSide(color: color.withValues(alpha: 0.45)),
         ),
         clipBehavior: Clip.antiAlias,
@@ -1918,7 +1918,7 @@ class _BookDetailSheetContentState extends State<_BookDetailSheetContent> {
                   child: Text(
                     rating == rating.roundToDouble() ? rating.toStringAsFixed(0) : rating.toStringAsFixed(1),
                     style: TextStyle(
-                      fontSize: 11,
+                      fontSize: 12,
                       fontWeight: FontWeight.w600,
                       color: cs.onSurface,
                       fontFeatures: const [FontFeature.tabularFigures()],
@@ -2172,7 +2172,7 @@ class _BookDetailSheetContentState extends State<_BookDetailSheetContent> {
         placeholder: (_, __) => Container(color: cs.surfaceContainerHighest),
         errorWidget: (_, __, ___) => Container(color: cs.surfaceContainerHighest));
     }
-    return ClipRRect(borderRadius: BorderRadius.circular(10),
+    return ClipRRect(borderRadius: BorderRadius.circular(8),
       child: SizedBox(width: size, height: size, child: img));
   }
 
@@ -2209,7 +2209,7 @@ class _BookDetailSheetContentState extends State<_BookDetailSheetContent> {
           child: Container(
             height: 36,
             clipBehavior: Clip.antiAlias,
-            decoration: BoxDecoration(color: accent, borderRadius: BorderRadius.circular(14)),
+            decoration: BoxDecoration(color: accent, borderRadius: BorderRadius.circular(12)),
             child: Stack(children: [
               if (showFill)
                 FractionallySizedBox(
@@ -2256,7 +2256,7 @@ class _BookDetailSheetContentState extends State<_BookDetailSheetContent> {
         height: 36,
         decoration: BoxDecoration(
           color: isFinished ? Colors.green.withValues(alpha: 0.06) : cs.onSurface.withValues(alpha: 0.06),
-          borderRadius: BorderRadius.circular(14),
+          borderRadius: BorderRadius.circular(12),
           border: Border.all(color: isFinished ? Colors.green.withValues(alpha: 0.15) : cs.onSurface.withValues(alpha: 0.08)),
         ),
         child: Row(mainAxisAlignment: MainAxisAlignment.center, children: [
@@ -2290,7 +2290,7 @@ class _BookDetailSheetContentState extends State<_BookDetailSheetContent> {
           // Loose Flexible so an extra-long label ellipsises inside the cell at
           // big font scales rather than overflowing the fixed cell height.
           Flexible(child: Text(label, textAlign: TextAlign.center, maxLines: 2, overflow: TextOverflow.ellipsis,
-            style: tt.labelSmall?.copyWith(color: cs.onSurface, fontWeight: FontWeight.w500, height: 1.15, fontSize: 11))),
+            style: tt.labelSmall?.copyWith(color: cs.onSurface, fontWeight: FontWeight.w500, height: 1.15, fontSize: 12))),
         ]),
       ),
     );
@@ -2670,7 +2670,7 @@ class _BookDetailSheetContentState extends State<_BookDetailSheetContent> {
           )
         else if (icon != null)
           Padding(padding: const EdgeInsets.only(right: 4), child: Icon(icon, size: 12, color: color)),
-        Text(label, style: TextStyle(fontSize: 11, fontWeight: FontWeight.w600, color: color)),
+        Text(label, style: TextStyle(fontSize: 12, fontWeight: FontWeight.w600, color: color)),
       ]),
     );
   }
@@ -2699,14 +2699,14 @@ class _BookDetailSheetContentState extends State<_BookDetailSheetContent> {
           height: 36,
           decoration: BoxDecoration(
             color: cs.onSurface.withValues(alpha: 0.06),
-            borderRadius: BorderRadius.circular(14),
+            borderRadius: BorderRadius.circular(12),
             border: Border.all(color: cs.onSurface.withValues(alpha: 0.08)),
           ),
           child: Row(mainAxisAlignment: MainAxisAlignment.center, children: [
             Icon(icon, size: 16, color: c),
             const SizedBox(width: 6),
             Flexible(child: Text(label, maxLines: 1, overflow: TextOverflow.ellipsis,
-                style: TextStyle(color: c, fontSize: 12, fontWeight: FontWeight.w500))),
+                style: TextStyle(color: c, fontSize: 13, fontWeight: FontWeight.w500))),
           ]),
         ),
       ),
@@ -3057,7 +3057,7 @@ class _BookDetailSheetContentState extends State<_BookDetailSheetContent> {
           clipBehavior: Clip.hardEdge,
           decoration: BoxDecoration(
             color: cs.surface,
-            borderRadius: const BorderRadius.vertical(top: Radius.circular(20)),
+            borderRadius: const BorderRadius.vertical(top: Radius.circular(24)),
           ),
           child: Column(children: [
             Padding(
@@ -3736,7 +3736,7 @@ class _BookDetailSheetContentState extends State<_BookDetailSheetContent> {
     return ListTile(
       dense: true,
       contentPadding: const EdgeInsets.symmetric(horizontal: 4),
-      shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(10)),
+      shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(8)),
       selected: isCurrent,
       selectedTileColor: accent.withValues(alpha: 0.1),
       leading: SizedBox(width: 28, child: done
@@ -3756,7 +3756,7 @@ class _BookDetailSheetContentState extends State<_BookDetailSheetContent> {
       trailing: Row(mainAxisSize: MainAxisSize.min, children: [
         Text('$pct%', style: tt.labelSmall?.copyWith(
             color: isCurrent ? accent.withValues(alpha: 0.7) : cs.onSurface.withValues(alpha: 0.24),
-            fontSize: 10, fontWeight: FontWeight.w600)),
+            fontSize: 11, fontWeight: FontWeight.w600)),
         const SizedBox(width: 8),
         Text(formatHm((end - start) / _displaySpeed), style: tt.labelSmall?.copyWith(color: cs.onSurfaceVariant)),
       ]),

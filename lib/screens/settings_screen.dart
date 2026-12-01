@@ -224,7 +224,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
   bool _flatBackground = false;
   bool _einkMode = false;
   String _colorSource = 'dynamic';
-  int _manualSeed = 0xFF7C6FBF;
+  int _manualSeed = 0xFFE8873A;
   double _gradientIntensity = 0.06;
   bool _useColorEverywhere = false;
   String _language = '';
@@ -1719,7 +1719,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
           SliverToBoxAdapter(
             child: AbsorbPageHeader(
               title: l.settingsTitle,
-              padding: const EdgeInsets.fromLTRB(20, 12, 20, 8),
+              padding: const EdgeInsets.fromLTRB(16, 12, 16, 8),
             ),
           ),
           SliverToBoxAdapter(
@@ -1811,7 +1811,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
                     child: Container(
                       padding: const EdgeInsets.all(16),
                       decoration: BoxDecoration(
-                        borderRadius: BorderRadius.circular(18),
+                        borderRadius: BorderRadius.circular(16),
                         gradient: LinearGradient(
                           begin: Alignment.topLeft,
                           end: Alignment.bottomRight,
@@ -1847,7 +1847,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
                                   borderRadius: BorderRadius.circular(4),
                                 ),
                                 child: Text(auth.isRoot ? l.root : l.admin, style: tt.labelSmall?.copyWith(
-                                  color: auth.isRoot ? Colors.amber : cs.primary, fontWeight: FontWeight.w600, fontSize: 9)),
+                                  color: auth.isRoot ? Colors.amber : cs.primary, fontWeight: FontWeight.w600, fontSize: 11)),
                               ),
                             ],
                           ]),
@@ -1874,9 +1874,9 @@ class _SettingsScreenState extends State<SettingsScreen> {
                     padding: const EdgeInsets.fromLTRB(16, 16, 16, 0),
                     child: Material(
                       color: cs.surfaceContainerHigh,
-                      borderRadius: BorderRadius.circular(14),
+                      borderRadius: BorderRadius.circular(12),
                       child: InkWell(
-                        borderRadius: BorderRadius.circular(14),
+                        borderRadius: BorderRadius.circular(12),
                         onTap: () async {
                           await Navigator.push(context, MaterialPageRoute(
                             builder: (_) => const AdminScreen(),
@@ -2796,7 +2796,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
                     Padding(
                       padding: const EdgeInsets.fromLTRB(16, 0, 16, 0),
                       child: Text(l.defaultSpeedSubtitle,
-                        style: tt.bodySmall?.copyWith(color: cs.onSurfaceVariant, fontSize: 11)),
+                        style: tt.bodySmall?.copyWith(color: cs.onSurfaceVariant, fontSize: 12)),
                     ),
                     Padding(
                       padding: const EdgeInsets.fromLTRB(16, 4, 16, 0),
@@ -2832,8 +2832,8 @@ class _SettingsScreenState extends State<SettingsScreen> {
                       child: Row(
                         mainAxisAlignment: MainAxisAlignment.spaceBetween,
                         children: [
-                          Text('0.5x', style: TextStyle(color: cs.onSurface.withValues(alpha: 0.3), fontSize: 11)),
-                          Text('5.0x', style: TextStyle(color: cs.onSurface.withValues(alpha: 0.3), fontSize: 11)),
+                          Text('0.5x', style: TextStyle(color: cs.onSurface.withValues(alpha: 0.3), fontSize: 12)),
+                          Text('5.0x', style: TextStyle(color: cs.onSurface.withValues(alpha: 0.3), fontSize: 12)),
                         ],
                       ),
                     ),
@@ -2846,7 +2846,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
                           return ActionChip(
                             label: Text(l.speedValue(s.toString()),
                               style: TextStyle(
-                                fontSize: 12,
+                                fontSize: 13,
                                 fontWeight: isActive ? FontWeight.w700 : FontWeight.w400,
                                 color: isActive ? cs.onPrimary : cs.onSurface,
                               )),
@@ -3076,7 +3076,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
                           _rewindSettings.activationDelay == 0
                             ? l.rewindAlwaysDescription
                             : l.rewindAfterDescription(_rewindSettings.activationDelay.round().toString()),
-                          style: tt.bodySmall?.copyWith(color: cs.onSurfaceVariant, fontSize: 11)),
+                          style: tt.bodySmall?.copyWith(color: cs.onSurfaceVariant, fontSize: 12)),
                       ),
                       const Divider(height: 1, indent: 16, endIndent: 16),
                       SwitchListTile(
@@ -3460,7 +3460,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
                       Padding(
                         padding: const EdgeInsets.fromLTRB(16, 0, 16, 8),
                         child: Text(l.buttonDuringSleepTimerHint,
-                          style: tt.bodySmall?.copyWith(color: cs.onSurfaceVariant.withValues(alpha: 0.7), fontSize: 11)),
+                          style: tt.bodySmall?.copyWith(color: cs.onSurfaceVariant.withValues(alpha: 0.7), fontSize: 12)),
                       ),
                     // Shared by shake and button add-time modes, so it shows
                     // whenever either trigger needs it
@@ -3532,9 +3532,9 @@ class _SettingsScreenState extends State<SettingsScreen> {
                       child: Row(
                         mainAxisAlignment: MainAxisAlignment.spaceBetween,
                         children: [
-                          Text(l.off, style: TextStyle(color: cs.onSurface.withValues(alpha: 0.3), fontSize: 11)),
+                          Text(l.off, style: TextStyle(color: cs.onSurface.withValues(alpha: 0.3), fontSize: 12)),
                           Text(l.sleepTimerSheetMinShort(_maxRewindMinutes),
-                            style: TextStyle(color: cs.onSurface.withValues(alpha: 0.3), fontSize: 11)),
+                            style: TextStyle(color: cs.onSurface.withValues(alpha: 0.3), fontSize: 12)),
                         ],
                       ),
                     ),
@@ -4575,14 +4575,14 @@ class _SettingsScreenState extends State<SettingsScreen> {
                   child: Card(
                     elevation: 0,
                     color: cs.surfaceContainerHigh,
-                    shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(14)),
+                    shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12)),
                     child: ListTile(
                       leading: Icon(Icons.cloud_sync_rounded, color: cs.primary),
                       title: Text(l.backupAndSync),
                       subtitle: Text(_backupSyncStatus(l),
                         style: tt.bodySmall?.copyWith(color: cs.onSurfaceVariant)),
                       trailing: Icon(Icons.chevron_right_rounded, color: cs.onSurfaceVariant),
-                      shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(14)),
+                      shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12)),
                       onTap: () async {
                         await Navigator.push(context,
                           MaterialPageRoute(builder: (_) => const BackupSyncScreen()));
@@ -4605,14 +4605,14 @@ class _SettingsScreenState extends State<SettingsScreen> {
                   child: Card(
                     elevation: 0,
                     color: cs.surfaceContainerHigh,
-                    shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(14)),
+                    shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12)),
                     child: ListTile(
                       leading: Icon(Icons.bookmarks_rounded, color: cs.primary),
                       title: Text(l.allBookmarks),
                       subtitle: Text(l.allBookmarksSubtitle,
                         style: tt.bodySmall?.copyWith(color: cs.onSurfaceVariant)),
                       trailing: Icon(Icons.chevron_right_rounded, color: cs.onSurfaceVariant),
-                      shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(14)),
+                      shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12)),
                       onTap: () => Navigator.push(context,
                         MaterialPageRoute(builder: (_) => const BookmarksScreen())),
                     ),
@@ -4627,7 +4627,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
                   child: Card(
                     color: cs.surfaceContainerHigh,
                     shape: RoundedRectangleBorder(
-                        borderRadius: BorderRadius.circular(14)),
+                        borderRadius: BorderRadius.circular(12)),
                     clipBehavior: Clip.antiAlias,
                     child: ListTile(
                       leading: Icon(Icons.coffee_rounded,
@@ -4932,7 +4932,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
                       child: Text(
                         l.existingDownloadsWarning,
                         style: tt.bodySmall?.copyWith(
-                          color: cs.error.withValues(alpha: 0.8), fontSize: 11),
+                          color: cs.error.withValues(alpha: 0.8), fontSize: 12),
                       ),
                     ),
                   ]),
@@ -5106,7 +5106,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
       useSafeArea: true,
       backgroundColor: cs.surfaceContainerHigh,
       shape: const RoundedRectangleBorder(
-        borderRadius: BorderRadius.vertical(top: Radius.circular(20)),
+        borderRadius: BorderRadius.vertical(top: Radius.circular(24)),
       ),
       builder: (ctx) => SafeArea(
         child: SingleChildScrollView(
@@ -5378,7 +5378,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
     showModalBottomSheet(
       context: context,
       backgroundColor: cs.surfaceContainerHigh,
-      shape: const RoundedRectangleBorder(borderRadius: BorderRadius.vertical(top: Radius.circular(20))),
+      shape: const RoundedRectangleBorder(borderRadius: BorderRadius.vertical(top: Radius.circular(24))),
       builder: (ctx) => SafeArea(child: Column(mainAxisSize: MainAxisSize.min, children: [
         const SizedBox(height: 10),
         Center(child: Container(width: 36, height: 4,
@@ -5521,7 +5521,7 @@ Widget _serverKindTag(ColorScheme cs, TextTheme tt, bool bookOrbit) => Container
         style: tt.labelSmall?.copyWith(
           color: cs.onSurfaceVariant,
           fontWeight: FontWeight.w600,
-          fontSize: 9,
+          fontSize: 11,
           letterSpacing: 0.4,
         ),
       ),

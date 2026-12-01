@@ -43,11 +43,11 @@ class BookEditScreen extends StatelessWidget {
           crossAxisAlignment: CrossAxisAlignment.start,
           mainAxisSize: MainAxisSize.min,
           children: [
-            Text(l.edit, style: const TextStyle(fontSize: 16, fontWeight: FontWeight.w600)),
+            Text(l.edit, style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w600)),
             Text(bookTitle,
                 maxLines: 1,
                 overflow: TextOverflow.ellipsis,
-                style: TextStyle(fontSize: 12, color: cs.onSurfaceVariant)),
+                style: TextStyle(fontSize: 13, color: cs.onSurfaceVariant)),
           ],
         ),
       ),

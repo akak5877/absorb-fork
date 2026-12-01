@@ -695,7 +695,7 @@ class _LoginScreenState extends State<LoginScreen>
                                       child: Text(
                                         _serverErrorDetail!,
                                         style: TextStyle(
-                                          fontSize: 11,
+                                          fontSize: 12,
                                           color: cs.onSurfaceVariant.withValues(alpha: 0.6),
                                         ),
                                       ),
@@ -717,10 +717,10 @@ class _LoginScreenState extends State<LoginScreen>
                                   ),
                                   if (_showAdvanced) ...[
                                     const SizedBox(height: 8),
-                                    Text(l.loginCustomHttpHeaders, style: TextStyle(fontSize: 12, fontWeight: FontWeight.w600, color: cs.onSurfaceVariant.withValues(alpha: 0.7))),
+                                    Text(l.loginCustomHttpHeaders, style: TextStyle(fontSize: 13, fontWeight: FontWeight.w600, color: cs.onSurfaceVariant.withValues(alpha: 0.7))),
                                     const SizedBox(height: 4),
                                     Text(l.loginCustomHeadersDescription,
-                                      style: TextStyle(fontSize: 11, color: cs.onSurfaceVariant.withValues(alpha: 0.4))),
+                                      style: TextStyle(fontSize: 12, color: cs.onSurfaceVariant.withValues(alpha: 0.4))),
                                     const SizedBox(height: 8),
                                     ..._headerControllers.asMap().entries.map((entry) {
                                       final i = entry.key;
@@ -740,7 +740,7 @@ class _LoginScreenState extends State<LoginScreen>
                                                   hintStyle: TextStyle(color: cs.onSurfaceVariant.withValues(alpha: 0.3), fontSize: 13),
                                                   filled: true,
                                                   fillColor: cs.surfaceContainerHighest.withValues(alpha: 0.5),
-                                                  border: OutlineInputBorder(borderRadius: BorderRadius.circular(10), borderSide: BorderSide.none),
+                                                  border: OutlineInputBorder(borderRadius: BorderRadius.circular(8), borderSide: BorderSide.none),
                                                   contentPadding: const EdgeInsets.symmetric(horizontal: 12, vertical: 10),
                                                 ),
                                               ),
@@ -757,7 +757,7 @@ class _LoginScreenState extends State<LoginScreen>
                                                   hintStyle: TextStyle(color: cs.onSurfaceVariant.withValues(alpha: 0.3), fontSize: 13),
                                                   filled: true,
                                                   fillColor: cs.surfaceContainerHighest.withValues(alpha: 0.5),
-                                                  border: OutlineInputBorder(borderRadius: BorderRadius.circular(10), borderSide: BorderSide.none),
+                                                  border: OutlineInputBorder(borderRadius: BorderRadius.circular(8), borderSide: BorderSide.none),
                                                   contentPadding: const EdgeInsets.symmetric(horizontal: 12, vertical: 10),
                                                 ),
                                               ),
@@ -797,13 +797,13 @@ class _LoginScreenState extends State<LoginScreen>
                                     const SizedBox(height: 8),
                                     const Divider(height: 1),
                                     const SizedBox(height: 4),
-                                    Text(l.loginSelfSignedCertificates, style: TextStyle(fontSize: 12, fontWeight: FontWeight.w600, color: cs.onSurfaceVariant.withValues(alpha: 0.7))),
+                                    Text(l.loginSelfSignedCertificates, style: TextStyle(fontSize: 13, fontWeight: FontWeight.w600, color: cs.onSurfaceVariant.withValues(alpha: 0.7))),
                                     Row(
                                       children: [
                                         Expanded(
                                           child: Text(
                                             l.loginTrustAllCertificates,
-                                            style: TextStyle(fontSize: 11, color: cs.onSurfaceVariant.withValues(alpha: 0.4)),
+                                            style: TextStyle(fontSize: 12, color: cs.onSurfaceVariant.withValues(alpha: 0.4)),
                                           ),
                                         ),
                                         Transform.scale(
@@ -823,10 +823,10 @@ class _LoginScreenState extends State<LoginScreen>
                                     const SizedBox(height: 8),
                                     const Divider(height: 1),
                                     const SizedBox(height: 8),
-                                    Text(_backend.isBookOrbit ? l.loginMagicLink : l.loginApiKey, style: TextStyle(fontSize: 12, fontWeight: FontWeight.w600, color: cs.onSurfaceVariant.withValues(alpha: 0.7))),
+                                    Text(_backend.isBookOrbit ? l.loginMagicLink : l.loginApiKey, style: TextStyle(fontSize: 13, fontWeight: FontWeight.w600, color: cs.onSurfaceVariant.withValues(alpha: 0.7))),
                                     const SizedBox(height: 4),
                                     Text(_backend.isBookOrbit ? l.loginMagicLinkDescription : l.loginApiKeyDescription,
-                                      style: TextStyle(fontSize: 11, color: cs.onSurfaceVariant.withValues(alpha: 0.4))),
+                                      style: TextStyle(fontSize: 12, color: cs.onSurfaceVariant.withValues(alpha: 0.4))),
                                     const SizedBox(height: 8),
                                     TextField(
                                       controller: _apiKeyController,
@@ -840,7 +840,7 @@ class _LoginScreenState extends State<LoginScreen>
                                         hintStyle: TextStyle(color: cs.onSurfaceVariant.withValues(alpha: 0.3), fontSize: 13),
                                         filled: true,
                                         fillColor: cs.surfaceContainerHighest.withValues(alpha: 0.5),
-                                        border: OutlineInputBorder(borderRadius: BorderRadius.circular(10), borderSide: BorderSide.none),
+                                        border: OutlineInputBorder(borderRadius: BorderRadius.circular(8), borderSide: BorderSide.none),
                                         contentPadding: const EdgeInsets.symmetric(horizontal: 12, vertical: 10),
                                         prefixIcon: Icon(Icons.vpn_key_rounded, size: 18, color: cs.onSurfaceVariant.withValues(alpha: 0.5)),
                                         suffixIcon: IconButton(
@@ -877,7 +877,7 @@ class _LoginScreenState extends State<LoginScreen>
                         label: Text(l.loginPlayDownloads),
                         style: FilledButton.styleFrom(
                           shape: RoundedRectangleBorder(
-                            borderRadius: BorderRadius.circular(14),
+                            borderRadius: BorderRadius.circular(12),
                           ),
                         ),
                         onPressed: () {
@@ -919,7 +919,7 @@ class _LoginScreenState extends State<LoginScreen>
                               backgroundColor: cs.surfaceContainerHighest.withValues(alpha: 0.3),
                               side: BorderSide(color: cs.outlineVariant.withValues(alpha: 0.15)),
                               shape: RoundedRectangleBorder(
-                                borderRadius: BorderRadius.circular(20),
+                                borderRadius: BorderRadius.circular(16),
                               ),
                               onPressed: _restoreFromBackup,
                             ),
@@ -934,7 +934,7 @@ class _LoginScreenState extends State<LoginScreen>
                               backgroundColor: cs.surfaceContainerHighest.withValues(alpha: 0.3),
                               side: BorderSide(color: cs.outlineVariant.withValues(alpha: 0.15)),
                               shape: RoundedRectangleBorder(
-                                borderRadius: BorderRadius.circular(20),
+                                borderRadius: BorderRadius.circular(16),
                               ),
                               onPressed: _pasteLoginLink,
                             ),
@@ -1112,9 +1112,9 @@ class _LoginScreenState extends State<LoginScreen>
                 padding: const EdgeInsets.only(bottom: 8),
                 child: Material(
                   color: cs.surface.withValues(alpha: 0.3),
-                  borderRadius: BorderRadius.circular(14),
+                  borderRadius: BorderRadius.circular(12),
                   child: InkWell(
-                    borderRadius: BorderRadius.circular(14),
+                    borderRadius: BorderRadius.circular(12),
                     onTap: () => _quickSwitch(account),
                     child: Padding(
                       padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 12),
@@ -1387,23 +1387,23 @@ class _LoginScreenState extends State<LoginScreen>
         labelText: label,
         hintText: hint,
         helperText: helperText,
-        helperStyle: TextStyle(color: cs.onSurfaceVariant.withValues(alpha: 0.5), fontSize: 11),
+        helperStyle: TextStyle(color: cs.onSurfaceVariant.withValues(alpha: 0.5), fontSize: 12),
         helperMaxLines: 2,
         prefixIcon: prefixIcon,
         suffixIcon: suffixIcon,
         errorText: errorText,
         border: OutlineInputBorder(
-          borderRadius: BorderRadius.circular(14),
+          borderRadius: BorderRadius.circular(12),
           borderSide: BorderSide(color: cs.outlineVariant.withValues(alpha: 0.2)),
         ),
         enabledBorder: OutlineInputBorder(
-          borderRadius: BorderRadius.circular(14),
+          borderRadius: BorderRadius.circular(12),
           borderSide: BorderSide(
             color: borderColor ?? cs.outlineVariant.withValues(alpha: 0.15),
           ),
         ),
         focusedBorder: OutlineInputBorder(
-          borderRadius: BorderRadius.circular(14),
+          borderRadius: BorderRadius.circular(12),
           borderSide: BorderSide(color: cs.primary.withValues(alpha: 0.6), width: 1.5),
         ),
         filled: true,
@@ -1549,7 +1549,7 @@ class _LoginScreenState extends State<LoginScreen>
               backgroundColor: cs.primary,
               foregroundColor: cs.onPrimary,
               shape: RoundedRectangleBorder(
-                borderRadius: BorderRadius.circular(14),
+                borderRadius: BorderRadius.circular(12),
               ),
               elevation: 0,
             ),

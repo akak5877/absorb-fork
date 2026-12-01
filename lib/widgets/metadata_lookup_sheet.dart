@@ -537,7 +537,7 @@ class _MetadataLookupSheetState extends State<MetadataLookupSheet>
       child: TextField(
         controller: ctrl,
         maxLines: maxLines,
-        style: TextStyle(color: cs.onSurface, fontSize: 14),
+        style: TextStyle(color: cs.onSurface, fontSize: 15),
         decoration: InputDecoration(
           labelText: label,
           hintText: hint,
@@ -569,7 +569,7 @@ class _MetadataLookupSheetState extends State<MetadataLookupSheet>
         controller: controller,
         onSubmitted: onSubmitted,
         textInputAction: TextInputAction.search,
-        style: TextStyle(color: cs.onSurface, fontSize: 14),
+        style: TextStyle(color: cs.onSurface, fontSize: 15),
         decoration: InputDecoration(
           labelText: label,
           labelStyle: TextStyle(color: cs.onSurfaceVariant, fontSize: 13),
@@ -607,13 +607,13 @@ class _MetadataLookupSheetState extends State<MetadataLookupSheet>
       elevation: 0,
       color: cs.onSurface.withValues(alpha: 0.05),
       shape: RoundedRectangleBorder(
-        borderRadius: BorderRadius.circular(14),
+        borderRadius: BorderRadius.circular(12),
         side: BorderSide(color: cs.onSurface.withValues(alpha: 0.06)),
       ),
       clipBehavior: Clip.antiAlias,
       child: InkWell(
         onTap: () => _showFieldPicker(result),
-        borderRadius: BorderRadius.circular(14),
+        borderRadius: BorderRadius.circular(12),
         child: Padding(
           padding: const EdgeInsets.all(12),
           child: Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
@@ -679,7 +679,7 @@ class _MetadataLookupSheetState extends State<MetadataLookupSheet>
         Icon(icon, size: 10, color: cs.onSurfaceVariant),
         const SizedBox(width: 3),
         Flexible(child: Text(text, overflow: TextOverflow.ellipsis, maxLines: 1,
-            style: TextStyle(color: cs.onSurfaceVariant, fontSize: 10))),
+            style: TextStyle(color: cs.onSurfaceVariant, fontSize: 11))),
       ]),
     );
   }

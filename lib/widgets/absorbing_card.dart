@@ -900,7 +900,7 @@ class AbsorbingCardState extends State<AbsorbingCard> with AutomaticKeepAliveCli
                                     size: 11, color: showSaved ? savedColor : streamColor),
                                   const SizedBox(width: 3),
                                   Text(showSaved ? l.saved : l.expandedCardStreaming, style: TextStyle(
-                                    fontSize: 10, fontWeight: FontWeight.w500,
+                                    fontSize: 11, fontWeight: FontWeight.w500,
                                     color: showSaved ? savedColor : streamColor,
                                   )),
                                 ]),
@@ -991,13 +991,13 @@ class AbsorbingCardState extends State<AbsorbingCard> with AutomaticKeepAliveCli
                                       children: [
                                         Icon(Icons.cast_connected_rounded, size: 36, color: accent.withValues(alpha: 0.9)),
                                         const SizedBox(height: 8),
-                                        Text(l.castingTo, style: TextStyle(color: Colors.white.withValues(alpha: 0.6), fontSize: 11, fontWeight: FontWeight.w500)),
+                                        Text(l.castingTo, style: TextStyle(color: Colors.white.withValues(alpha: 0.6), fontSize: 12, fontWeight: FontWeight.w500)),
                                         const SizedBox(height: 2),
                                         Padding(
                                           padding: const EdgeInsets.symmetric(horizontal: 16),
                                           child: Text(
                                             castService.connectedDeviceName ?? l.expandedCardDeviceFallback,
-                                            style: TextStyle(color: accent, fontSize: 14, fontWeight: FontWeight.w700),
+                                            style: TextStyle(color: accent, fontSize: 15, fontWeight: FontWeight.w700),
                                             textAlign: TextAlign.center,
                                             maxLines: 2,
                                             overflow: TextOverflow.ellipsis,
@@ -1121,7 +1121,7 @@ class AbsorbingCardState extends State<AbsorbingCard> with AutomaticKeepAliveCli
                                     padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 6),
                                     decoration: BoxDecoration(
                                       color: castActive ? accent.withValues(alpha: 0.15) : cs.onSurface.withValues(alpha: 0.08),
-                                      borderRadius: BorderRadius.circular(20),
+                                      borderRadius: BorderRadius.circular(16),
                                     ),
                                     child: Row(
                                       mainAxisSize: MainAxisSize.min,
@@ -1129,12 +1129,12 @@ class AbsorbingCardState extends State<AbsorbingCard> with AutomaticKeepAliveCli
                                           ? [
                                               Icon(Icons.cast_connected_rounded, size: 18, color: accent),
                                               const SizedBox(width: 4),
-                                              Text(l.casting, style: TextStyle(fontSize: 12, fontWeight: FontWeight.w500, color: accent)),
+                                              Text(l.casting, style: TextStyle(fontSize: 13, fontWeight: FontWeight.w500, color: accent)),
                                             ]
                                           : [
                                               Icon(Icons.more_horiz_rounded, size: 18, color: cs.onSurface.withValues(alpha: 0.54)),
                                               const SizedBox(width: 4),
-                                              Text(l.more, style: TextStyle(fontSize: 12, fontWeight: FontWeight.w500, color: cs.onSurface.withValues(alpha: 0.54))),
+                                              Text(l.more, style: TextStyle(fontSize: 13, fontWeight: FontWeight.w500, color: cs.onSurface.withValues(alpha: 0.54))),
                                             ],
                                     ),
                                   ),

@@ -51,11 +51,11 @@ class ChapterEditorScreen extends StatelessWidget {
           crossAxisAlignment: CrossAxisAlignment.start,
           mainAxisSize: MainAxisSize.min,
           children: [
-            Text(l.chapterEditorTitle, style: const TextStyle(fontSize: 16, fontWeight: FontWeight.w600)),
+            Text(l.chapterEditorTitle, style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w600)),
             Text(bookTitle,
                 maxLines: 1,
                 overflow: TextOverflow.ellipsis,
-                style: TextStyle(fontSize: 12, color: cs.onSurfaceVariant)),
+                style: TextStyle(fontSize: 13, color: cs.onSurfaceVariant)),
           ],
         ),
       ),
@@ -688,7 +688,7 @@ class _ChapterEditBodyState extends State<ChapterEditBody>
                   '$before${_padNum(startNum + 1, width, zeros)}$after',
                   '$before${_padNum(startNum + 2, width, zeros)}$after',
                 ),
-                style: TextStyle(fontSize: 12, color: cs.onSurfaceVariant)),
+                style: TextStyle(fontSize: 13, color: cs.onSurfaceVariant)),
             const SizedBox(height: 12),
             TextField(
               controller: countCtl,
@@ -740,7 +740,7 @@ class _ChapterEditBodyState extends State<ChapterEditBody>
       isScrollControlled: true,
       useSafeArea: true,
       backgroundColor: Theme.of(context).scaffoldBackgroundColor,
-      shape: const RoundedRectangleBorder(borderRadius: BorderRadius.vertical(top: Radius.circular(20))),
+      shape: const RoundedRectangleBorder(borderRadius: BorderRadius.vertical(top: Radius.circular(24))),
       builder: (_) => _ChapterLookupSheet(api: api, initialAsin: _asin, mediaDuration: _duration),
     );
     if (result == null || !mounted) return;
@@ -1093,7 +1093,7 @@ class _ChapterEditBodyState extends State<ChapterEditBody>
             padding: const EdgeInsets.only(top: 6),
             child: Text(
               l.chapterShiftHint,
-              style: TextStyle(fontSize: 12, color: cs.onSurfaceVariant),
+              style: TextStyle(fontSize: 13, color: cs.onSurfaceVariant),
             ),
           ),
         ],
@@ -1110,7 +1110,7 @@ class _ChapterEditBodyState extends State<ChapterEditBody>
       padding: const EdgeInsets.fromLTRB(6, 8, 2, 10),
       decoration: BoxDecoration(
         color: cs.surfaceContainerHighest.withValues(alpha: 0.25),
-        borderRadius: BorderRadius.circular(14),
+        borderRadius: BorderRadius.circular(12),
         border: Border.all(
           color: hasError
               ? cs.error.withValues(alpha: 0.6)
@@ -1129,18 +1129,18 @@ class _ChapterEditBodyState extends State<ChapterEditBody>
                 width: 26,
                 child: Text('${index + 1}',
                     textAlign: TextAlign.center,
-                    style: TextStyle(fontSize: 14, fontWeight: FontWeight.w700, color: cs.onSurfaceVariant)),
+                    style: TextStyle(fontSize: 15, fontWeight: FontWeight.w700, color: cs.onSurfaceVariant)),
               ),
               Expanded(
                 child: InkWell(
                   onTap: () => _editStart(c),
-                  borderRadius: BorderRadius.circular(10),
+                  borderRadius: BorderRadius.circular(8),
                   child: Container(
                     alignment: Alignment.center,
                     padding: const EdgeInsets.symmetric(vertical: 12),
                     decoration: BoxDecoration(
                       color: cs.primary.withValues(alpha: 0.10),
-                      borderRadius: BorderRadius.circular(10),
+                      borderRadius: BorderRadius.circular(8),
                     ),
                     child: Text(
                       _fmtStart(c.start),
@@ -1167,7 +1167,7 @@ class _ChapterEditBodyState extends State<ChapterEditBody>
                 c.title = v;
                 setState(_check);
               },
-              style: const TextStyle(fontSize: 16),
+              style: const TextStyle(fontSize: 15),
               decoration: InputDecoration(
                 hintText: l.chapterTitleHint,
                 contentPadding: const EdgeInsets.symmetric(vertical: 10),
@@ -1230,7 +1230,7 @@ class _ChapterEditBodyState extends State<ChapterEditBody>
           Expanded(
             child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
               Text(l.chapterScrubHint,
-                  style: TextStyle(fontSize: 12, color: cs.onSurfaceVariant)),
+                  style: TextStyle(fontSize: 13, color: cs.onSurfaceVariant)),
               Text(l.chapterStartAt(_clock(global)),
                   style: TextStyle(
                       fontSize: 17,
@@ -1288,10 +1288,10 @@ class _ChapterEditBodyState extends State<ChapterEditBody>
           padding: const EdgeInsets.symmetric(horizontal: 12),
           child: Row(children: [
             Text(_clock(_previewTrackOffset + winStart),
-                style: TextStyle(fontSize: 11, color: cs.onSurfaceVariant)),
+                style: TextStyle(fontSize: 12, color: cs.onSurfaceVariant)),
             const Spacer(),
             Text(_clock(_previewTrackOffset + winEnd),
-                style: TextStyle(fontSize: 11, color: cs.onSurfaceVariant)),
+                style: TextStyle(fontSize: 12, color: cs.onSurfaceVariant)),
           ]),
         ),
         const SizedBox(height: 6),
@@ -1387,7 +1387,7 @@ class _ChapterEditBodyState extends State<ChapterEditBody>
       useSafeArea: true,
       backgroundColor: Theme.of(context).colorScheme.surface,
       shape: const RoundedRectangleBorder(
-        borderRadius: BorderRadius.vertical(top: Radius.circular(20)),
+        borderRadius: BorderRadius.vertical(top: Radius.circular(24)),
       ),
       builder: (_) => _FindStartSheet(
         source: source,
@@ -1563,7 +1563,7 @@ class _ChapterLookupSheetState extends State<_ChapterLookupSheet> {
         Text(l.chapterFindTitle, style: TextStyle(fontSize: 18, fontWeight: FontWeight.w600, color: cs.onSurface)),
         const SizedBox(height: 4),
         Text(l.chapterFindSubtitle,
-            style: TextStyle(fontSize: 12, color: cs.onSurfaceVariant)),
+            style: TextStyle(fontSize: 13, color: cs.onSurfaceVariant)),
         const SizedBox(height: 16),
         Row(children: [
           Expanded(
@@ -1587,7 +1587,7 @@ class _ChapterLookupSheetState extends State<_ChapterLookupSheet> {
         if (_error != null)
           Padding(
             padding: const EdgeInsets.only(top: 2),
-            child: Text(_error!, style: TextStyle(color: cs.error, fontSize: 12)),
+            child: Text(_error!, style: TextStyle(color: cs.error, fontSize: 13)),
           ),
         const SizedBox(height: 12),
         SizedBox(
@@ -1620,7 +1620,7 @@ class _ChapterLookupSheetState extends State<_ChapterLookupSheet> {
               Text(l.chapterFoundCount(chapters.length),
                   style: TextStyle(fontWeight: FontWeight.w600, color: cs.onSurface)),
               Text(l.chapterAudibleVsBook(_clock(runtime), _clock(bookDur)),
-                  style: TextStyle(fontSize: 12, color: cs.onSurfaceVariant)),
+                  style: TextStyle(fontSize: 13, color: cs.onSurfaceVariant)),
             ]),
           ),
         ]),
@@ -1632,7 +1632,7 @@ class _ChapterLookupSheetState extends State<_ChapterLookupSheet> {
             runtime > bookDur
                 ? l.chapterAudibleLonger
                 : l.chapterAudibleShorter,
-            style: const TextStyle(fontSize: 12, color: Colors.orange),
+            style: const TextStyle(fontSize: 13, color: Colors.orange),
           ),
         ),
       const Divider(height: 12),
@@ -1654,7 +1654,7 @@ class _ChapterLookupSheetState extends State<_ChapterLookupSheet> {
                   child: Text(_clock(off),
                       style: TextStyle(
                           fontFeatures: const [FontFeature.tabularFigures()],
-                          fontSize: 12,
+                          fontSize: 13,
                           color: cs.onSurfaceVariant)),
                 ),
                 Expanded(
@@ -1757,7 +1757,7 @@ class _TimeDrumsState extends State<_TimeDrums> {
             ),
           ),
         ),
-        Text(unit, style: TextStyle(fontSize: 11, color: cs.onSurfaceVariant)),
+        Text(unit, style: TextStyle(fontSize: 12, color: cs.onSurfaceVariant)),
       ]),
     );
   }
@@ -2002,10 +2002,10 @@ class _FindStartSheetState extends State<_FindStartSheet> {
             padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 2),
             decoration: BoxDecoration(
               color: (strong ? cs.primary : cs.onSurface).withValues(alpha: strong ? 0.15 : 0.08),
-              borderRadius: BorderRadius.circular(10),
+              borderRadius: BorderRadius.circular(8),
             ),
             child: Text(strong ? l.chapterFindStartStrong : l.chapterFindStartMaybe,
-                style: TextStyle(fontSize: 11, fontWeight: FontWeight.w600,
+                style: TextStyle(fontSize: 12, fontWeight: FontWeight.w600,
                     color: strong ? cs.primary : cs.onSurfaceVariant)),
           ),
       ]),

@@ -133,7 +133,7 @@ class _EpisodeRowState extends State<EpisodeRow> {
                     children: [
                       Text(title,
                         style: TextStyle(
-                          fontSize: 14,
+                          fontSize: 15,
                           fontWeight: FontWeight.w500,
                           color: isFinished
                               ? cs.onSurfaceVariant.withValues(alpha: 0.5)
@@ -148,7 +148,7 @@ class _EpisodeRowState extends State<EpisodeRow> {
                             if (season != null) l.episodeRowSeasonShort(season),
                             if (episodeNumber != null) l.episodeRowEpisodeShort(episodeNumber),
                           ].join(' '),
-                          style: TextStyle(fontSize: 11, color: cs.onSurfaceVariant.withValues(alpha: 0.5)),
+                          style: TextStyle(fontSize: 12, color: cs.onSurfaceVariant.withValues(alpha: 0.5)),
                         ),
                       ],
                       const SizedBox(height: 4),
@@ -158,21 +158,21 @@ class _EpisodeRowState extends State<EpisodeRow> {
                             Flexible(
                               child: Text(dateLabel,
                                 maxLines: 1, overflow: TextOverflow.ellipsis,
-                                style: TextStyle(fontSize: 11, color: cs.onSurfaceVariant.withValues(alpha: 0.6)),
+                                style: TextStyle(fontSize: 12, color: cs.onSurfaceVariant.withValues(alpha: 0.6)),
                               ),
                             ),
                           if (dateLabel.isNotEmpty && durationLabel.isNotEmpty)
                             Padding(
                               padding: const EdgeInsets.symmetric(horizontal: 6),
                               child: Text('·',
-                                style: TextStyle(fontSize: 11, color: cs.onSurfaceVariant.withValues(alpha: 0.4)),
+                                style: TextStyle(fontSize: 12, color: cs.onSurfaceVariant.withValues(alpha: 0.4)),
                               ),
                             ),
                           if (durationLabel.isNotEmpty)
                             Flexible(
                               child: Text(durationLabel,
                                 maxLines: 1, overflow: TextOverflow.ellipsis,
-                                style: TextStyle(fontSize: 11, color: cs.onSurfaceVariant.withValues(alpha: 0.6)),
+                                style: TextStyle(fontSize: 12, color: cs.onSurfaceVariant.withValues(alpha: 0.6)),
                               ),
                             ),
                           ListenableBuilder(
@@ -221,7 +221,7 @@ class _EpisodeRowState extends State<EpisodeRow> {
                                   value: dlProgress > 0 ? dlProgress : null,
                                   strokeWidth: 2, color: cs.primary),
                                 Text((dlProgress * 100).toStringAsFixed(0),
-                                  style: TextStyle(fontSize: 7, color: cs.primary, fontWeight: FontWeight.w600)),
+                                  style: TextStyle(fontSize: 11, color: cs.primary, fontWeight: FontWeight.w600)),
                               ])),
                           );
                         }
@@ -310,7 +310,7 @@ class SelectableEpisodeRow extends StatelessWidget {
         Padding(
           padding: const EdgeInsets.only(left: 8),
           child: Text(durationLabel,
-            style: TextStyle(fontSize: 11, color: cs.onSurfaceVariant.withValues(alpha: 0.5))),
+            style: TextStyle(fontSize: 12, color: cs.onSurfaceVariant.withValues(alpha: 0.5))),
         ),
     ]);
   }

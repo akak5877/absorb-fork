@@ -44,7 +44,7 @@ void showCastDevicePicker(
           children: [
             Container(width: 36, height: 4, decoration: BoxDecoration(color: cs.onSurface.withValues(alpha: 0.24), borderRadius: BorderRadius.circular(2))),
             const SizedBox(height: 16),
-            Text(l.castToDevice, style: TextStyle(fontSize: 16, fontWeight: FontWeight.w600, color: cs.onSurface)),
+            Text(l.castToDevice, style: TextStyle(fontSize: 15, fontWeight: FontWeight.w600, color: cs.onSurface)),
             const SizedBox(height: 16),
             Flexible(
               child: StreamBuilder<List<GoogleCastDevice>>(
@@ -71,7 +71,7 @@ void showCastDevicePicker(
                       return ListTile(
                         leading: Icon(Icons.cast_rounded, color: cs.onSurfaceVariant),
                         title: Text(device.friendlyName, style: TextStyle(color: cs.onSurface)),
-                        subtitle: Text(device.modelName ?? '', style: TextStyle(color: cs.onSurfaceVariant, fontSize: 12)),
+                        subtitle: Text(device.modelName ?? '', style: TextStyle(color: cs.onSurfaceVariant, fontSize: 13)),
                         onTap: () {
                           Navigator.pop(ctx);
                           cast.connectToDevice(device);
@@ -153,7 +153,7 @@ class CastControlSheet extends StatelessWidget {
                   Icon(Icons.cast_connected_rounded, size: 20, color: accent),
                   const SizedBox(width: 10),
                   Expanded(child: Text(cast.connectedDeviceName ?? l.castDevice,
-                    style: TextStyle(fontSize: 16, fontWeight: FontWeight.w500, color: accent), overflow: TextOverflow.ellipsis)),
+                    style: TextStyle(fontSize: 15, fontWeight: FontWeight.w500, color: accent), overflow: TextOverflow.ellipsis)),
                 ]),
 
                 const SizedBox(height: 16),

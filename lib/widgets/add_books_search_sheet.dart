@@ -237,7 +237,7 @@ class _AddBooksSearchSheetState extends State<AddBooksSearchSheet> {
             isDense: true,
             contentPadding: const EdgeInsets.symmetric(vertical: 12),
             border: OutlineInputBorder(
-              borderRadius: BorderRadius.circular(14),
+              borderRadius: BorderRadius.circular(12),
               borderSide: BorderSide.none,
             ),
           ),
@@ -292,7 +292,7 @@ class _AddBooksSearchSheetState extends State<AddBooksSearchSheet> {
             padding: const EdgeInsets.all(8),
             child: Row(children: [
               ClipRRect(
-                borderRadius: BorderRadius.circular(6),
+                borderRadius: BorderRadius.circular(8),
                 child: SizedBox(
                   width: 44,
                   height: 44,

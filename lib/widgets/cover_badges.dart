@@ -101,7 +101,7 @@ class CoverStateBadges extends StatelessWidget {
       children: [
         Icon(icon, size: iconSize, color: color),
         const SizedBox(width: 3),
-        Text(label, style: TextStyle(fontSize: 9, fontWeight: FontWeight.w600, color: color)),
+        Text(label, style: TextStyle(fontSize: 11, fontWeight: FontWeight.w600, color: color)),
       ],
     );
   }

@@ -247,7 +247,7 @@ class MoreMenuItem extends StatelessWidget {
                   : active
                       ? ink
                       : cs.onSurface.withValues(alpha: _inkAlpha(0.85, 1.0)),
-              fontSize: 11, fontWeight: active ? FontWeight.w700 : FontWeight.w500, height: 1.15))),
+              fontSize: 12, fontWeight: active ? FontWeight.w700 : FontWeight.w500, height: 1.15))),
         ]),
       ),
     );
@@ -786,7 +786,7 @@ class _CardSpeedSheetState extends State<CardSpeedSheet> {
               child: AnimatedContainer(
                 duration: const Duration(milliseconds: 150),
                 padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 8),
-                decoration: BoxDecoration(color: a ? widget.accent : Theme.of(context).colorScheme.onSurface.withValues(alpha: 0.08), borderRadius: BorderRadius.circular(20),
+                decoration: BoxDecoration(color: a ? widget.accent : Theme.of(context).colorScheme.onSurface.withValues(alpha: 0.08), borderRadius: BorderRadius.circular(16),
                   border: Border.all(color: a ? widget.accent : Theme.of(context).colorScheme.onSurface.withValues(alpha: 0.12))),
                 child: Text('${s}x', style: TextStyle(color: a ? Theme.of(context).colorScheme.surface : Theme.of(context).colorScheme.onSurface.withValues(alpha: 0.7), fontSize: 13, fontWeight: a ? FontWeight.w700 : FontWeight.w500)),
               ),
@@ -798,7 +798,7 @@ class _CardSpeedSheetState extends State<CardSpeedSheet> {
               padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 8),
               decoration: BoxDecoration(
                 color: Theme.of(context).colorScheme.onSurface.withValues(alpha: 0.04),
-                borderRadius: BorderRadius.circular(20),
+                borderRadius: BorderRadius.circular(16),
                 border: Border.all(color: widget.accent.withValues(alpha: 0.4), style: BorderStyle.solid),
               ),
               child: Icon(Icons.add_rounded, size: 16, color: widget.accent),
@@ -828,8 +828,8 @@ class _CardSpeedSheetState extends State<CardSpeedSheet> {
         Padding(padding: const EdgeInsets.symmetric(horizontal: 36), child: Row(
           mainAxisAlignment: MainAxisAlignment.spaceBetween,
           children: [
-            Text('0.5x', style: TextStyle(color: Theme.of(context).colorScheme.onSurface.withValues(alpha: 0.3), fontSize: 11)),
-            Text('5.0x', style: TextStyle(color: Theme.of(context).colorScheme.onSurface.withValues(alpha: 0.3), fontSize: 11)),
+            Text('0.5x', style: TextStyle(color: Theme.of(context).colorScheme.onSurface.withValues(alpha: 0.3), fontSize: 12)),
+            Text('5.0x', style: TextStyle(color: Theme.of(context).colorScheme.onSurface.withValues(alpha: 0.3), fontSize: 12)),
           ],
         )),
       ]),
@@ -928,7 +928,7 @@ class _SimpleBookmarkSheetState extends State<SimpleBookmarkSheet> {
                   : l.bookmarksSortedByPositionReversed,
               child: Container(
                 width: 36, height: 36,
-                decoration: BoxDecoration(color: cs.onSurface.withValues(alpha: 0.06), borderRadius: BorderRadius.circular(10)),
+                decoration: BoxDecoration(color: cs.onSurface.withValues(alpha: 0.06), borderRadius: BorderRadius.circular(8)),
                 child: Icon(
                   _sort == 'newest' ? Icons.schedule_rounded
                       : _sort == 'position' ? Icons.arrow_upward_rounded
@@ -943,7 +943,7 @@ class _SimpleBookmarkSheetState extends State<SimpleBookmarkSheet> {
           const Spacer(),
           GestureDetector(onTap: () => _addBookmark(), child: Container(
             width: 36, height: 36,
-            decoration: BoxDecoration(color: widget.accent.withValues(alpha: 0.15), borderRadius: BorderRadius.circular(10)),
+            decoration: BoxDecoration(color: widget.accent.withValues(alpha: 0.15), borderRadius: BorderRadius.circular(8)),
             child: Icon(Icons.add_rounded, color: widget.accent, size: 20),
           )),
         ])),
@@ -956,7 +956,7 @@ class _SimpleBookmarkSheetState extends State<SimpleBookmarkSheet> {
                     const SizedBox(height: 12),
                     Text(l.noBookmarksYet, style: tt.bodyMedium?.copyWith(color: cs.onSurfaceVariant)),
                     const SizedBox(height: 4),
-                    Text(l.longPressBookmarkHint, style: tt.bodySmall?.copyWith(color: cs.onSurface.withValues(alpha: 0.24), fontSize: 11)),
+                    Text(l.longPressBookmarkHint, style: tt.bodySmall?.copyWith(color: cs.onSurface.withValues(alpha: 0.24), fontSize: 12)),
                   ]))
                 : ListView.builder(
                     controller: widget.scrollController, padding: const EdgeInsets.only(bottom: 24), itemCount: _bookmarks!.length,
@@ -1028,7 +1028,7 @@ class _SimpleBookmarkSheetState extends State<SimpleBookmarkSheet> {
                                     borderRadius: BorderRadius.circular(8),
                                   ),
                                   child: Text(bm.note!, maxLines: 3, overflow: TextOverflow.ellipsis,
-                                    style: tt.bodySmall?.copyWith(color: cs.onSurfaceVariant, fontSize: 11, height: 1.4)),
+                                    style: tt.bodySmall?.copyWith(color: cs.onSurfaceVariant, fontSize: 12, height: 1.4)),
                                 ),
                               ],
                             ])),
@@ -1366,7 +1366,7 @@ class _MoreMenuSheetState extends State<MoreMenuSheet> {
               padding: const EdgeInsets.fromLTRB(12, 4, 12, 4),
               child: Wrap(spacing: 8, runSpacing: 4, children: [
                 FilterChip(
-                  label: Text(l.cardIconsOnlyChip, style: const TextStyle(fontSize: 12)),
+                  label: Text(l.cardIconsOnlyChip, style: const TextStyle(fontSize: 13)),
                   selected: _iconsOnly,
                   onSelected: (v) { setState(() => _iconsOnly = v); PlayerSettings.setCardIconsOnly(v); },
                   selectedColor: widget.accent.withValues(alpha: 0.2),
@@ -1374,7 +1374,7 @@ class _MoreMenuSheetState extends State<MoreMenuSheet> {
                   visualDensity: VisualDensity.compact,
                 ),
                 FilterChip(
-                  label: Text(l.cardMoreInGridChip, style: const TextStyle(fontSize: 12)),
+                  label: Text(l.cardMoreInGridChip, style: const TextStyle(fontSize: 13)),
                   selected: _moreInline,
                   onSelected: (v) {
                     setState(() {

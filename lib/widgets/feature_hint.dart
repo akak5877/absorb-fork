@@ -80,7 +80,7 @@ class _FeatureHintState extends State<FeatureHint> {
       child: Container(
         decoration: BoxDecoration(
           color: cs.primaryContainer.withValues(alpha: 0.45),
-          borderRadius: BorderRadius.circular(10),
+          borderRadius: BorderRadius.circular(8),
           border: Border.all(
             color: cs.primary.withValues(alpha: 0.25),
             width: 0.5,

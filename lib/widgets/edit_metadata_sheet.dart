@@ -999,7 +999,7 @@ class _MetadataEditViewState extends State<MetadataEditView>
         const SizedBox(height: 16),
         InkWell(
           onTap: _embedding ? null : () => setState(() => _shouldBackup = !_shouldBackup),
-          borderRadius: BorderRadius.circular(10),
+          borderRadius: BorderRadius.circular(8),
           child: Row(children: [
             Checkbox(
               value: _shouldBackup,
@@ -1131,14 +1131,14 @@ class _MetadataEditViewState extends State<MetadataEditView>
       final isSel = values[i] == selected;
       return InkWell(
         onTap: () => onTap(values[i]),
-        borderRadius: BorderRadius.circular(10),
+        borderRadius: BorderRadius.circular(8),
         child: Container(
           height: 36,
           padding: const EdgeInsets.symmetric(horizontal: 14),
           alignment: Alignment.center,
           decoration: BoxDecoration(
             color: isSel ? cs.primaryContainer : cs.onSurface.withValues(alpha: 0.06),
-            borderRadius: BorderRadius.circular(10),
+            borderRadius: BorderRadius.circular(8),
             border: Border.all(color: isSel ? cs.primary : cs.onSurface.withValues(alpha: 0.1)),
           ),
           child: Text(
@@ -1467,13 +1467,13 @@ class _MetadataEditViewState extends State<MetadataEditView>
       elevation: 0,
       color: cs.onSurface.withValues(alpha: 0.05),
       shape: RoundedRectangleBorder(
-        borderRadius: BorderRadius.circular(14),
+        borderRadius: BorderRadius.circular(12),
         side: BorderSide(color: cs.onSurface.withValues(alpha: 0.06)),
       ),
       clipBehavior: Clip.antiAlias,
       child: InkWell(
         onTap: () => _confirmMatch(result),
-        borderRadius: BorderRadius.circular(14),
+        borderRadius: BorderRadius.circular(12),
         child: Padding(
           padding: const EdgeInsets.all(12),
           child: Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
@@ -1539,7 +1539,7 @@ class _MetadataEditViewState extends State<MetadataEditView>
         Icon(icon, size: 10, color: cs.onSurfaceVariant.withValues(alpha: 0.5)),
         const SizedBox(width: 3),
         Flexible(child: Text(text, overflow: TextOverflow.ellipsis, maxLines: 1,
-            style: TextStyle(color: cs.onSurfaceVariant.withValues(alpha: 0.6), fontSize: 10))),
+            style: TextStyle(color: cs.onSurfaceVariant.withValues(alpha: 0.6), fontSize: 11))),
       ]),
     );
   }
@@ -1646,7 +1646,7 @@ class _MetadataEditViewState extends State<MetadataEditView>
               if (!bookOrbit) Expanded(
                 child: InkWell(
                   onTap: () => setState(() => _explicit = !_explicit),
-                  borderRadius: BorderRadius.circular(10),
+                  borderRadius: BorderRadius.circular(8),
                   child: Row(children: [
                     Checkbox(
                       value: _explicit,
@@ -1660,7 +1660,7 @@ class _MetadataEditViewState extends State<MetadataEditView>
               Expanded(
                 child: InkWell(
                   onTap: () => setState(() => _abridged = !_abridged),
-                  borderRadius: BorderRadius.circular(10),
+                  borderRadius: BorderRadius.circular(8),
                   child: Row(children: [
                     Checkbox(
                       value: _abridged,

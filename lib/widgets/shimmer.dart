@@ -96,3 +96,39 @@ class ShimmerHeroCard extends StatelessWidget {
     );
   }
 }
+
+/// Placeholder rows for the search results list: a small cover block plus two
+/// text bars, matching the density of a real result row.
+class ShimmerSearchList extends StatelessWidget {
+  final int count;
+
+  const ShimmerSearchList({super.key, this.count = 6});
+
+  @override
+  Widget build(BuildContext context) {
+    return Column(
+      children: List.generate(
+        count,
+        (_) => const Padding(
+          padding: EdgeInsets.symmetric(horizontal: 16, vertical: 8),
+          child: Row(
+            children: [
+              ShimmerBox(width: 48, height: 64, borderRadius: 8),
+              SizedBox(width: 12),
+              Expanded(
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    ShimmerBox(width: 180, height: 14, borderRadius: 4),
+                    SizedBox(height: 8),
+                    ShimmerBox(width: 110, height: 12, borderRadius: 4),
+                  ],
+                ),
+              ),
+            ],
+          ),
+        ),
+      ),
+    );
+  }
+}

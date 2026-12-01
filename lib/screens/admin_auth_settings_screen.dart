@@ -436,7 +436,7 @@ class _AdminAuthSettingsScreenState extends State<AdminAuthSettingsScreen> {
                 padding: const EdgeInsets.all(12),
                 decoration: BoxDecoration(
                   color: cs.surfaceContainerHighest,
-                  borderRadius: BorderRadius.circular(10),
+                  borderRadius: BorderRadius.circular(8),
                 ),
                 child: SelectableText(sample, style: mono),
               ),

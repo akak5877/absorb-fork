@@ -236,7 +236,7 @@ class _AdminMissingItemsScreenState extends State<AdminMissingItemsScreen> {
                 padding: const EdgeInsets.all(14),
                 decoration: BoxDecoration(
                   color: cs.surfaceContainerHigh,
-                  borderRadius: BorderRadius.circular(14),
+                  borderRadius: BorderRadius.circular(12),
                   boxShadow: [BoxShadow(color: Colors.black.withValues(alpha: 0.15), blurRadius: 12, offset: const Offset(0, 4))],
                 ),
                 child: Icon(Icons.close_rounded, size: 20, color: cs.onSurface.withValues(alpha: 0.6)),
@@ -250,7 +250,7 @@ class _AdminMissingItemsScreenState extends State<AdminMissingItemsScreen> {
                   padding: const EdgeInsets.symmetric(vertical: 14),
                   decoration: BoxDecoration(
                     color: Colors.red.shade400,
-                    borderRadius: BorderRadius.circular(14),
+                    borderRadius: BorderRadius.circular(12),
                     boxShadow: [BoxShadow(color: Colors.red.withValues(alpha: 0.3), blurRadius: 12, offset: const Offset(0, 4))],
                   ),
                   child: Row(mainAxisAlignment: MainAxisAlignment.center, children: [
@@ -295,7 +295,7 @@ class _AdminMissingItemsScreenState extends State<AdminMissingItemsScreen> {
               const SizedBox(width: 10),
             ],
             ClipRRect(
-              borderRadius: BorderRadius.circular(6),
+              borderRadius: BorderRadius.circular(8),
               child: SizedBox(
                 width: 40,
                 height: 40,
@@ -322,7 +322,7 @@ class _AdminMissingItemsScreenState extends State<AdminMissingItemsScreen> {
                     const SizedBox(width: 8),
                     Flexible(
                       child: Text(author,
-                          style: tt.labelSmall?.copyWith(color: cs.onSurfaceVariant.withValues(alpha: 0.6), fontSize: 11),
+                          style: tt.labelSmall?.copyWith(color: cs.onSurfaceVariant.withValues(alpha: 0.6), fontSize: 12),
                           maxLines: 1, overflow: TextOverflow.ellipsis),
                     ),
                   ],
@@ -347,8 +347,8 @@ class _AdminMissingItemsScreenState extends State<AdminMissingItemsScreen> {
 
   Widget _badge(ColorScheme cs, TextTheme tt, String label, Color color) => Container(
         padding: const EdgeInsets.symmetric(horizontal: 7, vertical: 2),
-        decoration: BoxDecoration(color: color.withValues(alpha: 0.14), borderRadius: BorderRadius.circular(6)),
-        child: Text(label, style: tt.labelSmall?.copyWith(color: color, fontWeight: FontWeight.w700, fontSize: 10)),
+        decoration: BoxDecoration(color: color.withValues(alpha: 0.14), borderRadius: BorderRadius.circular(8)),
+        child: Text(label, style: tt.labelSmall?.copyWith(color: color, fontWeight: FontWeight.w700, fontSize: 11)),
       );
 
   Widget _coverPlaceholder(ColorScheme cs) => Container(

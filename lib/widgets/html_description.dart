@@ -74,7 +74,7 @@ class _HtmlDescriptionState extends State<HtmlDescription> {
                 onTap: () => setState(() => _expanded = !_expanded),
                 child: Text(
                   _expanded ? l.showLess : l.showMore,
-                  style: TextStyle(fontSize: 12, color: linkColor, fontWeight: FontWeight.w500),
+                  style: TextStyle(fontSize: 13, color: linkColor, fontWeight: FontWeight.w500),
                 ),
               ),
             ),

@@ -479,11 +479,11 @@ class _AuthorBooksSheetState extends State<AuthorBooksSheet> {
                       child: Container(
                         width: 40, height: 40,
                         decoration: BoxDecoration(
-                          borderRadius: BorderRadius.circular(6),
+                          borderRadius: BorderRadius.circular(8),
                           boxShadow: i > 0 ? [BoxShadow(color: Colors.black.withValues(alpha: 0.15), blurRadius: 2, offset: const Offset(-1, 1))] : [],
                         ),
                         child: ClipRRect(
-                          borderRadius: BorderRadius.circular(6),
+                          borderRadius: BorderRadius.circular(8),
                           child: coverUrls[i] != null
                             ? CachedNetworkImage(imageUrl: coverUrls[i]!, fit: BoxFit.cover, httpHeaders: headers, width: 40, height: 40,
                                 errorWidget: (_, __, ___) => Container(color: cs.surfaceContainerHighest,

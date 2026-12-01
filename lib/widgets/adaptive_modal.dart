@@ -228,7 +228,7 @@ Future<T?> showDesktopModalDialog<T>({
             clipBehavior: Clip.antiAlias,
             insetPadding: const EdgeInsets.all(24),
             shape: RoundedRectangleBorder(
-              borderRadius: BorderRadius.circular(20),
+              borderRadius: BorderRadius.circular(16),
               side: BorderSide(color: cs.outlineVariant.withValues(alpha: 0.4)),
             ),
             child: ConstrainedBox(

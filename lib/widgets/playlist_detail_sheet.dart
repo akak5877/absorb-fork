@@ -590,7 +590,7 @@ class _PlaylistDetailSheetState extends State<PlaylistDetailSheet> {
                     color: Colors.red.withValues(alpha: 0.85),
                     borderRadius: BorderRadius.circular(3),
                   ),
-                  child: Text(l.bookCardExplicitBadge, style: const TextStyle(color: Colors.white, fontSize: 7, fontWeight: FontWeight.w800)),
+                  child: Text(l.bookCardExplicitBadge, style: const TextStyle(color: Colors.white, fontSize: 11, fontWeight: FontWeight.w800)),
                 ),
               ),
           ]),
@@ -649,11 +649,11 @@ class _PlaylistDetailSheetState extends State<PlaylistDetailSheet> {
             child: Card(
               elevation: 0,
               color: cs.surfaceContainerHigh,
-              shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(14)),
+              shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12)),
               clipBehavior: Clip.antiAlias,
               child: InkWell(
                 onTap: () => _openItem(item, libraryItem, libraryItemId, episodeId),
-                borderRadius: BorderRadius.circular(14),
+                borderRadius: BorderRadius.circular(12),
                 child: SizedBox(
                   height: 112,
                   child: Row(children: [
@@ -762,7 +762,7 @@ class _PlaylistDetailSheetState extends State<PlaylistDetailSheet> {
               AspectRatio(
                 aspectRatio: 1,
                 child: ClipRRect(
-                  borderRadius: BorderRadius.circular(10),
+                  borderRadius: BorderRadius.circular(8),
                   child: Stack(children: [
                     Positioned.fill(
                       child: coverUrl != null
@@ -786,7 +786,7 @@ class _PlaylistDetailSheetState extends State<PlaylistDetailSheet> {
                             color: Colors.red.withValues(alpha: 0.85),
                             borderRadius: BorderRadius.circular(4),
                           ),
-                          child: Text(l.bookCardExplicitBadge, style: const TextStyle(color: Colors.white, fontSize: 9, fontWeight: FontWeight.w800)),
+                          child: Text(l.bookCardExplicitBadge, style: const TextStyle(color: Colors.white, fontSize: 11, fontWeight: FontWeight.w800)),
                         ),
                       ),
                     if (progress > 0 && !isFinished)
@@ -812,7 +812,7 @@ class _PlaylistDetailSheetState extends State<PlaylistDetailSheet> {
                   style: tt.labelSmall?.copyWith(fontWeight: FontWeight.w600, color: cs.onSurface)),
               if ((episodeTitle != null ? title : author).isNotEmpty)
                 Text(episodeTitle != null ? title : author, maxLines: 1, overflow: TextOverflow.ellipsis,
-                    style: tt.labelSmall?.copyWith(fontSize: 10, color: cs.onSurfaceVariant)),
+                    style: tt.labelSmall?.copyWith(fontSize: 11, color: cs.onSurfaceVariant)),
             ],
           ),
         );

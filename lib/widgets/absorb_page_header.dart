@@ -25,7 +25,7 @@ class AbsorbPageHeader extends StatelessWidget {
     this.actions,
     this.trailing,
     this.showBranding,
-    this.padding = const EdgeInsets.fromLTRB(20, 12, 20, 0),
+    this.padding = const EdgeInsets.fromLTRB(16, 12, 16, 0),
   });
 
   @override

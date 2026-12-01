@@ -500,14 +500,14 @@ class _AdminServerLogsScreenState extends State<AdminServerLogsScreen> {
       padding: const EdgeInsets.symmetric(horizontal: 7, vertical: 2),
       decoration: BoxDecoration(
         color: levelColor.withValues(alpha: 0.12),
-        borderRadius: BorderRadius.circular(6),
+        borderRadius: BorderRadius.circular(8),
       ),
       child: Text(
         log.levelName,
         style: tt.labelSmall?.copyWith(
           color: levelColor,
           fontWeight: FontWeight.w700,
-          fontSize: 10,
+          fontSize: 11,
         ),
       ),
     );

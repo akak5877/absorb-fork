@@ -198,7 +198,7 @@ Widget _cover(BuildContext context, String? url, {double width = 48}) {
     child: Icon(Icons.menu_book_rounded, size: width * 0.4, color: cs.onSurfaceVariant),
   );
   return ClipRRect(
-    borderRadius: BorderRadius.circular(6),
+    borderRadius: BorderRadius.circular(8),
     child: url == null || url.isEmpty
         ? box
         // Covers come from the sources' own servers, so no account headers.
@@ -215,8 +215,8 @@ Widget _cover(BuildContext context, String? url, {double width = 48}) {
 
 Widget _tag(String text, Color color) => Container(
       padding: const EdgeInsets.symmetric(horizontal: 7, vertical: 2),
-      decoration: BoxDecoration(color: color.withValues(alpha: 0.13), borderRadius: BorderRadius.circular(6)),
-      child: Text(text, style: TextStyle(fontSize: 11, fontWeight: FontWeight.w600, color: color)),
+      decoration: BoxDecoration(color: color.withValues(alpha: 0.13), borderRadius: BorderRadius.circular(8)),
+      child: Text(text, style: TextStyle(fontSize: 12, fontWeight: FontWeight.w600, color: color)),
     );
 
 String _kindLabel(AppLocalizations l, String kind) => switch (kind) {
